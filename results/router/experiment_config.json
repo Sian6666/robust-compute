@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "train_tasks": 150,
+  "validation_tasks": 50,
+  "ridge_alpha": 10.0,
+  "lambdas": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "cost_scale_ms": 6146.772329293326,
+  "reason_cost": 1.0,
+  "retrieve_cost": 0.011054942890303832,
+  "feature_columns": [
+    "question_chars",
+    "question_words",
+    "question_question_marks",
+    "question_commas",
+    "question_and",
+    "question_or",
+    "starts_who",
+    "starts_what",
+    "starts_when",
+    "starts_where",
+    "starts_which",
+    "starts_why",
+    "starts_how",
+    "base_input_tokens",
+    "base_output_tokens",
+    "base_latency_ms",
+    "base_avg_power_w",
+    "base_energy_j",
+    "base_peak_memory_mb"
+  ],
+  "data_source": "data/traces/hotpotqa_100_299.csv",
+  "original_100_test_untouched": true
+}

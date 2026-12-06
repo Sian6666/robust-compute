@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#68b7ad"
+backgroundColor = "#11161c"
+secondaryBackgroundColor = "#1b222a"
+textColor = "#e6ebef"
+borderColor = "#303943"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "medium"
+buttonRadius = "medium"
+font = "sans-serif"
+codeFont = "monospace"
+baseFontSize = 15
+
+[client]
+showSidebarNavigation = false

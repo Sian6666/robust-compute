@@ -1,0 +1,2627 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading HotpotQA...
+Experiment manifest verified.
+Environment snapshot verified.
+Pinned model snapshots verified.
+Loading LLM...
+Loading model: /home/churger/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+Using device: cuda
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<11:00,  1.96s/it]Loading weights:  28%|██▊       | 93/338 [00:02<00:03, 61.79it/s]Loading weights:  40%|████      | 136/338 [00:02<00:02, 73.19it/s]Loading weights:  49%|████▊     | 164/338 [00:04<00:04, 35.58it/s]Loading weights:  54%|█████▍    | 182/338 [00:04<00:04, 35.96it/s]Loading weights:  58%|█████▊    | 195/338 [00:05<00:04, 32.63it/s]Loading weights:  61%|██████    | 207/338 [00:05<00:03, 37.31it/s]Loading weights:  64%|██████▍   | 217/338 [00:05<00:03, 39.91it/s]Loading weights:  67%|██████▋   | 226/338 [00:06<00:03, 36.67it/s]Loading weights:  69%|██████▉   | 233/338 [00:06<00:03, 26.26it/s]Loading weights:  75%|███████▌  | 255/338 [00:06<00:01, 42.51it/s]Loading weights:  78%|███████▊  | 265/338 [00:06<00:01, 45.14it/s]Loading weights:  81%|████████  | 274/338 [00:07<00:01, 43.02it/s]Loading weights:  83%|████████▎ | 282/338 [00:07<00:01, 43.74it/s]Loading weights:  86%|████████▌ | 291/338 [00:07<00:01, 43.81it/s]Loading weights:  89%|████████▉ | 302/338 [00:07<00:00, 50.20it/s]Loading weights:  91%|█████████▏| 309/338 [00:08<00:00, 36.05it/s]Loading weights:  94%|█████████▍| 317/338 [00:08<00:00, 36.65it/s]Loading weights: 100%|██████████| 338/338 [00:08<00:00, 40.14it/s]
+Loading dense retriever...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  86%|████████▋ | 89/103 [00:00<00:00, 889.45it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1018.82it/s]
+[1mBertModel LOAD REPORT[0m from: /home/churger/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Checkpoint contains 0 completed tasks.
+
+================================================================================
+[101/200] hotpotqa_train_100
+================================================================================
+Prince William, Duke of Gloucester and Prince George of Denmark, were eventually monarchs of which Kingdom?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (1/200)
+
+================================================================================
+[102/200] hotpotqa_train_101
+================================================================================
+The airline operating in Whitehorse, Yukon handled how many passengers in 2012?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (2/200)
+
+================================================================================
+[103/200] hotpotqa_train_102
+================================================================================
+What State has a Disney Resort & Spa that is a beachside hotel, resort and vacation destination offering complimentary children's activities and programs and that Djuan Rivers was a General Manager at?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (3/200)
+
+================================================================================
+[104/200] hotpotqa_train_103
+================================================================================
+Are Wenling and Xinzheng both in China?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.222 ΔF1=-0.778
+  RETRIEVE EM=0 F1=0.222 ΔF1=-0.778
+  Support recall=1.00
+  Checkpoint saved (4/200)
+
+================================================================================
+[105/200] hotpotqa_train_104
+================================================================================
+What is the birth date of the coach of the 2014-15 Michigan Wolverines men's basketball team?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (5/200)
+
+================================================================================
+[106/200] hotpotqa_train_105
+================================================================================
+Which organization presents the award in which Chris Noonan was nominated for his work in "Babe?"
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.036 ΔF1=-0.964
+  RETRIEVE EM=0 F1=0.222 ΔF1=-0.778
+  Support recall=0.50
+  Checkpoint saved (6/200)
+
+================================================================================
+[107/200] hotpotqa_train_106
+================================================================================
+Where is the base of one of the three main British intelligence agencies?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.500 ΔF1=+0.500
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (7/200)
+
+================================================================================
+[108/200] hotpotqa_train_107
+================================================================================
+When a Man Falls in Love, is a 2013 South Korean television series, starring Song Seung-heon, Shin Se-kyung, Chae Jung-an, and which South Korean actor, born on ? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (8/200)
+
+================================================================================
+[109/200] hotpotqa_train_108
+================================================================================
+What retailer is the second-largest in the United States and has a commercial featuring the American artist who was 1st runner-up in the 2005 USA Weekend Magazine's songwriting competition?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.667 ΔF1=+0.667
+  Support recall=1.00
+  Checkpoint saved (9/200)
+
+================================================================================
+[110/200] hotpotqa_train_109
+================================================================================
+Which English actor of stage, film and television from the 1978 BBC drama "Pennies From Heaven" appeared in the 2006 BBC Four television play "Kenneth Williams: Fantabulosa!?"
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.00
+  Checkpoint saved (10/200)
+
+================================================================================
+[111/200] hotpotqa_train_110
+================================================================================
+Who hosted both Miss USA 1968 and The Price Is Right?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (11/200)
+
+================================================================================
+[112/200] hotpotqa_train_111
+================================================================================
+What video game published by Sierra Entertainment includes an antagonist figure who's mystery is the core of the series? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (12/200)
+
+================================================================================
+[113/200] hotpotqa_train_112
+================================================================================
+Close to the Enemy starred the English actor known as Ash Morgan in what BBC series?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (13/200)
+
+================================================================================
+[114/200] hotpotqa_train_113
+================================================================================
+The Bass Rock Lighthouse was next to what Castle?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.500 ΔF1=+0.500
+  Support recall=0.50
+  Checkpoint saved (14/200)
+
+================================================================================
+[115/200] hotpotqa_train_114
+================================================================================
+Gülhane Park and Zografeion Lyceum, are located in which country?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.500 ΔF1=-0.500
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (15/200)
+
+================================================================================
+[116/200] hotpotqa_train_115
+================================================================================
+What is the name of the movie in which Edwin Brown plays a man that executed at least 400 people, including William Joyce and John Amery?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (16/200)
+
+================================================================================
+[117/200] hotpotqa_train_116
+================================================================================
+What genre of music is the solo artist that contributed to Real Damage a variant of?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (17/200)
+
+================================================================================
+[118/200] hotpotqa_train_117
+================================================================================
+Jake David Shapiro was best know for being the screenwriter of a film directed by who?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (18/200)
+
+================================================================================
+[119/200] hotpotqa_train_118
+================================================================================
+What book contains a poem which, along with "Beowulf" and the "Anglo-Saxon Chronicle", preserves a legendary list of the kings of the Angles?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.012 ΔF1=+0.012
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (19/200)
+
+================================================================================
+[120/200] hotpotqa_train_119
+================================================================================
+Norbert Holm was arrested and later demoted because of his Chief of Operations association with a military theorist popularly known as what?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (20/200)
+
+================================================================================
+[121/200] hotpotqa_train_120
+================================================================================
+What state does Sang-Wook Cheong work as a materials scientist?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (21/200)
+
+================================================================================
+[122/200] hotpotqa_train_121
+================================================================================
+What type of vegetation does Kniphofia and Baptisia have in common?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.133 ΔF1=+0.133
+  Support recall=1.00
+  Checkpoint saved (22/200)
+
+================================================================================
+[123/200] hotpotqa_train_122
+================================================================================
+Californian rock band Lit recorded A Place in the Sun in 1995, but what's their best known song?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (23/200)
+
+================================================================================
+[124/200] hotpotqa_train_123
+================================================================================
+Gary Harrison, began his career in the 1970s and has written over how many major-label recorded songs including several number-one hits, another artist who have recorded his work include Bryan White, an American country music artist?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (24/200)
+
+================================================================================
+[125/200] hotpotqa_train_124
+================================================================================
+The 1976 German Grand Prix was won by a driver who retired in what year?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (25/200)
+
+================================================================================
+[126/200] hotpotqa_train_125
+================================================================================
+What event at the Asian Junior Athletics Championships has men and women competing at the same time?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.00
+  Checkpoint saved (26/200)
+
+================================================================================
+[127/200] hotpotqa_train_126
+================================================================================
+Which 1999 French Open - Women's Doubles runner-up was born in Russia on 7 June 1981?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (27/200)
+
+================================================================================
+[128/200] hotpotqa_train_127
+================================================================================
+What is the length of the River which has Wild Horse Creek as a tributary ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (28/200)
+
+================================================================================
+[129/200] hotpotqa_train_128
+================================================================================
+Are Manhattan West and Singer Building both projects in New York?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (29/200)
+
+================================================================================
+[130/200] hotpotqa_train_129
+================================================================================
+Who is the American internet entrepreneur who founded the company featured on 24 Hours on Craigslist?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (30/200)
+
+================================================================================
+[131/200] hotpotqa_train_130
+================================================================================
+Between two tennis players Kim Clijsters and Mary Pierce, who is older?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.444 ΔF1=+0.444
+  Support recall=1.00
+  Checkpoint saved (31/200)
+
+================================================================================
+[132/200] hotpotqa_train_131
+================================================================================
+Which American college that has sent students to Centre for Medieval and Renaissance Studies was founded in 1874?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.286 ΔF1=+0.286
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (32/200)
+
+================================================================================
+[133/200] hotpotqa_train_132
+================================================================================
+Hot Coffee, Mississippi sometimes shares a zipcode with a nearby city with what population at the 2010 census?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (33/200)
+
+================================================================================
+[134/200] hotpotqa_train_133
+================================================================================
+Jo Ann Terry won the 80m hurdles event at what Sao Paulo-based event from 1963?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.333
+  REASON   EM=0 F1=0.013 ΔF1=-0.320
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.667
+  Support recall=0.50
+  Checkpoint saved (34/200)
+
+================================================================================
+[135/200] hotpotqa_train_134
+================================================================================
+Pearl Lowe and Alison Goldfrapp, is of which nationality?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (35/200)
+
+================================================================================
+[136/200] hotpotqa_train_135
+================================================================================
+Which British company whose majority of its business interests are in Asia was related to the London Based Trading house Matheson & Company?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (36/200)
+
+================================================================================
+[137/200] hotpotqa_train_136
+================================================================================
+What man, also known as mi Sde-Or, created a military self-defense system developed for the Israel Defense Forces?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.800 ΔF1=+0.800
+  Support recall=1.00
+  Checkpoint saved (37/200)
+
+================================================================================
+[138/200] hotpotqa_train_137
+================================================================================
+Do musicians Robert Fleischman and Jimmy Barnes have the same nationality?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (38/200)
+
+================================================================================
+[139/200] hotpotqa_train_138
+================================================================================
+What is the name of this American multinational corporation that provides IT services, headquartered in New Jersey, that acquired Mirabeau?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (39/200)
+
+================================================================================
+[140/200] hotpotqa_train_139
+================================================================================
+When was Fannie Lee Chaney's son born?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (40/200)
+
+================================================================================
+[141/200] hotpotqa_train_140
+================================================================================
+The Canada Memorial in Green Park, London, United Kingdom, commemorates members of the Canadian Forces killed during the First and Second World Wars, the memorial was the result of lobbying and fund raising, much of it in Canada, by the former Canadian media tycoon Conrad Moffat Black, his title is what, of this British former newspaper publisher and author?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.286
+  REASON   EM=0 F1=0.333 ΔF1=+0.048
+  RETRIEVE EM=0 F1=0.727 ΔF1=+0.442
+  Support recall=0.50
+  Checkpoint saved (41/200)
+
+================================================================================
+[142/200] hotpotqa_train_141
+================================================================================
+WNP-3 and WNP-5 were constructed by the agency formed in which year?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (42/200)
+
+================================================================================
+[143/200] hotpotqa_train_142
+================================================================================
+he Central Harbourfront is a waterfront site it is the result of Central and Wan Chai Reclamation, and it sits to the east of the International Finance Centre (IFC), a skyscraper and an integrated commercial development on the waterfront of the Central District, of which territory?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (43/200)
+
+================================================================================
+[144/200] hotpotqa_train_143
+================================================================================
+What city does Bundestag and Reichstag building have in common?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (44/200)
+
+================================================================================
+[145/200] hotpotqa_train_144
+================================================================================
+Which musician, Edwyn Collins or Jimmie Ross, played the bass guitar?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.024 ΔF1=+0.024
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (45/200)
+
+================================================================================
+[146/200] hotpotqa_train_145
+================================================================================
+what is the 3112 acre Pennsylvania state park that took over 11,000 to make due to the wave action of lake Erie called?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.00
+  Checkpoint saved (46/200)
+
+================================================================================
+[147/200] hotpotqa_train_146
+================================================================================
+ Teri W. Odom is a member of a scientific journal first published in 2007 by who?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (47/200)
+
+================================================================================
+[148/200] hotpotqa_train_147
+================================================================================
+What forensic psychiatrist consulted on numbers cases including one for a contract killer associated with the DeCavalcante crime family?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (48/200)
+
+================================================================================
+[149/200] hotpotqa_train_148
+================================================================================
+Which American singer-songwriter known as "the Caruso of Rock", recorded on the Monument Records label and had hits such as "Pretty One," and "Uptown"?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (49/200)
+
+================================================================================
+[150/200] hotpotqa_train_149
+================================================================================
+The central character of "The Adventures of Brer Rabbit" was later adapted into which 1946 Walt Disney Company motion picture film?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.011 ΔF1=+0.011
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (50/200)
+
+================================================================================
+[151/200] hotpotqa_train_150
+================================================================================
+Abraham Weinberg was a suspect in the killing of which Irish-American hitman?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (51/200)
+
+================================================================================
+[152/200] hotpotqa_train_151
+================================================================================
+ Benjamin Halfpenny was a footballer for a club that plays its home matches where?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (52/200)
+
+================================================================================
+[153/200] hotpotqa_train_152
+================================================================================
+The 2000–01 NBA season was the Jazz's 27th season in the National Basketball Association, and 22nd season in Salt Lake City, Utah, after the retirement of Jeff Hornacek, the Jazz signed free agents John Starks, and who?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (53/200)
+
+================================================================================
+[154/200] hotpotqa_train_153
+================================================================================
+What was population of the city where the Dutch retired footballer Foeke Booy born?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (54/200)
+
+================================================================================
+[155/200] hotpotqa_train_154
+================================================================================
+In what year was the company that co-developed and distributed the BlackBerry DTEK60 founded?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (55/200)
+
+================================================================================
+[156/200] hotpotqa_train_155
+================================================================================
+Who chaired the ceremony in which the film written by Canet and Philippe Lefebvre won the award for Best Film?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.00
+  Checkpoint saved (56/200)
+
+================================================================================
+[157/200] hotpotqa_train_156
+================================================================================
+Mookychick is an independent daily online magazine and community with more than 100,000 readers a month and over 5,000 forum members, content includes analysis of current sociopolitical events, social and cultural trends, alternative fashion, movies, books, music and arts and crafts from a feminist perspective, in contrast with feminist publications and communities such as which women's lifestyle magazine that is published six times a year, and is published by Debbie Stoller and Laurie Henzel? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (57/200)
+
+================================================================================
+[158/200] hotpotqa_train_157
+================================================================================
+Der Mond was composed by the man who was best known for what cantata?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (58/200)
+
+================================================================================
+[159/200] hotpotqa_train_158
+================================================================================
+Mackenzie Davis appeared in the 2013 Canadian romantic comedy film directed by whom?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (59/200)
+
+================================================================================
+[160/200] hotpotqa_train_159
+================================================================================
+The Developing Communities Project's first executive director was which former President?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.667
+  REASON   EM=0 F1=0.000 ΔF1=-0.667
+  RETRIEVE EM=0 F1=0.000 ΔF1=-0.667
+  Support recall=0.50
+  Checkpoint saved (60/200)
+
+================================================================================
+[161/200] hotpotqa_train_160
+================================================================================
+Jane's Addiction and Weeping Willows, play which genre of music?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.011 ΔF1=-0.989
+  RETRIEVE EM=0 F1=0.667 ΔF1=-0.333
+  Support recall=0.50
+  Checkpoint saved (61/200)
+
+================================================================================
+[162/200] hotpotqa_train_161
+================================================================================
+Throne of Glass is a young adult high fantasy novel series, by which bestselling American fantasy author?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.667 ΔF1=+0.667
+  Support recall=1.00
+  Checkpoint saved (62/200)
+
+================================================================================
+[163/200] hotpotqa_train_162
+================================================================================
+The largest ship in the "Imperator" class ocean liners had how many gross register tons?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.333 ΔF1=+0.333
+  Support recall=1.00
+  Checkpoint saved (63/200)
+
+================================================================================
+[164/200] hotpotqa_train_163
+================================================================================
+Axle Whitehead was a part of an American comedy-drama television series that is a remake of the British series with the same name set in what city?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (64/200)
+
+================================================================================
+[165/200] hotpotqa_train_164
+================================================================================
+Were both Joseph Roth and Cid Corman authors?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (65/200)
+
+================================================================================
+[166/200] hotpotqa_train_165
+================================================================================
+What was the event that Afghanistan competed in for the first time in 2017 officially known as?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.333
+  REASON   EM=0 F1=0.000 ΔF1=-0.333
+  RETRIEVE EM=0 F1=0.500 ΔF1=+0.167
+  Support recall=0.50
+  Checkpoint saved (66/200)
+
+================================================================================
+[167/200] hotpotqa_train_166
+================================================================================
+Who was the director of the 2001 American romantic comedy film written by Marc Klein in which Lucy Gordon had a small role?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (67/200)
+
+================================================================================
+[168/200] hotpotqa_train_167
+================================================================================
+What hamlet and census designated place was the location of the only pay-per-view Bunkhouse Stampede?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (68/200)
+
+================================================================================
+[169/200] hotpotqa_train_168
+================================================================================
+La Barredora was a gang that declared war on the leader of the cartel based where?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (69/200)
+
+================================================================================
+[170/200] hotpotqa_train_169
+================================================================================
+What year did the chairman of the Jenkins Commission die?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (70/200)
+
+================================================================================
+[171/200] hotpotqa_train_170
+================================================================================
+Who was born first, Odysseas Elytis or Cornel West?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.045 ΔF1=-0.955
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=1.00
+  Checkpoint saved (71/200)
+
+================================================================================
+[172/200] hotpotqa_train_171
+================================================================================
+ "Let Me Out" is a song released as the fifth single from what band's fifth studio album "Humanz" which was recorded in London, Paris, New York City, Chicago, and Jamaica ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.027 ΔF1=+0.027
+  RETRIEVE EM=0 F1=0.333 ΔF1=+0.333
+  Support recall=1.00
+  Checkpoint saved (72/200)
+
+================================================================================
+[173/200] hotpotqa_train_172
+================================================================================
+Up to how far off can the Deal Timeball be from Coordinated Universal Time?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (73/200)
+
+================================================================================
+[174/200] hotpotqa_train_173
+================================================================================
+Superheaven and Oceansize, are bands of which shared genre?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.667
+  REASON   EM=0 F1=0.012 ΔF1=-0.654
+  RETRIEVE EM=0 F1=0.667 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (74/200)
+
+================================================================================
+[175/200] hotpotqa_train_174
+================================================================================
+What nationality was a  historical drama film directed by?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.00
+  Checkpoint saved (75/200)
+
+================================================================================
+[176/200] hotpotqa_train_175
+================================================================================
+Who has more scope of profession, Richard Ford or Robert E. Howard?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.026 ΔF1=-0.974
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (76/200)
+
+================================================================================
+[177/200] hotpotqa_train_176
+================================================================================
+The American Aircraft Penetrator was modified from a helicopter produced by what nation's military?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.025 ΔF1=+0.025
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (77/200)
+
+================================================================================
+[178/200] hotpotqa_train_177
+================================================================================
+Canton Road Station was a planned railway station on the Kowloon Southern Link of West Rail Line, that was to run beneath a large shopping mall located where?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (78/200)
+
+================================================================================
+[179/200] hotpotqa_train_178
+================================================================================
+What South Korean sitcom starred a South Korean singer and actress who began her music career at the age of 15?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (79/200)
+
+================================================================================
+[180/200] hotpotqa_train_179
+================================================================================
+Ghostbusters is a song written and recorded by Ray Parker Jr. as the theme song for a movie starring a Canadian-American actor who was an original member of the Not Ready for Prime Time Players on what show?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (80/200)
+
+================================================================================
+[181/200] hotpotqa_train_180
+================================================================================
+Gelatine was an airship piloted on September 19, 1905 by a pioneer American aviator and what?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (81/200)
+
+================================================================================
+[182/200] hotpotqa_train_181
+================================================================================
+Which movie was released first, The Hunchback of Notre Dame or Saludos Amigos?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (82/200)
+
+================================================================================
+[183/200] hotpotqa_train_182
+================================================================================
+In what country did the repression of citizens by a dictator during the period of 1973 to 1990 occur?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (83/200)
+
+================================================================================
+[184/200] hotpotqa_train_183
+================================================================================
+The mother of the vice chair of Hillary Clinton's 2016 campaign for President is the director of what institue?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.021 ΔF1=+0.021
+  RETRIEVE EM=0 F1=0.200 ΔF1=+0.200
+  Support recall=0.50
+  Checkpoint saved (84/200)
+
+================================================================================
+[185/200] hotpotqa_train_184
+================================================================================
+Michael Ralph DeVito (born June 10, 1984) is a former American football defensive end, he  the National Football League (NFL), DeVito attended high school at Nauset Regional High School an NEASC accredited high school located in North Eastham, in which state?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (85/200)
+
+================================================================================
+[186/200] hotpotqa_train_185
+================================================================================
+"Apocalypic" is a song sung by Lizzy Hale from which group? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (86/200)
+
+================================================================================
+[187/200] hotpotqa_train_186
+================================================================================
+Ted Sutton plays Sergeant Cunningham in a2002 film that stars Mel Gibson as what character?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.400 ΔF1=+0.400
+  Support recall=1.00
+  Checkpoint saved (87/200)
+
+================================================================================
+[188/200] hotpotqa_train_187
+================================================================================
+Who is the former professional tennis player from Italy, Chris Evert or Mara Santangelo?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (88/200)
+
+================================================================================
+[189/200] hotpotqa_train_188
+================================================================================
+Who directed a film that included Sarah Manninen?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (89/200)
+
+================================================================================
+[190/200] hotpotqa_train_189
+================================================================================
+The republic with the smallest population of all the members of the Council of Europe is one of few places in Europe where a species of beetle cannot be found, that wew originally described in 1809 by whom?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (90/200)
+
+================================================================================
+[191/200] hotpotqa_train_190
+================================================================================
+At the 2011 census, what was he population of the city where Kerry Saxby-Junna was born?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (91/200)
+
+================================================================================
+[192/200] hotpotqa_train_191
+================================================================================
+How many German scientists, engineers, and technicians, were recruited in post-Nazi Germany as a result of the clandestine operation where Arthur Rudolph became one of the main developers of the U.S. ?space program
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.011 ΔF1=+0.011
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (92/200)
+
+================================================================================
+[193/200] hotpotqa_train_192
+================================================================================
+ Marion is approximately 50 mi north of a city that is the third-most populous what in the U.S.?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (93/200)
+
+================================================================================
+[194/200] hotpotqa_train_193
+================================================================================
+Jayantabhai Ki Luv Story includes a lead role for the film actress and model who is a native of what city?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (94/200)
+
+================================================================================
+[195/200] hotpotqa_train_194
+================================================================================
+Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.400
+  REASON   EM=0 F1=0.031 ΔF1=-0.369
+  RETRIEVE EM=0 F1=0.400 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (95/200)
+
+================================================================================
+[196/200] hotpotqa_train_195
+================================================================================
+St James Street appears as a segment of Whitecross Street on the 1610 map of the Monmouth by an English historian best known as a mapmaker of what perior?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (96/200)
+
+================================================================================
+[197/200] hotpotqa_train_196
+================================================================================
+The Pineground Bridge formerly carried Depot Road over the Suncook River into a town with a population of what?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (97/200)
+
+================================================================================
+[198/200] hotpotqa_train_197
+================================================================================
+Which city is the American rock band, that released their album on March 19, 2012, from?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.333 ΔF1=+0.333
+  Support recall=0.00
+  Checkpoint saved (98/200)
+
+================================================================================
+[199/200] hotpotqa_train_198
+================================================================================
+The Rossendale Free Press serves the town how far north of Manchester?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (99/200)
+
+================================================================================
+[200/200] hotpotqa_train_199
+================================================================================
+Which american president's father was a farmer and he was a former US representative from NY?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (100/200)
+
+================================================================================
+[201/200] hotpotqa_train_200
+================================================================================
+The End of the Innocence was a single by which former member of the Eagles?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.016 ΔF1=+0.016
+  RETRIEVE EM=0 F1=0.400 ΔF1=+0.400
+  Support recall=1.00
+  Checkpoint saved (101/200)
+
+================================================================================
+[202/200] hotpotqa_train_201
+================================================================================
+What suburban county on Long Island and the easternmost county in the U.S. state of New York is the location of a village called Lindenhurst?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.087 ΔF1=-0.913
+  RETRIEVE EM=0 F1=0.200 ΔF1=-0.800
+  Support recall=0.50
+  Checkpoint saved (102/200)
+
+================================================================================
+[203/200] hotpotqa_train_202
+================================================================================
+Which Lightweight division mixed martial artist founded the American Combat Association?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (103/200)
+
+================================================================================
+[204/200] hotpotqa_train_203
+================================================================================
+Which video game producers worked with an English film director to produce a film about sports?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.010 ΔF1=+0.010
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (104/200)
+
+================================================================================
+[205/200] hotpotqa_train_204
+================================================================================
+Who won a Nobel Prize in 1943 and is associated with Max Volmer?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (105/200)
+
+================================================================================
+[206/200] hotpotqa_train_205
+================================================================================
+Who was born first Neil LaBute or H. Bruce Humberstone?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (106/200)
+
+================================================================================
+[207/200] hotpotqa_train_206
+================================================================================
+Were Eatza Pizza and Your Pie founded in the same state?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (107/200)
+
+================================================================================
+[208/200] hotpotqa_train_207
+================================================================================
+Who is younger Mary Ramsey or Lee Ranaldo ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (108/200)
+
+================================================================================
+[209/200] hotpotqa_train_208
+================================================================================
+What type of species is a Boreo-arctic Montane species found in the most northerly of the abstract five major circles of latitude as shown on maps of the Earth?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (109/200)
+
+================================================================================
+[210/200] hotpotqa_train_209
+================================================================================
+What year was the thesis supervisor of Jocelyn Bell Burnell awarded the Eddington Medal?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (110/200)
+
+================================================================================
+[211/200] hotpotqa_train_210
+================================================================================
+What musical genre was the song that, according to Annet Artani, inspired the Britney Spears song "Everytime"?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (111/200)
+
+================================================================================
+[212/200] hotpotqa_train_211
+================================================================================
+British band The Wanted's third album includes a song with a title about which Barbadian superstar?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.012 ΔF1=+0.012
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (112/200)
+
+================================================================================
+[213/200] hotpotqa_train_212
+================================================================================
+Jonas Hummels is the younger brother of a German professional footballer who plays for the German national team, and who else?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.023 ΔF1=+0.023
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (113/200)
+
+================================================================================
+[214/200] hotpotqa_train_213
+================================================================================
+How many test centuries did the grandfather of Fabian Cowdrey make for England ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (114/200)
+
+================================================================================
+[215/200] hotpotqa_train_214
+================================================================================
+Anti-Semetism in the 21st Century: The Resurgence was hosted by a journalist and writer who is an anchor of what show?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.667 ΔF1=+0.667
+  Support recall=0.50
+  Checkpoint saved (115/200)
+
+================================================================================
+[216/200] hotpotqa_train_215
+================================================================================
+Which of the following is best known for publicly championing a terminal patient's right to die via physician-assisted suicide: Christy Canyon or Jack Kevorkian?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.800
+  REASON   EM=0 F1=0.800 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-0.800
+  Support recall=0.50
+  Checkpoint saved (116/200)
+
+================================================================================
+[217/200] hotpotqa_train_216
+================================================================================
+The plaintiff in the civil suit Paul v. Clinton was born in which year ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (117/200)
+
+================================================================================
+[218/200] hotpotqa_train_217
+================================================================================
+How long was the rule of the dynasty that was active when the Rosetta Stone was inscribed?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.500
+  REASON   EM=0 F1=0.015 ΔF1=-0.485
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.500
+  Support recall=1.00
+  Checkpoint saved (118/200)
+
+================================================================================
+[219/200] hotpotqa_train_218
+================================================================================
+Sojourners and KO Magazine share what publication format?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.667 ΔF1=+0.667
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (119/200)
+
+================================================================================
+[220/200] hotpotqa_train_219
+================================================================================
+At which stadium does the team, for which Baltimore's Marching Ravens is the official marching band, play its home games?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.375
+  REASON   EM=1 F1=1.000 ΔF1=+0.625
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.625
+  Support recall=1.00
+  Checkpoint saved (120/200)
+
+================================================================================
+[221/200] hotpotqa_train_220
+================================================================================
+The John Messer Barn is a historic structure within the Great Smoky Mountains National Park in Sevier County, Tennessee, this barn is a different Messer Barn in which valley, in the Great Smoky Mountains of North Carolina, located in the Southeastern United States?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (121/200)
+
+================================================================================
+[222/200] hotpotqa_train_221
+================================================================================
+The NBC-affiliated television station, owned by an American telecommunications company whose founder is Julian Sinclair Smith, called WJAR is more commonly known as what?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.012 ΔF1=+0.012
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (122/200)
+
+================================================================================
+[223/200] hotpotqa_train_222
+================================================================================
+What nationality is the actress who played the role of Sam Sloan's wife Trudy in the sitcom The Single Guy ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (123/200)
+
+================================================================================
+[224/200] hotpotqa_train_223
+================================================================================
+What shopping mall is the largest in south Texas, Malle del Norte or La Plaza Mall?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.462 ΔF1=-0.538
+  RETRIEVE EM=0 F1=0.333 ΔF1=-0.667
+  Support recall=1.00
+  Checkpoint saved (124/200)
+
+================================================================================
+[225/200] hotpotqa_train_224
+================================================================================
+Who is the mother of the prince that had allegations made against him related to the lawsuit "Two Jane Does v US"?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (125/200)
+
+================================================================================
+[226/200] hotpotqa_train_225
+================================================================================
+In between Memphis International Airport and Southwest Georgia Regional Airport which one is in Tennessee?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (126/200)
+
+================================================================================
+[227/200] hotpotqa_train_226
+================================================================================
+Which airport is closer to Cleaveland, Ohio, Luis Muñoz Marín International Airport or Rickenbacker International Airport?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.500
+  REASON   EM=0 F1=0.039 ΔF1=-0.461
+  RETRIEVE EM=0 F1=0.500 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (127/200)
+
+================================================================================
+[228/200] hotpotqa_train_227
+================================================================================
+What profession do Kōbō Abe and Agatha Christie share?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (128/200)
+
+================================================================================
+[229/200] hotpotqa_train_228
+================================================================================
+What all female high school is located in a town in Sunyani West District  in the Brong-Ahafo Region of Ghana?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.364
+  REASON   EM=0 F1=0.025 ΔF1=-0.339
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.636
+  Support recall=0.50
+  Checkpoint saved (129/200)
+
+================================================================================
+[230/200] hotpotqa_train_229
+================================================================================
+Jinchang and Liling, are located in which country?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (130/200)
+
+================================================================================
+[231/200] hotpotqa_train_230
+================================================================================
+What type of vegetation does Fothergilla and Clerodendrum have in common?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.013 ΔF1=+0.013
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (131/200)
+
+================================================================================
+[232/200] hotpotqa_train_231
+================================================================================
+What are the plants in the same genus as the Dendranthema boreale sometimes called?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (132/200)
+
+================================================================================
+[233/200] hotpotqa_train_232
+================================================================================
+Who is the composer Howard Ashman worked with on his musical released in 1982? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.250
+  REASON   EM=0 F1=0.000 ΔF1=-0.250
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.750
+  Support recall=0.50
+  Checkpoint saved (133/200)
+
+================================================================================
+[234/200] hotpotqa_train_233
+================================================================================
+What actor portrayed a character in a television series about a fictional race of superhumans appearing in American comic books published by Marvel Comics?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (134/200)
+
+================================================================================
+[235/200] hotpotqa_train_234
+================================================================================
+What comic book published the female superhero created by J. H. Williams III?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.500 ΔF1=+0.500
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (135/200)
+
+================================================================================
+[236/200] hotpotqa_train_235
+================================================================================
+What country of origin does Nick Kroll and Get Him to the Greek have in common?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (136/200)
+
+================================================================================
+[237/200] hotpotqa_train_236
+================================================================================
+The character portrayed in "Giuliani Time" is a real-life informal adviser to the White House in which area?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (137/200)
+
+================================================================================
+[238/200] hotpotqa_train_237
+================================================================================
+Thomas Harris is a novelist who is famous for creating which character?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.800
+  REASON   EM=0 F1=0.040 ΔF1=-0.760
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.200
+  Support recall=0.50
+  Checkpoint saved (138/200)
+
+================================================================================
+[239/200] hotpotqa_train_238
+================================================================================
+Who founded the college attended by Thomas Balston, member of the Whatman paper-making family?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.182
+  REASON   EM=0 F1=0.011 ΔF1=-0.170
+  RETRIEVE EM=0 F1=0.000 ΔF1=-0.182
+  Support recall=0.50
+  Checkpoint saved (139/200)
+
+================================================================================
+[240/200] hotpotqa_train_239
+================================================================================
+Joh Bruce Yeh founded a chamber ensemble who won a Grammy in 1985 for their recording of this work based on what Rusian folk tale?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.012 ΔF1=+0.012
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (140/200)
+
+================================================================================
+[241/200] hotpotqa_train_240
+================================================================================
+Which director is American, Mark L. Lester or Ken Loach?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (141/200)
+
+================================================================================
+[242/200] hotpotqa_train_241
+================================================================================
+Kerrygold Irish Cream Liqueur is owned by a company that mainly sells what type or product?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.013 ΔF1=+0.013
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (142/200)
+
+================================================================================
+[243/200] hotpotqa_train_242
+================================================================================
+The USS LST-510 is a ferry between New London and Orient but what is the population of Orient?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (143/200)
+
+================================================================================
+[244/200] hotpotqa_train_243
+================================================================================
+Which band has more members, Muse or The Raconteurs?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.014 ΔF1=+0.014
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (144/200)
+
+================================================================================
+[245/200] hotpotqa_train_244
+================================================================================
+Titus is the soundtrack to the film that starred which actors?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.167
+  REASON   EM=0 F1=0.167 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-0.167
+  Support recall=0.50
+  Checkpoint saved (145/200)
+
+================================================================================
+[246/200] hotpotqa_train_245
+================================================================================
+The producer of The Wreckage of Stars also produced albums for Texas in July, Everclear, and what other American metalcore band from Lancaster, Pennsylvania?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (146/200)
+
+================================================================================
+[247/200] hotpotqa_train_246
+================================================================================
+What magazine an American monthly food and lifestyle magazine founded in 1987, Cooking Light or Hot Rod?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (147/200)
+
+================================================================================
+[248/200] hotpotqa_train_247
+================================================================================
+Which tennis player has received a higher World singles ranking, Xavier Malisse or Virginia Wade?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.024 ΔF1=-0.976
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (148/200)
+
+================================================================================
+[249/200] hotpotqa_train_248
+================================================================================
+Atoms for Peace are an English-American experimental rock supergroup comprising Radiohead singer Thom Yorke, is an English musician and composer, best known as the singer and principal songwriter of which band?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (149/200)
+
+================================================================================
+[250/200] hotpotqa_train_249
+================================================================================
+What was the year founded of the football team that Aaron Galindo is currently a part of?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (150/200)
+
+================================================================================
+[251/200] hotpotqa_train_250
+================================================================================
+What is the nationality of the singer-songwriter who wrote the poetry collection Early Work ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (151/200)
+
+================================================================================
+[252/200] hotpotqa_train_251
+================================================================================
+Where does Lance Stephenson of the Indiana Pacers basketball team play his home games?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.111 ΔF1=+0.111
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (152/200)
+
+================================================================================
+[253/200] hotpotqa_train_252
+================================================================================
+Where did the father of Maria Brontë spend most of his adult life?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.012 ΔF1=+0.012
+  RETRIEVE EM=0 F1=0.133 ΔF1=+0.133
+  Support recall=0.50
+  Checkpoint saved (153/200)
+
+================================================================================
+[254/200] hotpotqa_train_253
+================================================================================
+What is the name of the architect who designed the Lincoln Memorial dedicated in 1922?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.032 ΔF1=+0.032
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (154/200)
+
+================================================================================
+[255/200] hotpotqa_train_254
+================================================================================
+Toronto's Insight Sports is partially owned by what Canadian businessman?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.400 ΔF1=+0.400
+  Support recall=1.00
+  Checkpoint saved (155/200)
+
+================================================================================
+[256/200] hotpotqa_train_255
+================================================================================
+Who was born first George Marshall or Allan Dwan ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (156/200)
+
+================================================================================
+[257/200] hotpotqa_train_256
+================================================================================
+The 2005 documentary "The Aristocrats" was dedicated to a comedian that received how many Emmy Awards?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (157/200)
+
+================================================================================
+[258/200] hotpotqa_train_257
+================================================================================
+The Nike Mercurial Vapor is a football shoe worn by which Colombian striker?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (158/200)
+
+================================================================================
+[259/200] hotpotqa_train_258
+================================================================================
+Lendley C. Black is Chancellor of a university offering how many majors?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (159/200)
+
+================================================================================
+[260/200] hotpotqa_train_259
+================================================================================
+West Ridge and the ridge that has IndependenceAvenue/Liberation Avenue as its eastern boundary are separated by what road? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (160/200)
+
+================================================================================
+[261/200] hotpotqa_train_260
+================================================================================
+What is the historical name of the acid that dissolves phenazine?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (161/200)
+
+================================================================================
+[262/200] hotpotqa_train_261
+================================================================================
+Who completed more books in their lifetime, Anne Frank or John Kennedy Toole?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.042 ΔF1=-0.958
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (162/200)
+
+================================================================================
+[263/200] hotpotqa_train_262
+================================================================================
+Die Meistersinger von Nürnberg and Iphigénie en Aulide, are which type of music drama?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.012 ΔF1=+0.012
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (163/200)
+
+================================================================================
+[264/200] hotpotqa_train_263
+================================================================================
+What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.500
+  REASON   EM=0 F1=0.400 ΔF1=-0.100
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.500
+  Support recall=0.50
+  Checkpoint saved (164/200)
+
+================================================================================
+[265/200] hotpotqa_train_264
+================================================================================
+What American professional basketball player born in 1986 was awarded the Dave Gavitt Trophy during the 2007 Big East Men's Basketball Championship? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.400 ΔF1=+0.400
+  Support recall=0.50
+  Checkpoint saved (165/200)
+
+================================================================================
+[266/200] hotpotqa_train_265
+================================================================================
+Where is the company that built Woodvale Historic District located?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.222 ΔF1=+0.222
+  Support recall=0.50
+  Checkpoint saved (166/200)
+
+================================================================================
+[267/200] hotpotqa_train_266
+================================================================================
+The Time: Night, is a novella by which Russian writer, novelist and playwright?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.800 ΔF1=+0.800
+  Support recall=0.50
+  Checkpoint saved (167/200)
+
+================================================================================
+[268/200] hotpotqa_train_267
+================================================================================
+From what country are both Maurice Newman and Macquarie University? 
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (168/200)
+
+================================================================================
+[269/200] hotpotqa_train_268
+================================================================================
+Were Up and The Watercolor released in the same year?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (169/200)
+
+================================================================================
+[270/200] hotpotqa_train_269
+================================================================================
+Which mentor in the 3rd Sa Re Ga Ma Pa Challenge died in Kokilaben hospital?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (170/200)
+
+================================================================================
+[271/200] hotpotqa_train_270
+================================================================================
+What city is located in Gauteng, South Africa with a suburb called Kew?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (171/200)
+
+================================================================================
+[272/200] hotpotqa_train_271
+================================================================================
+What electronic band's  song "Dangerous" was certified gold by the RIAA in May 2015?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.235 ΔF1=+0.235
+  Support recall=0.50
+  Checkpoint saved (172/200)
+
+================================================================================
+[273/200] hotpotqa_train_272
+================================================================================
+Are David Gordon Green and Larry Hagman both actors?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (173/200)
+
+================================================================================
+[274/200] hotpotqa_train_273
+================================================================================
+For which North American auto racing series launched by the Sports Car Club of America does Jack Baldwin drive a Porsche Cayman S?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.250 ΔF1=+0.250
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (174/200)
+
+================================================================================
+[275/200] hotpotqa_train_274
+================================================================================
+Are Calochone and Adlumia both plants?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.250 ΔF1=-0.750
+  RETRIEVE EM=0 F1=0.250 ΔF1=-0.750
+  Support recall=1.00
+  Checkpoint saved (175/200)
+
+================================================================================
+[276/200] hotpotqa_train_275
+================================================================================
+What year was the English actor and film producer born in who also starred in an adaptation with Renee Zellweger?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (176/200)
+
+================================================================================
+[277/200] hotpotqa_train_276
+================================================================================
+Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.027 ΔF1=-0.973
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (177/200)
+
+================================================================================
+[278/200] hotpotqa_train_277
+================================================================================
+ Which species, Cardwellia or Ochagavia, is native to South America?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=1 F1=1.000 ΔF1=+1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (178/200)
+
+================================================================================
+[279/200] hotpotqa_train_278
+================================================================================
+Are Grasshopper and Sake bomb both types of drinks?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (179/200)
+
+================================================================================
+[280/200] hotpotqa_train_279
+================================================================================
+Donington School F.C. was an English football club, based in which large village and civil parish in the South Holland district of Lincolnshire, England?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.021 ΔF1=+0.021
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (180/200)
+
+================================================================================
+[281/200] hotpotqa_train_280
+================================================================================
+Who achieved fame starring alongside John Richard Schneider in a television series?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (181/200)
+
+================================================================================
+[282/200] hotpotqa_train_281
+================================================================================
+Who was born first, Joe Manganiello or Kirk Kerkorian?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.118 ΔF1=+0.118
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (182/200)
+
+================================================================================
+[283/200] hotpotqa_train_282
+================================================================================
+Lee Il-hyung's first feature film was released by which company ?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (183/200)
+
+================================================================================
+[284/200] hotpotqa_train_283
+================================================================================
+Rick Seibold has worked with what artist known for her role in "Big Time Rush"?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (184/200)
+
+================================================================================
+[285/200] hotpotqa_train_284
+================================================================================
+Where is the band that wrote "The Drug in Me Is You" based in?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (185/200)
+
+================================================================================
+[286/200] hotpotqa_train_285
+================================================================================
+Who wrote and directed the film in which Adam Beach played Slipknot?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (186/200)
+
+================================================================================
+[287/200] hotpotqa_train_286
+================================================================================
+Alamgir joined Meesha Shafi, Strings, Ali Azmat and Shahzad Hasan as a judge on which popular show?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (187/200)
+
+================================================================================
+[288/200] hotpotqa_train_287
+================================================================================
+What network is the reality TV Show that features American former professional baseball left fielder who played 22 seasons in Major League Baseball (MLB) with the Pittsburgh Pirates and San Francisco Giants?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.667
+  REASON   EM=0 F1=0.000 ΔF1=-0.667
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.333
+  Support recall=0.50
+  Checkpoint saved (188/200)
+
+================================================================================
+[289/200] hotpotqa_train_288
+================================================================================
+What is the name of the Los Angeles resident who directed a 2016 American superhero film about a surgeon who learns the mystic arts after a career-ending car accident?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=1.00
+  Checkpoint saved (189/200)
+
+================================================================================
+[290/200] hotpotqa_train_289
+================================================================================
+Emprise Bank has branches in a city situated along what river?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.500
+  REASON   EM=0 F1=0.500 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-0.500
+  Support recall=0.50
+  Checkpoint saved (190/200)
+
+================================================================================
+[291/200] hotpotqa_train_290
+================================================================================
+Who represents the district that Gawthorpe is in?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (191/200)
+
+================================================================================
+[292/200] hotpotqa_train_291
+================================================================================
+George Palmer Putnam, was an American publisher, author and explorer, known for his marriage to who, which American aviation pioneer and author, and was the first female aviator to fly solo across the Atlantic Ocean?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.051 ΔF1=+0.051
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (192/200)
+
+================================================================================
+[293/200] hotpotqa_train_292
+================================================================================
+Emma Rose Kenney's roll in a Blue Sky Studios produced film earned how much money?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.500
+  REASON   EM=0 F1=0.000 ΔF1=-0.500
+  RETRIEVE EM=0 F1=0.500 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (193/200)
+
+================================================================================
+[294/200] hotpotqa_train_293
+================================================================================
+The President of Egypt that changed the Hamayouni Decree was born in what year?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (194/200)
+
+================================================================================
+[295/200] hotpotqa_train_294
+================================================================================
+Is Lysichiton and Ageratum geus in the same family?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (195/200)
+
+================================================================================
+[296/200] hotpotqa_train_295
+================================================================================
+A 2001 Indian epic sports-drama film starred an actor who was also know for his role in what 1999 movie?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=+0.000
+  Support recall=0.50
+  Checkpoint saved (196/200)
+
+================================================================================
+[297/200] hotpotqa_train_296
+================================================================================
+Huddersfield Giants R.L.F.C. are an English professional rugby league club from Huddersfield, West Yorkshire, the birthplace of rugby league, who play in the Super League competition, they play their home games at the Kirklees Stadium which is shared with Huddersfield Town F.C., is a multi-use sports stadium in Huddersfield in West Yorkshire, in which country?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=1 F1=1.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+0.000
+  Support recall=1.00
+  Checkpoint saved (197/200)
+
+================================================================================
+[298/200] hotpotqa_train_297
+================================================================================
+Javier Mora, is a Mexican boxer in the Heavyweight division, he was defeated by Alexander Vladimirovich "Sasha" Povetkin, by a 5-round TKO, in which country?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.000 ΔF1=+0.000
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (198/200)
+
+================================================================================
+[299/200] hotpotqa_train_298
+================================================================================
+Dixit Dominus is a psalm setting by who, which was a German, later British, baroque composer who spent the bulk of his career in London, becoming well known for his operas, oratorios, anthems, and organ concertos?
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=0 F1=0.000
+  REASON   EM=0 F1=0.035 ΔF1=+0.035
+  RETRIEVE EM=1 F1=1.000 ΔF1=+1.000
+  Support recall=0.50
+  Checkpoint saved (199/200)
+
+================================================================================
+[300/200] hotpotqa_train_299
+================================================================================
+Who is the Russian figure skater who danced with a Russian pair skater and in 1988 and 1994.
+  Running BASE...
+  Running REASON...
+  Running RETRIEVE...
+  BASE     EM=1 F1=1.000
+  REASON   EM=0 F1=0.000 ΔF1=-1.000
+  RETRIEVE EM=0 F1=0.000 ΔF1=-1.000
+  Support recall=0.50
+  Checkpoint saved (200/200)
+
+================================================================================
+TRACE GENERATION COMPLETE
+================================================================================
+Rows:   200
+Output: data/traces/hotpotqa_100_299.csv
+Checkpoint: data/traces/hotpotqa_100_299_checkpoint.csv

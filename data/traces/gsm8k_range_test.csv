@@ -1,0 +1,78 @@
+task_id,dataset,question,ground_truth,base_answer,base_quality,base_input_tokens,base_output_tokens,base_total_tokens,base_decoding_steps,base_latency_ms,base_cuda_time_ms,base_inference_wall_ms,base_peak_memory_mb,base_peak_extra_memory_mb,base_avg_power_w,base_peak_power_w,base_energy_j,base_avg_gpu_utilization,base_peak_gpu_utilization,base_avg_memory_utilization,stop_quality,delta_stop,stop_additional_tokens,stop_additional_latency_ms,stop_additional_cuda_time_ms,stop_additional_energy_j,stop_path_total_tokens,stop_path_total_latency_ms,stop_path_total_energy_j,reason_answer,reason_quality,delta_reason,reason_input_tokens,reason_output_tokens,reason_total_tokens,reason_decoding_steps,reason_latency_ms,reason_cuda_time_ms,reason_inference_wall_ms,reason_peak_memory_mb,reason_peak_extra_memory_mb,reason_avg_power_w,reason_peak_power_w,reason_energy_j,reason_avg_gpu_utilization,reason_peak_gpu_utilization,reason_avg_memory_utilization,reason_path_total_tokens,reason_path_total_latency_ms,reason_path_total_energy_j
+gsm8k_train_100,gsm8k,"A craft store makes a third of its sales in the fabric section, a quarter of its sales in the jewelry section, and the rest in the stationery section. They made 36 sales today. How many sales were in the stationery section?",15,"0.1 * 36 + 0.25 * 36 + 0.375 * 36 = 24
+
+FINAL_ANSWER: 24",0.0,120,41,161,41,1732.7851669997472,1731.279296875,1732.7851669997472,2965.306640625,20.02734375,41.227666666666664,60.324,70.48266177485486,34.63636363636363,65.0,28.363636363636363,0.0,0.0,0,0.0,0.0,0.0,161,1732.7851669997472,70.48266177485486,"To determine how many sales were in the stationery section, we need to follow these steps:
+
+1. **Calculate the number of sales in the fabric section:**
+   - The fabric section receives one-third of the total sales.
+   - Total sales = 36
+   - Sales in fabric section = \(\frac{1}{3} \times 36\)
+
+2. **Calculate the number of sales in the jewelry section:**
+   - The jewelry section receives one-quarter of the total sales.
+   - Sales in jewelry section = \(\frac{1}{4} \times 36\)
+
+3. **Determine the remaining sales for the stationery section:**
+   - Subtract the sales from the fabric and jewelry sections from the total sales to find the sales in the stationery section.
+
+Let's perform the calculations:
+
+1. **Sales in the fabric section:**
+   \[
+   \text{Sales in fabric section} = \frac{1}{3} \times 36 = 12
+   \]
+
+2. **Sales in the jewelry section:**
+   \[
+   \text{Sales in jewelry section} = \frac{1}{4} \times 36 = 9
+   \]
+
+3. **Sales in the stationery section:**
+   \[
+   \text{Sales in stationery section} = \text{Total sales} - (\text{Sales in fabric section} + \text{Sales in jewelry section})
+   \]
+   \[
+   \text{Sales in stationery section} = 36 - (12 + 9) = 36 - 21 = 15
+   \]
+
+Thus, the number of sales in the stationery section is \(15\).
+
+**FINAL_ANSWER:** 15",1.0,1.0,127,376,503,376,9352.85878600007,9352.9853515625,9352.85878600007,2970.18212890625,15.77783203125,60.280234636871505,63.65,563.8447197868038,64.3072625698324,70.0,60.70949720670391,664,11085.643952999817,634.3273815616586
+gsm8k_train_101,gsm8k,"Marcy is a makeup artist and has agreed to do some makeup for her friend's wedding. The only makeup she has limited stock of is lip gloss so she counts how many tubes she needs. Each tube of lip gloss will hold enough lip gloss for 3 people's makeup. Marcy decides to bring 6 tubs of lip gloss, each of which holds 2 tubes of lip gloss, and this will be the exact amount she needs for everyone's makeup. How many people is Marcy painting with makeup?",36,"6 * 2 * 3 = 36
+
+FINAL_ANSWER: 36",1.0,173,20,193,20,520.1503230000526,520.0006103515625,520.1503230000526,2970.12255859375,15.71728515625,58.3732,67.779,28.22843582275228,58.6,66.0,50.8,1.0,0.0,0,0.0,0.0,0.0,193,520.1503230000526,28.22843582275228,"To determine how many people Marcy is painting with makeup, we need to follow these steps:
+
+1. Calculate the total number of tubes of lip gloss Marcy brings.
+2. Determine how many people can be painted with one tube of lip gloss.
+3. Multiply the number of tubes by the number of people that can be painted with one tube to find out how many people Marcy is painting with makeup.
+
+Step 1: Calculate the total number of tubes of lip gloss Marcy brings.
+Marcy brings 6 tubs of lip gloss, and each tub contains 2 tubes of lip gloss.
+Total number of tubes = Number of tubs × Tubes per tub
+Total number of tubes = 6 × 2 = 12 tubes
+
+Step 2: Determine how many people can be painted with one tube of lip gloss.
+Each tube of lip gloss is sufficient for 3 people.
+Number of people per tube = 3 people
+
+Step 3: Multiply the number of tubes by the number of people that can be painted with one tube to find out how many people Marcy is painting with makeup.
+Total number of people = Total number of tubes × People per tube
+Total number of people = 12 × 3 = 36 people
+
+Therefore, Marcy is painting makeup for 36 people.",1.0,0.0,180,270,450,270,6667.341202999523,6667.38525390625,6667.341202999523,2970.7578125,16.3525390625,61.5611015625,65.429,409.1677836582929,64.71875,71.0,60.9765625,643,7187.491525999576,437.39621948104514
+gsm8k_train_102,gsm8k,Ellie has found an old bicycle in a field and thinks it just needs some oil to work well again.  She needs 10ml of oil to fix each wheel and will need another 5ml of oil to fix the rest of the bike. How much oil does she need in total to fix the bike?,25,25,1.0,134,3,137,3,91.91946200007806,91.81731414794922,91.91946200007806,2966.580078125,12.1748046875,50.617,50.617,2.638055489998178,69.0,69.0,59.0,1.0,0.0,0,0.0,0.0,0.0,137,91.91946200007806,2.638055489998178,"To solve this problem, we need to calculate the total amount of oil Ellie needs for both wheels and the rest of the bike.
+
+Step 1: Calculate the oil needed for one wheel.
+- Oil needed per wheel = 10 ml
+
+Step 2: Calculate the oil needed for two wheels.
+- Oil needed for two wheels = 10 ml/wheel × 2 wheels = 20 ml
+
+Step 3: Add the oil needed for the rest of the bike.
+- Oil needed for the rest of the bike = 5 ml
+
+Step 4: Calculate the total oil needed.
+- Total oil needed = Oil for two wheels + Oil for the rest of the bike
+- Total oil needed = 20 ml + 5 ml = 25 ml
+
+Therefore, the FINAL ANSWER is 25 ml.",1.0,0.0,141,173,314,173,4295.867506999457,4295.806640625,4295.867506999457,2967.21630859375,12.81103515625,61.59876829268293,65.061,261.6066805764992,64.1951219512195,69.0,59.90243902439025,451,4387.786968999535,264.24473606649735

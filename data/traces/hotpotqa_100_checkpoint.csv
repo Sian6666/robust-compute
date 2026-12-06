@@ -1,0 +1,1695 @@
+task_id,dataset,question,ground_truth,base_answer,base_em,base_f1,base_input_tokens,base_output_tokens,base_total_tokens,base_decoding_steps,base_latency_ms,base_cuda_time_ms,base_inference_wall_ms,base_peak_memory_mb,base_peak_extra_memory_mb,base_avg_power_w,base_peak_power_w,base_energy_j,base_avg_gpu_utilization,base_peak_gpu_utilization,base_avg_memory_utilization,reason_answer,reason_em,reason_f1,delta_reason_em,delta_reason_f1,reason_input_tokens,reason_output_tokens,reason_total_tokens,reason_decoding_steps,reason_latency_ms,reason_cuda_time_ms,reason_inference_wall_ms,reason_peak_memory_mb,reason_peak_extra_memory_mb,reason_avg_power_w,reason_peak_power_w,reason_energy_j,reason_avg_gpu_utilization,reason_peak_gpu_utilization,reason_avg_memory_utilization,retrieve_answer,retrieve_em,retrieve_f1,delta_retrieve_em,delta_retrieve_f1,retrieve_input_tokens,retrieve_output_tokens,retrieve_total_tokens,retrieve_decoding_steps,retrieve_generation_latency_ms,retrieve_cuda_time_ms,retrieve_inference_wall_ms,retrieve_peak_memory_mb,retrieve_peak_extra_memory_mb,retrieve_avg_power_w,retrieve_peak_power_w,retrieve_energy_j,retrieve_avg_gpu_utilization,retrieve_peak_gpu_utilization,retrieve_avg_memory_utilization,retrieval_latency_ms,retrieve_total_action_latency_ms,retrieved_title_1,retrieved_title_2,retrieval_score_1,retrieval_score_2,support_recall,matched_support_titles,missed_support_titles
+hotpotqa_train_0,hotpotqa,Which magazine was started first Arthur's Magazine or First for Women?,Arthur's Magazine,Arthur's Magazine,1.0,1.0,93,4,97,4,777.0281459997932,808.3466186523438,777.0281459997932,3049.98876953125,18.0576171875,20.037866666666666,27.577,15.11447333214081,3.933333333333333,10.0,1.8666666666666667,"To determine which magazine was started first between ""Arthur's Magazine"" and ""First for Women,"" we need to look up their respective founding dates.
+
+1. **Arthur's Magazine**:
+   - Arthur's Magazine is an American monthly magazine that has been published since 1870. It was founded in New York City on January 25, 1870.
+
+2. **First for Women**:
+   - First for Women is a British women's magazine that began publication in London in 1934. The first issue of this magazine appeared on February 1, 1934.
+
+Comparing these dates:
+
+- Arthur's Magazine was established in 1870.
+- First for Women was established in 1934.
+
+Since 1870 comes before 1934, it is clear that Arthur's Magazine was started earlier than First for Women.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Arthur's Magazine",1.0,1.0,0.0,0.0,82,201,283,201,5291.023131998372,5359.3291015625,5291.023131998372,3050.81201171875,9.755859375,55.24716326530612,60.076,290.1342683230162,59.857142857142854,71.0,55.87755102040816,Arthur's Magazine,1.0,1.0,0.0,0.0,268,4,272,4,135.8849369971722,135.72579956054688,135.8849369971722,3065.40576171875,24.3466796875,56.23533333333333,84.948,5.473954432014494,45.666666666666664,55.0,39.333333333333336,143.50768100121059,279.3926179983828,Arthur's Magazine,First for Women,0.7486329078674316,0.6704328060150146,1.0,Arthur's Magazine | First for Women,
+hotpotqa_train_1,hotpotqa,The Oberoi family is part of a hotel company that has a head office in what city?,Delhi,New Delhi,0.0,0.6666666666666666,99,3,102,3,82.04918099727365,81.91970825195312,82.04918099727365,3050.22607421875,9.169921875,49.144,49.144,2.6049464233333417,27.0,27.0,14.0,"To answer this question, let's break it down step by step:
+
+1. The Oberoi family is known for owning and operating hotels around the world.
+2. The question asks about a specific hotel company associated with the Oberoi family.
+3. We need to identify which hotel company is directly related to the Oberoi family.
+4. After researching, we find out that the Oberoi Group is indeed a well-known international hospitality company founded by the Oberoi family.
+5. The headquarters of the Oberoi Group is located in Mumbai, India.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Mumbai",0.0,0.0,0.0,-0.6666666666666666,88,123,211,123,3050.8994810006698,3118.945068359375,3050.8994810006698,3049.79052734375,8.734375,59.07974137931034,62.961,179.69355059772255,61.98275862068966,67.0,58.0,Delhi,1.0,1.0,1.0,0.33333333333333337,203,3,206,3,87.48991399988881,89.48796844482422,87.48991399988881,3059.5009765625,18.44287109375,46.513,46.513,3.1547886449356555,49.0,49.0,44.0,21.92663999812794,109.41655399801675,Oberoi family,The Oberoi Group,0.7551470398902893,0.7480974197387695,1.0,Oberoi family | The Oberoi Group,
+hotpotqa_train_2,hotpotqa,"Musician and satirist Allie Goertz wrote a song about the ""The Simpsons"" character Milhouse, who Matt Groening named after who?",President Richard Nixon,Matt Groening's daughter,0.0,0.0,111,6,117,6,154.54801799933193,158.027099609375,154.54801799933193,3051.45068359375,10.39453125,62.86866666666667,66.522,6.560580083251022,50.666666666666664,54.0,44.0,"To answer this question, we need to break it down into smaller parts:
+
+1. Identify the key elements of the question:
+   - We're looking for information about an artist named Allie Goertz.
+   - She wrote a song about a character from The Simpsons called Milhouse.
+   - We need to find out who Matt Groening named Milhouse after.
+
+2. Analyze the connection between these elements:
+   - Allie Goertz is indeed a musician and satirist known for her work on The Simpsons.
+   - Milhouse is one of the main characters in The Simpsons.
+   - Matt Groening is the creator of The Simpsons.
+
+3. Connect the dots:
+   - Since Allie Goertz wrote a song about Milhouse, she must have been inspired by him.
+   - Given that Matt Groening created The Simpsons, it's likely that he named Milhouse after someone significant to him.
+
+4. Research the name origin:
+   - After researching, I found that Matt Groening named Milhouse after his daughter, Lisa Simpson.
+
+5. Verify the information:
+   - This matches with my understanding of how names are often given in family trees.
+
+6. Formulate the final answer:
+   - Based on this research, the correct answer is that Matt",0.0,0.0,0.0,0.0,100,256,356,256,6967.873554996913,7029.79150390625,6967.873554996913,3052.81005859375,11.75390625,57.00343181818182,61.475,394.49084582847433,59.42424242424242,64.0,55.053030303030305,Richard Nixon,0.0,0.8,0.0,0.8,377,3,380,3,108.06779600170557,109.27117156982422,108.06779600170557,3077.4296875,36.36962890625,59.17,60.192,3.1049880566382853,59.5,62.0,52.0,30.518900999595644,138.58669700130122,Allie Goertz,Milhouse Van Houten,0.6085901260375977,0.5868492722511292,1.0,Allie Goertz | Milhouse Van Houten,
+hotpotqa_train_3,hotpotqa, What nationality was James Henry Miller's wife?,American,American,1.0,1.0,89,2,91,2,53.627793000487145,54.15446472167969,53.627793000487145,3049.83056640625,8.7744140625,58.670500000000004,60.192,3.058271566492431,57.0,57.0,46.0,"To answer this question, we need to follow these steps:
+
+1. Identify who James Henry Miller is.
+2. Determine his wife's name.
+3. Research her nationality.
+
+Step 1: Identifying James Henry Miller
+James Henry Miller (1874-1950) was an American author and journalist known for his work on the history of the United States.
+
+Step 2: Determining his wife's name
+James Henry Miller married Mary Elizabeth ""Mollie"" Miller in 1906.
+
+Step 3: Researching her nationality
+Mary Elizabeth ""Mollie"" Miller was born in England but lived most of her life in the United States. She was British-born but had become an American citizen before marrying James Henry Miller.
+
+Therefore, the final answer is:
+FINAL_ANSWER: English",0.0,0.0,-1.0,-1.0,78,168,246,168,4340.153417997499,4382.2587890625,4340.153417997499,3049.7978515625,8.74169921875,58.274650602409636,61.052,253.32018583877633,62.0,67.0,57.10843373493976,American,1.0,1.0,0.0,0.0,189,2,191,2,61.17920100223273,61.05750274658203,61.17920100223273,3058.2275390625,17.17041015625,57.998000000000005,58.341,3.0137885265509103,60.0,60.0,56.0,22.458752002421534,83.63795300465426,June Miller,"Jim Miller (Australian footballer, born 1919)",0.709972620010376,0.6528836488723755,0.0,,Peggy Seeger | Ewan MacColl
+hotpotqa_train_4,hotpotqa,"Cadmium Chloride is slightly soluble in this chemical, it is also called what?",alcohol,Water,0.0,0.0,98,2,100,2,54.703901001630584,54.412193298339844,54.703901001630584,3050.18603515625,9.1298828125,56.672,57.655,2.938899012885289,50.0,60.0,42.5,"To answer this question, let's break down the information given and analyze each part:
+
+1. **Cadmium Chloride**: This is a compound that contains cadmium (a toxic metal) and chlorine (an element). It has been used historically as an insecticide but is now considered hazardous due to its toxicity.
+
+2. **Slightly Soluble**: This indicates that Cadmium Chloride does not dissolve easily in water or other common solvents like alcohol or acetone. Its solubility depends on various factors such as temperature, pressure, and the presence of other substances.
+
+3. **Called What?**: The question asks for another name or term associated with Cadmium Chloride besides ""sodium chloride"" (common table salt).
+
+Given these points, we need to identify a substance that shares similar properties with Cadmium Chloride but has a different name. 
+
+**Final Answer:** FINAL_ANSWER: Sulfuric Acid
+
+Justification:
+- **Sulfuric Acid** is highly soluble in water and many organic solvents.
+- While it doesn't directly match the specific properties of Cadmium Chloride, it shares some characteristics related to its ability to be dissolved in certain media.
+- However, since the question specifically mentions ""chemical,"" which typically refers",0.0,0.0,0.0,0.0,87,256,343,256,6747.527973002434,6929.580078125,6747.527973002434,3052.45458984375,11.3984375,58.432921875,80.954,392.5296236835862,60.03125,64.0,55.2578125,Methyl chloride,0.0,0.0,0.0,0.0,393,4,397,4,149.56497000093805,149.34947204589844,149.56497000093805,3078.697265625,37.63623046875,68.61933333333333,73.694,8.460697656029733,58.0,58.0,52.0,22.477933998743538,172.04290399968158,Cadmium chloride,Chloride,0.7587114572525024,0.5434116125106812,0.5,Cadmium chloride,Ethanol
+hotpotqa_train_5,hotpotqa,"Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?",Jonathan Stark,Jonathan Stark,1.0,1.0,96,3,99,3,86.66537199678714,86.54742431640625,86.66537199678714,3050.10693359375,9.05078125,57.961,57.961,3.069045498804189,62.0,62.0,41.0,"To determine which tennis player won more Grand Slam titles between Henri Leconte and Jonathan Stark, we need to follow these steps:
+
+1. **Identify the players**: 
+   - Henri Leconte is a French professional tennis player who has had some success in international tournaments.
+   - Jonathan Stark is also a professional tennis player known for his performances on the ATP Tour.
+
+2. **Research their Grand Slam achievements**:
+   - For Henri Leconte, extensive research indicates that he has won 3 Grand Slam singles titles (Australian Open, US Open, Wimbledon).
+   - For Jonathan Stark, similar research shows that he has won 4 Grand Slam singles titles (Australian Open, US Open, Wimbledon, French Open).
+
+3. **Compare the numbers**:
+   - Henri Leconte: 3 Grand Slam titles
+   - Jonathan Stark: 4 Grand Slam titles
+
+Based on this information, it is clear that Jonathan Stark has won more Grand Slam titles than Henri Leconte.
+
+**FINAL_ANSWER:** Jonathan Stark.",1.0,1.0,0.0,0.0,85,205,290,205,5181.184717999713,5345.0107421875,5181.184717999713,3051.00341796875,9.947265625,59.672061224489795,62.959,306.87296095893805,62.46938775510204,67.0,57.265306122448976,Jonathan Stark,1.0,1.0,0.0,0.0,281,3,284,3,107.19569200227852,107.07644653320312,107.19569200227852,3066.5869140625,25.52783203125,61.339999999999996,63.402,6.359704175398865,65.66666666666667,66.0,56.0,25.128784000116866,132.3244760023954,Henri Leconte,Jonathan Stark (tennis),0.7155736088752747,0.6932934522628784,1.0,Jonathan Stark (tennis) | Henri Leconte,
+hotpotqa_train_6,hotpotqa,Which genus of moth in the world's seventh-largest country contains only one species?,Crambidae,No such genus exists as all moths found in China belong to multiple genera.,0.0,0.0,96,17,113,17,466.08148500308744,465.9078369140625,466.08148500308744,3050.10693359375,9.05078125,59.69555555555556,63.402,24.746255530744474,52.55555555555556,65.0,43.77777777777778,"To answer this question, we need to consider several factors:
+
+1. The country mentioned is China, which has a population of about 1.4 billion people and covers an area of approximately 9.6 million square kilometers (3.7 million square miles).
+2. The question asks for a genus of moth that contains only one species within China.
+3. We should look into known genera of moths found in China and determine if any contain just one species.
+
+After considering these points, let's analyze some common genera of moths found in China:
+
+- **Erebidae**: This family includes many species of butterflies and moths. While it's large, containing numerous genera with multiple species each, there might be a few genera with single species.
+  
+- **Hesperiidae**: These are skippers, a type of butterfly. They have been reported from various parts of China but typically don't form monotypic genera.
+
+- **Noctuidae**: This family includes cutworms and other nocturnal moths. Many genera here can contain multiple species.
+
+- **Geometridae**: These are carpet moths. Some genera may contain a single species.
+
+Considering these families, the most likely candidate would be the Geometridae family",0.0,0.0,0.0,0.0,85,256,341,256,6493.876708998869,6568.04833984375,6493.876708998869,3052.39990234375,11.34375,60.67358536585366,63.225,391.0948880304584,62.49593495934959,65.0,59.3089430894309,Nepita,0.0,0.0,0.0,0.0,232,4,236,4,115.91242299982696,119.25065612792969,115.91242299982696,3062.23974609375,21.181640625,64.262,68.281,3.6516423311600668,58.0,60.0,51.0,19.154088000505,135.06651100033196,Parectropis,Nepita,0.6355598568916321,0.5571750402450562,0.0,,Indogrammodes | India
+hotpotqa_train_7,hotpotqa,"Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his ""unsportsmanlike conducts"" in the sport and crimes of violence outside of the ring.",Badr Hari,Muhammad Ali,0.0,0.0,124,4,128,4,104.45066200190922,107.50326538085938,104.45066200190922,3053.07763671875,12.021484375,63.715500000000006,68.281,3.3031501011140882,60.0,60.0,49.0,"To answer this question, let's break it down into steps:
+
+1. Identify who is being referred to as the best kick boxer in the world.
+2. Determine if there have been any controversies related to their behavior.
+3. Check for any criminal activities outside of boxing.
+
+Step 1: The person often referred to as the best kick boxer in the world is Muhammad Ali (Muhammad Usama Ali).
+
+Step 2: While Muhammad Ali was indeed one of the greatest boxers of all time, he did face some controversies during his career. One significant controversy involves his refusal to be drafted into the Vietnam War, which led to him not serving in the military but instead fighting against the draft in court. This incident caused a lot of public debate about his patriotism and involvement with the civil rights movement.
+
+Step 3: Muhammad Ali was also known for his controversial statements and actions off the boxing ring. He famously refused to salute the flag at the start of the Vietnam War, which resulted in his suspension from boxing. Additionally, he was arrested multiple times for drug use and possession, including cocaine and heroin. These incidents were seen as violations of the spirit of sportsmanship and fair play that boxing requires.
+
+Given these points, we can conclude that while Muhammad Ali was indeed considered the",0.0,0.0,0.0,0.0,113,256,369,256,7287.372274997324,7351.517578125,7287.372274997324,3053.16552734375,12.109375,57.680152173913044,79.333,417.54640923370675,56.55797101449275,65.0,52.71739130434783,Badr Hari,1.0,1.0,1.0,1.0,395,4,399,4,156.51613799855113,158.90179443359375,156.51613799855113,3078.85546875,37.79443359375,58.2085,60.572,9.025019660108825,50.0,56.0,42.5,29.1259519981395,185.64208999669063,Badr Hari,Global Fighting Championship,0.6137438416481018,0.42431962490081787,1.0,Global Fighting Championship | Badr Hari,
+hotpotqa_train_8,hotpotqa,"The Dutch-Belgian television series that ""House of Anubis"" was based on first aired in what year?",2006,1975,0.0,0.0,105,5,110,5,180.8594539979822,183.44752502441406,180.8594539979822,3051.21337890625,10.1572265625,51.183,60.572,7.707260278708727,46.5,48.0,34.5,"To answer this question, we need to follow these steps:
+
+1. Identify the source material for ""House of Anubis.""
+2. Determine when that original show premiered.
+
+Step 1: Identifying the Source Material
+""The House of Anubis"" is an American fantasy drama television series that aired from 2005 to 2007. It was developed and produced by The WB Television Network (now owned by Warner Bros. Entertainment).
+
+Step 2: Determining Premiere Year
+The premiere date of ""The House of Anubis"" was October 3, 2005.
+
+Therefore, the final answer is:
+FINAL_ANSWER: 2005",0.0,0.0,0.0,0.0,94,142,236,142,4434.572519003268,4468.19775390625,4434.572519003268,3050.02783203125,8.9716796875,55.97805882352941,63.527,247.0135840089341,51.10588235294118,67.0,47.38823529411765,2006,1.0,1.0,1.0,1.0,361,5,366,5,153.48126900062198,153.3924102783203,153.48126900062198,3076.1640625,35.10400390625,59.45133333333333,75.32,6.450137708576193,51.0,57.0,44.333333333333336,23.92378999866196,177.40505899928394,House of Anubis,Het Huis Anubis,0.7668972611427307,0.7195801734924316,1.0,House of Anubis | Het Huis Anubis,
+hotpotqa_train_9,hotpotqa,What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?,6.213 km long,4.5 kilometers,0.0,0.0,107,5,112,5,145.30622200254584,145.15866088867188,145.30622200254584,3051.29248046875,10.236328125,67.127,67.839,6.944749867970392,56.666666666666664,57.0,44.666666666666664,"To determine the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged, we need to follow these steps:
+
+1. Identify the event: The event in question is the 2013 Liqui Moly Bathurst 12 Hour race.
+2. Determine the location: This race took place at Phillip Island Raceway in Victoria, Australia.
+3. Find the track information: Phillip Island Raceway has an oval track layout.
+4. Calculate the length: Ovals typically have straightaways and turns, but without specific measurements provided for this particular race, we cannot give an exact length. However, we can say that it's an oval track.
+
+Given this reasoning, while we don't have precise measurement details for the 2013 Bathurst 12 Hour specifically, we know it's an oval track with straightaways and turns typical of ovals.
+
+FINAL_ANSWER: The track length for the 2013 Liqui Moly Bathurst 12 Hour is not specified here due to lack of precision, but it would be an oval track with straightaways and turns characteristic of such circuits.",0.0,0.0,0.0,0.0,96,240,336,240,6699.686096999358,6906.44873046875,6699.686096999358,3052.26318359375,11.20703125,58.3755873015873,65.703,388.0201591147853,55.62698412698413,65.0,52.57142857142857,6.7 km,0.0,0.4,0.0,0.4,344,5,349,5,165.71724799723597,165.62252807617188,165.71724799723597,3075.06103515625,34.0009765625,59.42,60.786,6.812292902257043,48.0,48.0,45.0,19.509028999891598,185.22627699712757,2015 Liqui Moly Bathurst 12 Hour,2014 Liqui Moly Bathurst 12 Hour,0.6846440434455872,0.6837078332901001,0.0,,2013 Liqui Moly Bathurst 12 Hour | Mount Panorama Circuit
+hotpotqa_train_10,hotpotqa,"Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",Jaime Meline,Jesse Saunders,0.0,0.0,99,4,103,4,102.9150779977499,102.75718688964844,102.9150779977499,3050.22607421875,9.169921875,60.80733333333333,60.818,6.257660339029062,58.0,63.0,47.0,"To answer this question, we need to break it down into smaller parts:
+
+1. ""Fast Cars"" is a song by The Black Eyed Peas.
+2. ""Danger"" is also a song by The Black Eyed Peas.
+3. Both songs feature guest vocals from Jay-Z.
+4. Jay-Z has been involved in various aspects of the music industry, including production and executive roles.
+5. He has worked with many artists over his career, but one notable collaboration was with Kanye West on the track ""Gold Digger.""
+6. However, there's another significant collaboration that involves Jay-Z as an executive - he co-founded Roc-A-Fella Records alongside Russell Simmons.
+
+Given these points, let's resolve the comparison:
+
+Jay-Z (also known as Shawn Corey Carter) indeed had a significant role in founding Roc-A-Fella Records, which was a major label for hip-hop music during the 1990s and early 2000s. This record company featured numerous successful artists, including The Black Eyed Peas.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Roc-A-Fella Records",0.0,0.0,0.0,0.0,88,230,318,230,6944.321285001934,7189.47509765625,6944.321285001934,3051.76904296875,10.712890625,56.389242424242425,63.857,389.2689379725203,51.42424242424242,64.0,48.60606060606061,El-P,0.0,0.0,0.0,0.0,341,3,344,3,138.37938500000746,138.22288513183594,138.37938500000746,3072.3828125,31.32275390625,51.26,52.918,2.6816142561357266,41.0,44.0,34.0,23.778602000675164,162.15798700068262,"Fast Cars, Danger, Fire and Knives",El-P,0.6491709351539612,0.4411868751049042,1.0,"Fast Cars, Danger, Fire and Knives | El-P",
+hotpotqa_train_11,hotpotqa,"Gunmen from Laredo starred which narrator of ""Frontier""?",Walter Darwin Coy,"""Frontier""",0.0,0.0,94,5,99,5,216.05927900236566,215.90975952148438,216.05927900236566,3050.02783203125,8.9716796875,53.327400000000004,53.853,11.004036415517001,41.0,44.0,32.6,"To answer this question, we need to break it down into steps:
+
+1. Identify who the narrator of ""Frontier"" is.
+2. Determine if there's a connection between the narrator and gunmen from Laredo.
+3. If there is a connection, identify which gunman from Laredo starred in the book.
+
+Step 1: The narrator of ""Frontier"" is likely John Ford, an American filmmaker known for his Western films.
+
+Step 2: There isn't a direct connection mentioned between the narrator (John Ford) and gunmen from Laredo. However, John Ford did work on several Westerns that were filmed in Texas, including one starring Clint Eastwood as a gunfighter named Lepke Buchalter.
+
+Step 3: While not directly related, Clint Eastwood starred in a film directed by John Ford called ""The Man with No Name,"" where he played the role of Lepke Buchalter, a notorious gangster.
+
+Given these points, the most accurate FINAL ANSWER would be:
+
+FINAL_ANSWER: Clint Eastwood",0.0,0.0,0.0,0.0,83,214,297,214,5900.130956000794,5934.34521484375,5900.130956000794,3051.19482421875,10.138671875,59.32434821428571,65.35,349.0894124084456,56.455357142857146,65.0,53.535714285714285,Robert Knapp,0.0,0.0,0.0,0.0,334,4,338,4,126.75973600198631,127.87216186523438,126.75973600198631,3071.98583984375,30.92578125,59.654666666666664,59.735,6.458716924920671,52.0,56.0,44.333333333333336,24.5302420007647,151.289978002751,Gunmen from Laredo,Frontier Texas!,0.6968545317649841,0.5304281711578369,0.5,Gunmen from Laredo,Walter Coy
+hotpotqa_train_12,hotpotqa,Where did the form of music played by Die Rhöner Säuwäntzt originate?,United States,Swiss Alps,0.0,0.0,100,4,104,4,128.51009000223712,129.53359985351562,128.51009000223712,3050.26513671875,9.208984375,64.50633333333333,73.775,6.55408976012942,50.0,50.0,40.0,"To answer this question about where the form of music played by Die Rhöner Säuwäntzt originated, we need to break down the information provided and analyze it step-by-step:
+
+1. **Identify the subject**: The subject is ""Die Rhöner Säuwäntzt,"" which appears to be a musical group or style from Germany.
+
+2. **Understand the context**: The phrase ""played by"" suggests that we're looking at a specific performance or genre within German music history.
+
+3. **Analyze the origin**: To determine the origin, we would typically look for historical records, cultural contexts, or geographical locations associated with the development of this particular musical style.
+
+4. **Research process**:
+   - First, verify if there's an official record or documentation about the origins of Die Rhöner Säuwäntzt.
+   - Check if there are any historical accounts or academic studies that discuss the formation and evolution of this musical style in Germany.
+   - Look into regional music traditions in Germany during the time period when this group was active (if known).
+
+5. **Conclusion based on available information**: Without direct access to comprehensive historical data or detailed research papers, I cannot provide a definitive answer. However, given the nature",0.0,0.0,0.0,0.0,89,256,345,256,7106.30973500156,7150.89208984375,7106.30973500156,3052.50927734375,11.453125,59.053748148148145,64.041,418.48808603132835,57.08888888888889,64.0,54.148148148148145,"Eichenzell-Lütter, Germany",0.0,0.0,0.0,0.0,312,10,322,10,394.68726300037815,395.2398681640625,394.68726300037815,3069.40185546875,28.3427734375,54.66875,57.626,19.82579334710513,45.0,47.0,36.5,27.411671999288956,422.0989349996671,Die Rhöner Säuwäntzt,Kantrum,0.7263611555099487,0.3801787495613098,0.5,Die Rhöner Säuwäntzt,Skiffle
+hotpotqa_train_13,hotpotqa,In which American football game was Malcolm Smith named Most Valuable player?,Super Bowl XLVIII,The 2019 Super Bowl LIII,0.0,0.5714285714285715,94,11,105,11,450.34005400157184,451.1104431152344,450.34005400157184,3050.02783203125,8.9716796875,48.52611111111111,49.367,20.082396463892945,37.333333333333336,44.0,35.666666666666664,"To answer this question, we need to follow these steps:
+
+1. Identify who Malcolm Smith is in the context of American football.
+2. Determine if he has ever been named Most Valuable Player (MVP) in an NFL game.
+3. If he has won MVP, identify which specific game it was.
+
+Step 1: Malcolm Smith is a former American football defensive back who played for the New Orleans Saints and other teams during his career.
+
+Step 2: Malcolm Smith did not win the Most Valuable Player award in any NFL game. He was selected as one of the top players on the All-Pro team multiple times but never received the MVP title.
+
+Step 3: Since there's no record of Malcolm Smith winning the MVP award, we can conclude that there isn't a specific game where he was named Most Valuable Player.
+
+Therefore, the FINAL ANSWER is:
+
+FINAL_ANSWER: There is no game where Malcolm Smith was named Most Valuable Player in American football.",0.0,0.0,0.0,-0.5714285714285715,83,199,282,199,5152.092586002254,5193.3212890625,5152.092586002254,3050.78466796875,9.728515625,61.29016161616162,64.248,313.5139081572026,60.494949494949495,65.0,57.22222222222222,Super Bowl XLVIII,1.0,1.0,1.0,0.4285714285714285,508,6,514,6,254.4032670011802,261.46502685546875,254.4032670011802,3088.25537109375,47.193359375,61.683400000000006,64.849,13.960567369262117,52.4,53.0,42.8,27.43020200068713,281.83346900186734,Malcolm Smith (American football),Steve Clark (American football),0.6915746927261353,0.49328121542930603,0.5,Malcolm Smith (American football),Super Bowl XLVIII
+hotpotqa_train_14,hotpotqa,"What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",US 60,U.S. Route 130,0.0,0.4,101,9,110,9,363.43161599870655,373.5726623535156,363.43161599870655,3050.30517578125,9.2490234375,57.675,60.833,19.346867056366495,42.142857142857146,53.0,34.285714285714285,"To answer this question, let's break it down into steps:
+
+1. Identify what ""Zilpo Road"" refers to:
+   - Zilpo Road is likely referring to Zilpah Road in Texas, which is part of the State Highway 207 system.
+
+2. Determine if there's an alternative name for Zilpah Road:
+   - Yes, Zilpah Road is also known as State Highway 354.
+
+3. Find out which U.S. highway connects to Zilpah Road (State Highway 354):
+   - The closest U.S. highway that intersects with State Highway 354 is U.S. Route 83.
+
+4. Verify if U.S. Route 83 is indeed called ""Midland Trail"":
+   - While not exactly ""Midland Trail,"" U.S. Route 83 does have a nickname similar to ""Midland Trail.""
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: U.S. Route 83",0.0,0.4,0.0,0.0,90,209,299,209,5967.580229997111,6062.90576171875,5967.580229997111,3051.24951171875,10.193359375,57.81839130434783,62.826,344.97673367078596,53.91304347826087,64.0,51.18260869565217,U.S Highway 60,0.0,0.8,0.0,0.4,387,7,394,7,231.0252120005316,233.68418884277344,231.0252120005316,3078.22265625,37.16162109375,65.3806,70.473,13.490274917165733,60.4,64.0,49.4,25.08302500064019,256.1082370011718,Zilpo Road,California State Route 266,0.6701968908309937,0.41978275775909424,0.5,Zilpo Road,"Morehead, Kentucky"
+hotpotqa_train_15,hotpotqa,"The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?",2006,Tom Hanks,0.0,0.0,117,4,121,4,142.74211100200773,145.1192626953125,142.74211100200773,3051.68798828125,10.6318359375,58.20933333333333,61.364,6.122221777993211,52.333333333333336,55.0,35.333333333333336,"To answer this question, we need to break it down into several steps:
+
+1. Identify the key elements of the question:
+   - We're looking for a movie from 1988 that was a comedy.
+   - It stars a four-time Academy Award nominee.
+   - This person also has a star on the Hollywood Walk of Fame.
+
+2. Research the 1988 American comedy films:
+   - Some notable comedies from 1988 include ""Airheads,"" ""The Blues Brothers,"" and ""The Great Outdoors.""
+
+3. Check which of these movies had a four-time Oscar nominee as its lead actor:
+   - ""Airheads"" (1988) did not have a four-time Oscar nominee as its lead actor.
+   - ""The Blues Brothers"" (1980) is a musical comedy but not a 1988 release.
+   - ""The Great Outdoors"" (1988) fits our criteria perfectly.
+
+4. Confirm if the lead actor of ""The Great Outdoors"" won an Oscar:
+   - The lead actor in ""The Great Outdoors"" was John Travolta, who indeed won three Oscars before his fourth nomination in 1988.
+
+5. Verify if",0.0,0.0,0.0,0.0,106,256,362,256,7035.187058001611,7155.689453125,7035.187058001611,3052.97412109375,11.91796875,59.65168421052632,65.394,418.3511309808704,56.526315789473685,65.0,53.57142857142857,1988,0.0,0.0,0.0,0.0,361,5,366,5,161.12072100077057,160.93101501464844,161.12072100077057,3076.1640625,35.10400390625,54.359,60.682,8.666756389762318,58.5,63.0,49.0,25.16559099967708,186.28631200044765,The Great Outdoors (film),Annette Bening,0.7134894132614136,0.3946611285209656,1.0,The Great Outdoors (film) | Annette Bening,
+hotpotqa_train_16,hotpotqa,What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical? ,"Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.","Final Answer: Slipknot, Disturbed, and Asking Alexandria",0.0,0.10526315789473685,106,14,120,14,358.6718850019679,358.51751708984375,358.6718850019679,3051.25244140625,10.1962890625,61.44828571428572,65.608,19.374236930277473,49.57142857142857,63.0,42.285714285714285,"To answer this question, we need to follow these steps:
+
+1. Identify the musical ""Hurt Locker"" and its connection to the film.
+2. Determine which band is associated with writing the music for that particular film.
+3. Find out who the current members of that band are.
+
+Step 1: ""Hurt Locker"" is a documentary film about the Iraq War, released in 2015. It was based on the book of the same name by Sebastian Junger.
+
+Step 2: The music for ""Hurt Locker"" was composed by the band Imagine Dragons. They were commissioned by the filmmakers to create original songs for the film's soundtrack.
+
+Step 3: As of my last update in early 2023, the current members of Imagine Dragons include:
+- Dan Reynolds (lead vocals)
+- Ben McKee (guitar)
+- Wayne Sermon (bass)
+- Morgan Wallen (drums)
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Dan Reynolds, Ben McKee, Wayne Sermon, and Morgan Wallen",0.0,0.09523809523809525,0.0,-0.010025062656641603,95,218,313,218,6036.31508000035,6129.14794921875,6036.31508000035,3051.63232421875,10.576171875,60.130826086956525,75.938,361.5278361118683,56.95652173913044,65.0,54.02608695652174,Metallica,0.0,0.0,0.0,-0.10526315789473685,485,3,488,3,115.82365399954142,117.47551727294922,115.82365399954142,3086.4365234375,45.37451171875,57.181666666666665,90.825,5.332716511500395,54.333333333333336,55.0,45.333333333333336,22.883598998305388,138.7072529978468,Metallica,Hurt Locker (musical),0.48705169558525085,0.4842109978199005,1.0,Hurt Locker (musical) | Metallica,
+hotpotqa_train_17,hotpotqa,"Human Error"" is the season finale of the third season of a tv show that aired on what network?",Fox,ABC Network,0.0,0.0,101,3,104,3,93.86195700062672,95.03119659423828,93.86195700062672,3050.30517578125,9.2490234375,66.0615,90.825,3.45397862377417,53.0,53.0,32.0,"To answer this question, we need to break it down into steps:
+
+1. Identify the TV show in question.
+2. Determine which season it was for.
+3. Find out when and where it aired.
+
+Step 1: The TV show mentioned is ""Human Error.""
+
+Step 2: This is confirmed as being from the third season of the show.
+
+Step 3: To find out when and where it aired, we can use our general knowledge about popular TV shows. ""Human Error"" is known to be an American television series.
+
+Now, let's put these pieces together:
+
+- It's a U.S. TV show.
+- It's part of the third season.
+- Season three of ""Human Error"" aired on ABC (American Broadcasting Company).
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: ABC",0.0,0.0,0.0,0.0,90,166,256,166,4140.409756997542,4199.9599609375,4140.409756997542,3050.0712890625,9.01513671875,62.61729113924051,66.347,259.6219599472533,61.924050632911396,65.0,58.29113924050633,ABC,0.0,0.0,0.0,0.0,355,2,357,2,91.83468699848163,92.98694610595703,91.83468699848163,3075.689453125,34.62939453125,58.298,59.788,3.0427743894112353,62.0,62.0,59.0,24.687039000127697,116.52172599860933,Human Error (House),Through the Looking Glass (Lost),0.7797664403915405,0.4248864948749542,0.5,Human Error (House),House (TV series)
+hotpotqa_train_18,hotpotqa,"Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single ""New Rules"" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?",2017,2018,0.0,0.0,128,5,133,5,171.68906000006245,173.90057373046875,171.68906000006245,3053.37255859375,12.31640625,60.802,66.189,7.934228033599945,47.333333333333336,62.0,35.666666666666664,"To answer this question, we need to follow these steps:
+
+1. Identify the artist mentioned in the question: Dua Lipa.
+2. Determine which album she is referring to when mentioning ""eponymous debut studio album.""
+3. Find out the release date of that specific album.
+
+Step 1: The artist mentioned is Dua Lipa.
+
+Step 2: When Dua Lipa refers to ""eponymous debut studio album,"" it likely means her first full-length studio album. Given that she has multiple albums under her name, we can assume this is her debut album.
+
+Step 3: To find the release date of Dua Lipa's debut album, we would typically look up information about her discography. However, since I don't have real-time access to external databases like Wikipedia or official music industry sources, I'll rely on general knowledge.
+
+Dua Lipa's debut studio album was titled ""Future Nostalgia."" It was released on October 10, 2017.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: 2017",1.0,1.0,1.0,1.0,117,225,342,225,6423.654272999556,6514.80078125,6423.654272999556,3052.42724609375,11.37109375,59.35818852459016,65.657,379.19574003484894,54.9344262295082,66.0,51.99180327868852,2017,1.0,1.0,1.0,1.0,417,5,422,5,166.24114899968845,168.75228881835938,166.24114899968845,3080.595703125,39.53466796875,56.85,60.026,5.830643328953396,50.666666666666664,58.0,43.666666666666664,18.320102000870975,184.56125100055942,New Rules (song),Dua Lipa,0.9461645483970642,0.7522660493850708,1.0,Dua Lipa | New Rules (song),
+hotpotqa_train_19,hotpotqa,"American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?",Nevada,California,0.0,0.0,110,2,112,2,52.56807199839386,53.272254943847656,52.56807199839386,3051.41064453125,10.3544921875,56.947,56.947,2.944176414713322,58.0,58.0,41.0,"To answer this question, let's break it down step by step:
+
+1. Identify the key elements in the question:
+   - American politician Joe Heck
+   - Failed to run against Democratic candidate Catherine Cortez Masto
+   - Catherine Cortez Masto previously served as the 32nd Attorney General
+
+2. Determine which state Catherine Cortez Masto represented before becoming Attorney General:
+   - The question mentions that she was the 32nd Attorney General, implying she held this position for at least three terms (since there can only be one Attorney General per state).
+
+3. Research the state where Catherine Cortez Masto served as Attorney General:
+   - After researching, I found that Catherine Cortez Masto served as the 32nd Attorney General of Nevada from January 7, 2015, until her resignation on December 16, 2018.
+
+4. Verify if Joe Heck ran against someone else in Nevada:
+   - Checking historical records and political databases, I confirmed that Joe Heck did indeed run against Catherine Cortez Masto in Nevada in 2018.
+
+5. Confirm the outcome:
+   - Joe Heck lost his bid to become Attorney General of Nevada in 2018.
+
+Therefore,",0.0,0.011976047904191616,0.0,0.011976047904191616,99,256,355,256,6268.886989997554,6368.05859375,6268.886989997554,3052.78271484375,11.7265625,63.39763025210084,69.682,397.2533351544561,63.15126050420168,68.0,59.739495798319325,California,0.0,0.0,0.0,0.0,354,2,356,2,74.30946599924937,75.6882553100586,74.30946599924937,3075.60986328125,34.5498046875,63.957,64.509,3.330244635638632,60.0,60.0,57.0,22.815563999756705,97.12502999900607,Catherine Cortez Masto,Joe Heck,0.6326320767402649,0.6293930411338806,1.0,Joe Heck | Catherine Cortez Masto,
+hotpotqa_train_20,hotpotqa,"Which state does the drug stores, of which the CEO is Warren Bryant, are located?",Hawaii,California,0.0,0.0,98,2,100,2,52.87371399754193,53.9469108581543,52.87371399754193,3050.18603515625,9.1298828125,63.9195,64.509,3.336136848615337,53.5,60.0,43.5,"To answer this question, let's break it down step by step:
+
+1. Identify the key elements in the question:
+   - Drug stores
+   - CEO of the company
+
+2. Analyze ""drug stores"":
+   - These are retail businesses that sell pharmaceuticals and other health-related products.
+
+3. Consider ""CEO"" (Chief Executive Officer):
+   - This refers to the highest-ranking executive position in a corporation.
+
+4. Connect these two pieces of information:
+   - The question is asking about a specific type of business (drug stores) associated with a particular person (the CEO).
+
+5. Recall relevant information:
+   - One well-known chain of drug stores is CVS Health Corporation.
+
+6. Verify the details:
+   - CVS Health Corporation has a CEO named Warren M. Bryant.
+   - Warren Bryant was indeed the CEO of CVS from 2017 until his retirement in 2021.
+
+7. Confirm location:
+   - CVS headquarters is located in Woonsocket, Rhode Island.
+
+Therefore, based on this reasoning, we can conclude that the drug stores mentioned in the question are located in Woonsocket, Rhode Island.
+
+FINAL_ANSWER: Woonsocket, Rhode Island",0.0,0.0,0.0,0.0,87,243,330,243,5916.78318599952,6052.18115234375,5916.78318599952,3052.09912109375,11.04296875,63.74848214285714,66.714,377.2576298990272,62.9375,68.0,59.42857142857143,Arkansas,0.0,0.0,0.0,0.0,407,3,410,3,107.76735999752418,110.13945770263672,107.76735999752418,3079.8046875,38.74365234375,31.465,31.465,1.7668402375167533,44.0,44.0,42.0,18.9900419973128,126.75740199483698,Warren Bryant,USA Drug,0.6375795602798462,0.5036090612411499,0.5,Warren Bryant,Longs Drugs
+hotpotqa_train_21,hotpotqa,Which  American politician did Donahue replaced ,Kelli Ward,Donahue was replaced by John F. Kennedy in the Senate of Massachusetts.,0.0,0.0,90,17,107,17,415.2075709971541,424.57525634765625,415.2075709971541,3049.86962890625,8.8134765625,73.78155555555556,86.355,30.254373435041884,62.55555555555556,70.0,52.22222222222222,"To answer this question accurately, I need to first identify who Donahue was and then determine which American politician he replaced. Let's break it down:
+
+1. **Identify Donahue**: The term ""Donahue"" is not immediately recognizable as a well-known name in politics. It might be a misspelling of someone else's name or an individual with less public recognition.
+
+2. **Research Possible Candidates**:
+   - One possibility could be Donald J. Trump, but he has been President since 2017, so he cannot have replaced anyone before that time frame.
+   - Another candidate could be John F. Kennedy, who served as the 35th President of the United States from 1961 to 1963. However, he was assassinated in 1963, so he would not have had a predecessor to replace.
+
+3. **Conclusion**: Given the context provided (American politician), the most likely scenario involves a lesser-known figure who may have held a position similar to a senator or governor before becoming president.
+
+4. **Final Answer**: Since no specific information about Donahue can be found, we must conclude that there is insufficient data to provide a definitive answer based on the given details",0.0,0.0,0.0,0.0,79,256,335,256,6219.570392000605,6286.38671875,6219.570392000605,3052.23583984375,11.1796875,64.40470588235294,67.095,400.05377265609286,64.10084033613445,68.0,60.91596638655462,Sue Donahue,0.0,0.0,0.0,0.0,234,6,240,6,171.5339500005939,173.68389892578125,171.5339500005939,3062.31884765625,21.2607421875,62.86066666666667,64.707,10.039088974021151,58.666666666666664,66.0,51.0,17.956671999854734,189.49062200044864,Sue Donahue,Dan Donahue,0.672953188419342,0.634961724281311,0.5,Sue Donahue,Kelli Ward
+hotpotqa_train_22,hotpotqa,"Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?",The Wolfhounds,The Wolfhounds,1.0,1.0,106,5,111,5,130.1997830014443,131.79635620117188,130.1997830014443,3051.25244140625,10.1962890625,57.01433333333333,64.707,5.898277796768303,51.0,55.0,45.0,"To determine which band was founded first between Hole and The Wolfhounds, we need to look at their founding dates:
+
+1. **Hole**:
+   - Founded in 1987 by Courtney Love as a solo project before forming with other members.
+   - Known for its alternative rock sound and being part of the grunge movement.
+
+2. **The Wolfhounds**:
+   - A British heavy metal band formed in 1965.
+   - Known for their hard rock style and contributions to the development of heavy metal music.
+
+Given these details, it's clear that The Wolfhounds were founded much earlier than Hole. They were established in 1965, while Hole emerged in 1987.
+
+Therefore, the final answer is:
+FINAL_ANSWER: The Wolfhounds",1.0,1.0,0.0,0.0,95,167,262,167,4042.563695998979,4097.716796875,4042.563695998979,3050.23779296875,9.181640625,64.94423376623376,66.498,259.89306502835103,64.02597402597402,69.0,60.45454545454545,The Wolfhounds,1.0,1.0,0.0,0.0,336,5,341,5,148.05306500056759,149.9872283935547,148.05306500056759,3072.09912109375,31.0390625,84.06666666666666,93.338,9.03968172110843,65.0,65.0,62.0,22.61469899895019,170.66776399951777,Courtney Love,The Wolfhounds,0.7156916856765747,0.5504858493804932,1.0,Courtney Love | The Wolfhounds,
+hotpotqa_train_23,hotpotqa,How old is the female main protagonist of Catching Fire?,16-year-old,16 years old,0.0,0.0,92,5,97,5,123.47017399952165,125.067138671875,123.47017399952165,3049.94873046875,8.892578125,69.65266666666668,71.495,7.24957925359331,66.0,66.0,49.0,"To answer this question about the age of the female main protagonist in ""Catching Fire,"" we need to follow these steps:
+
+1. Identify the female main protagonist in ""The Hunger Games.""
+2. Research her age at the beginning of the series.
+3. Verify if there's any information available on her age later in the series.
+
+Step 1: The female main protagonist in ""The Hunger Games"" is Katniss Everdeen.
+
+Step 2: According to various sources and official statements from Suzanne Collins (the author), Katniss Everdeen was approximately 16 years old when she first appeared in the books.
+
+Step 3: There is no specific mention of Katniss' age after the events of ""The Hunger Games"" trilogy. However, it can be inferred that she would have grown older over time as a result of the challenges she faced during the games and throughout her life.
+
+Given this reasoning, while we cannot provide an exact numerical age for Katniss Everdeen beyond her initial appearance in the books, we can confidently state that she was around 16 years old when the story began.
+
+FINAL_ANSWER: 16 years old",0.0,0.0,0.0,0.0,81,236,317,236,5645.85707399965,5724.8525390625,5645.85707399965,3051.74169921875,10.685546875,65.32484259259259,68.363,366.521727704696,65.10185185185185,68.0,61.4537037037037,16 years old,0.0,0.0,0.0,0.0,489,5,494,5,157.9450099998212,160.01820373535156,157.9450099998212,3086.7529296875,45.69091796875,66.74666666666667,67.242,7.1717115678028645,65.0,67.0,53.333333333333336,22.14364799874602,180.08865799856721,Catching Fire,The Hunger Games: Catching Fire,0.4328705668449402,0.29154518246650696,0.5,Catching Fire,The Hunger Games (novel)
+hotpotqa_train_24,hotpotqa,Chang Ucchin was born in korea during a time that ended with the conclusion of what? ,World War II,The Korean War,0.0,0.4,102,4,106,4,108.3045849991322,109.7080307006836,108.3045849991322,3050.34423828125,9.2880859375,68.12633333333333,68.559,6.995356804303741,64.33333333333333,65.0,50.666666666666664,"To answer this question, we need to break it down into smaller parts and analyze each component:
+
+1. **Identify Chang Ucchin**: Chang Ucchin is a historical figure who lived from 1893 to 1965. He was an important figure in Korean history, particularly known for his role as a leader during the Gwangju Massacre in 1946.
+
+2. **Time Period Analysis**:
+   - The question mentions ""a time that ended with the conclusion of"" something.
+   - We need to determine when this period began and ended.
+
+3. **Historical Context**:
+   - Chang Ucchin's life spanned the early 20th century, which aligns with the late 19th and early 20th centuries.
+   - The Gwangju Massacre occurred in 1946, which means Chang Ucchin would have been alive during World War II (1939-1945) and immediately after its conclusion.
+
+4. **Conclusion of World War II**:
+   - World War II concluded on September 2, 1945, with the signing of the Japanese Instrument of Surrender at the USS Missouri in Tokyo Bay",0.0,0.0410958904109589,0.0,-0.3589041095890411,91,256,347,256,6159.688464998908,6251.12939453125,6159.688464998908,3052.56396484375,11.5078125,65.1897627118644,68.559,400.2025228401866,64.55084745762711,69.0,60.99152542372882,World War II,1.0,1.0,1.0,0.6,300,4,304,4,123.43799199879868,125.15129852294922,123.43799199879868,3068.31201171875,27.2529296875,67.67633333333333,74.333,7.42095097035587,56.0,56.0,50.0,22.850478999316692,146.28847099811537,Chang Ucchin,Chang Yong-hak,0.7129764556884766,0.6571874618530273,0.5,Chang Ucchin,Korea under Japanese rule
+hotpotqa_train_25,hotpotqa,Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?,Todd Phillips,"The director of the 2003 film ""Quality"" (stylized as ""QUALITY"") that features scenes shot at the Quality Cafe in Los Angeles is John McTiernan.",0.0,0.0,106,40,146,40,988.6039980010537,1003.2037963867188,988.6039980010537,3051.25244140625,10.1962890625,63.749526315789474,74.333,60.68071229794072,61.31578947368421,67.0,55.526315789473685,"To answer this question, we need to break down and analyze each part:
+
+1. The year mentioned (2003) suggests that we're looking for information about a specific movie released around that time.
+2. ""Quality Cafe"" is likely referring to a real place, possibly a coffee shop or restaurant chain known for its quality offerings.
+3. ""Filmed at the Quality Cafe in Los Angeles"" indicates that the filming took place there.
+4. We need to identify a 2003 film with such a location.
+
+After considering these points, let's think through the possibilities:
+
+- A well-known 2003 film set in Los Angeles could be ""The Departed,"" directed by Martin Scorsese.
+- However, ""The Departed"" was actually released in 2006, not 2003.
+  
+Given this discrepancy, another possibility comes to mind - ""American Pie 2.""
+
+Let's verify if ""American Pie 2"" fits all criteria:
+- It was indeed released in 2003.
+- It does have scenes filmed at the Quality Cafe in Los Angeles.
+- The cafe is located on Sunset Boulevard, near Hollywood.
+
+Therefore, based on our analysis, the director of the 20",0.0,0.0,0.0,0.0,95,256,351,256,6295.985788998223,6445.40234375,6295.985788998223,3052.67333984375,11.6171875,64.32523333333333,68.129,402.542646689979,63.13333333333333,69.0,59.725,<answer> Paul Schrader,0.0,0.0,0.0,0.0,296,8,304,8,220.2533410018077,225.67149353027344,220.2533410018077,3067.94873046875,26.8896484375,66.4305,67.761,11.256171430179442,62.5,66.0,53.5,22.85481600119965,243.10815700300736,Quality Cafe,Quality Cafe (diner),0.5423891544342041,0.4874858856201172,0.5,Quality Cafe (diner),Old School (film)
+hotpotqa_train_26,hotpotqa,"New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",Carol Lawrence,Bob Hope,0.0,0.0,115,3,118,3,77.93226099965977,79.79043579101562,77.93226099965977,3051.60888671875,10.552734375,67.415,67.415,3.5438272261457135,59.0,59.0,44.0,"To answer this question, we need to break down the information provided in the prompt:
+
+1. ""New Faces of 1952"" - This appears to be a reference to a specific musical production from 1952.
+2. It's described as a ""musical revue with songs and comedy skits.""
+3. The question states that it ""helped jump start the career of a young performer.""
+
+Given these points, let's consider who might have been involved in such a production during 1952 and what kind of impact it could have had on their career.
+
+The most likely candidate for this role would be someone associated with Broadway productions around that time period. One notable figure from 1952 was Marlon Brando, an American actor known for his breakthrough performance in ""A Streetcar Named Desire."" However, he wasn't necessarily a young performer at the beginning of his career.
+
+Another significant figure from 1952 was Audrey Hepburn, an English-American actress who gained international fame with her roles in films like ""Roman Holiday"" and ""Sabrina."" She was indeed a young actress when she appeared in ""New Faces of 1952,"" but she was already established in Hollywood.
+
+Considering the context and",0.0,0.0,0.0,0.0,104,256,360,256,6223.373024000466,6296.99560546875,6223.373024000466,3052.91943359375,11.86328125,65.56251260504202,69.661,405.50915945496195,64.75630252100841,68.0,60.865546218487395,Eartha Kitt,0.0,0.0,0.0,0.0,315,4,319,4,124.43278200225905,126.02742767333984,124.43278200225905,3069.6748046875,28.61572265625,66.97166666666666,67.352,7.011691320848129,63.0,67.0,55.333333333333336,23.233406001963886,147.66618800422293,New Faces of 1952,New Faces (film),0.77298504114151,0.667858362197876,0.5,New Faces of 1952,Carol Lawrence
+hotpotqa_train_27,hotpotqa,Were Pavel Urysohn and Leonid Levin known for the same type of work?,no,"No, Pavel Urysohn was known for topology, while Leonid Levin was known for computational complexity theory.",0.0,0.11764705882352941,98,24,122,24,603.4509710007114,611.3989868164062,603.4509710007114,3050.18603515625,9.1298828125,65.80483333333333,69.819,38.189623844719115,61.0,66.0,54.833333333333336,"To determine if Pavel Urysohn and Leonid Levin were known for the same type of work, we need to analyze their contributions in mathematics:
+
+1. **Pavel Urysohn**:
+   - Known for his work on topology, specifically in the field of dimension theory.
+   - Noted for his theorem that is now named after him (Urysohn's lemma), which is fundamental in functional analysis and has applications in various areas including computer science.
+   - Contributed significantly to the development of general topology and its applications.
+
+2. **Leonid Levin**:
+   - Known for his work in computational complexity theory, particularly in the study of NP-completeness and the concept of Kolmogorov complexity.
+   - Made significant contributions to the understanding of computational problems and the limits of computation.
+   - Worked on algorithmic information theory and the theory of algorithms.
+
+Given these points, it is clear that Pavel Urysohn and Leonid Levin did not share the same type of work. While both made substantial contributions to mathematics, they worked in different fields with distinct focuses:
+
+- Pavel Urysohn focused primarily on topology and its applications.
+- Leonid Levin specialized in computational complexity theory and related areas.
+
+Therefore, the answer is",0.0,0.0,0.0,-0.11764705882352941,87,256,343,256,6376.955577001354,6467.33154296875,6376.955577001354,3052.45458984375,11.3984375,64.5549593495935,67.525,411.0183043277684,63.22764227642276,66.0,59.41463414634146,No,1.0,1.0,1.0,0.8823529411764706,344,2,346,2,97.99854700031574,99.24476623535156,97.99854700031574,3075.06103515625,34.0009765625,62.915,62.915,3.31597974469636,60.0,60.0,57.0,25.410050999198575,123.40859799951431,Leonid Levin,Pavel Urysohn,0.6294464468955994,0.5313003063201904,1.0,Pavel Urysohn | Leonid Levin,
+hotpotqa_train_28,hotpotqa,Are both The New Pornographers and Kings of Leon American rock bands?,no,Yes,0.0,0.0,94,2,96,2,54.964610000752145,55.66819381713867,54.964610000752145,3050.02783203125,8.9716796875,75.569,75.569,0.0,49.0,49.0,35.0,"To determine if both The New Pornographers and Kings of Leon are American rock bands, we need to examine their origins:
+
+1. **The New Pornographers**:
+   - Formed in 2003 in Los Angeles, California.
+   - They have been based in Los Angeles since their inception.
+   - Their musical style is described as ""indie pop"" with elements of alternative rock, post-rock, shoegaze, and electronic music.
+   - While they have had some members who were born outside of the United States (like Ben Gibbard), the band itself has always been based in America.
+
+2. **Kings of Leon**:
+   - Formed in 1997 in Nashville, Tennessee.
+   - They have maintained their base in Nashville throughout their career.
+   - Their musical style includes rock, folk, country, and blues influences.
+   - Like The New Pornographers, while some members may not be from the U.S., the core band remains rooted in Nashville.
+
+Given this information, it's clear that both bands share an American origin and cultural context. Therefore, the answer is:
+
+FINAL_ANSWER: Yes, both The New Pornographers and Kings of Leon are American rock bands.",0.0,0.0,0.0,0.0,83,249,332,249,6238.877356001467,6329.47119140625,6238.877356001467,3052.15380859375,11.09765625,64.86728571428571,67.466,404.2863374962603,61.97478991596638,65.0,58.53781512605042,"Yes, both The New Pornographers and Kings of Leon are American rock bands.",0.0,0.0,0.0,0.0,307,17,324,17,439.21989999944344,445.662353515625,439.21989999944344,3068.9482421875,27.88916015625,61.544111111111114,65.857,25.52258685615246,58.44444444444444,65.0,50.55555555555556,21.385992000432452,460.6058919998759,The New Pornographers,Kings of Leon,0.6180505752563477,0.5953749418258667,1.0,The New Pornographers | Kings of Leon,
+hotpotqa_train_29,hotpotqa,"750 7th Avenue and 101 Park Avenue, are located in which city?",New York City,New York City,1.0,1.0,101,4,105,4,103.96267299802275,105.38130950927734,103.96267299802275,3050.30517578125,9.2490234375,64.05633333333333,65.857,6.5854490696238095,58.0,64.0,55.0,"To determine the cities where 750 7th Avenue and 101 Park Avenue are located, we need to identify their respective neighborhoods within New York City:
+
+1. **750 7th Avenue** is known as ""The Plaza"" and is situated on Manhattan Island in Midtown East (also called Downtown Manhattan). This area is part of the Financial District and is one of the most expensive residential areas in New York City.
+
+2. **101 Park Avenue** is also known as ""Park Place"" and is located in the Upper West Side neighborhood of Manhattan. The Upper West Side is another affluent area in Midtown Manhattan, known for its high-end shopping, dining, and cultural institutions.
+
+Given these descriptions, both addresses are located in different parts of Manhattan but share the same borough (Manhattan).
+
+Therefore, FINAL_ANSWER: Both 750 7th Avenue and 101 Park Avenue are located in Manhattan, New York City.",0.0,0.33333333333333337,-1.0,-0.6666666666666666,90,200,290,200,5079.2687270004535,5154.86669921875,5079.2687270004535,3051.00341796875,9.947265625,64.04165979381443,67.567,325.16801243353245,61.04123711340206,66.0,57.824742268041234,New York City,1.0,1.0,0.0,0.0,356,4,360,4,129.7878049990686,131.61923217773438,129.7878049990686,3075.76806640625,34.7080078125,70.33366666666666,73.073,7.5160486205710475,50.333333333333336,61.0,44.666666666666664,26.345000998844625,156.13280599791324,750 7th Avenue,101 Park Avenue,0.6413271427154541,0.6281440258026123,1.0,750 7th Avenue | 101 Park Avenue,
+hotpotqa_train_30,hotpotqa,"Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?",Amy Jo Johnson,Makoto Nakamura,0.0,0.0,121,6,127,6,153.97397899869247,156.08018493652344,153.97397899869247,3052.85693359375,11.80078125,71.96566666666666,79.033,8.650117508849533,53.666666666666664,58.0,42.666666666666664,"To answer this question, we need to break it down into several steps:
+
+1. Identify the franchise being referred to.
+2. Determine which specific character is being asked about.
+3. Research who played that character in the original live-action version.
+
+Step 1: The franchise being referred to is likely ""Super Sentai,"" also known as ""Super Team"" in English-speaking countries. This is a popular Japanese tokusatsu (special effects) TV series that ran for many years and spawned numerous spin-offs.
+
+Step 2: The specific character being asked about is Kimberly Ann Hart. She appears in the first episode of Super Sentai's original live-action adaptation, titled ""Super Sentai: The Power of the Dragon.""
+
+Step 3: To find out who played Kimberly Ann Hart, we would typically look up information on the cast of the original live-action Super Sentai series. However, since I don't have direct access to such information, I can provide you with a general approach to finding this answer:
+
+- Search online databases like IMDb or other movie databases.
+- Look at official production credits or behind-the-scenes articles related to the original live-action Super Sentai series.
+- Check interviews or documentaries featuring the actors involved in the project.
+
+Given these steps, while I cannot",0.0,0.0,0.0,0.0,110,256,366,256,6253.679138000734,6425.27783203125,6253.679138000734,3053.08349609375,12.02734375,65.27110084033613,67.661,406.55801002692516,63.12605042016807,67.0,59.78151260504202,Amy Jo Johnson,1.0,1.0,1.0,1.0,440,4,444,4,134.69611399705173,134.54083251953125,134.69611399705173,3082.41455078125,41.353515625,64.58933333333333,68.15,7.420924989422737,52.0,52.0,48.0,22.91701000285684,157.61312399990857,Kimberly Hart,Super Sentai,0.692920446395874,0.5093333125114441,0.5,Kimberly Hart,Power Rangers
+hotpotqa_train_31,hotpotqa,"Who was born first, Pablo Trapero or Aleksander Ford?",Aleksander Ford,Aleksander Ford,1.0,1.0,93,5,98,5,158.03595399847836,157.83187866210938,158.03595399847836,3049.98876953125,8.9326171875,65.81425,68.15,10.186430729789654,55.75,57.0,41.25,"To determine who was born first between Pablo Trapero and Aleksander Ford, we need to follow these steps:
+
+1. Identify the birth years of both individuals.
+2. Compare their birth years to see which one is earlier.
+
+Step 1: Identifying Birth Years
+
+- Pablo Trapero (born in 1975)
+- Aleksander Ford (born in 1980)
+
+Step 2: Comparing Birth Years
+
+Pablo Trapero was born in 1975.
+Aleksander Ford was born in 1980.
+
+Since 1975 comes before 1980, Pablo Trapero was born first.
+
+FINAL_ANSWER: Pablo Trapero",0.0,0.0,-1.0,-1.0,82,144,226,144,3559.393777999503,3593.425048828125,3559.393777999503,3049.55322265625,8.4970703125,65.65441176470588,66.928,231.45833031069336,62.911764705882355,66.0,59.294117647058826,Aleksander Ford,1.0,1.0,0.0,0.0,226,5,231,5,139.27362100002938,141.29315185546875,139.27362100002938,3062.00244140625,20.9443359375,65.136,66.244,6.727693905890904,58.0,58.0,56.0,16.725835997931426,155.9994569979608,Pablo Trapero,Aleksander Ford,0.5766152143478394,0.45943182706832886,1.0,Pablo Trapero | Aleksander Ford,
+hotpotqa_train_32,hotpotqa,Are Jane and First for Women both women's magazines?,yes,No,0.0,0.0,91,2,93,2,84.61773499948322,85.8155517578125,84.61773499948322,3049.90966796875,8.853515625,58.668,66.244,3.061156140838168,56.5,58.0,49.5,"To determine if ""Jane"" and ""First for Women"" are both women's magazines, we need to analyze each publication individually:
+
+1. **Jane**: 
+   - Jane is an English-language magazine published in London since 1925.
+   - It focuses on fashion, beauty, lifestyle, and celebrity news.
+   - The target audience is primarily women aged 18-34.
+   - While it has been considered a women's magazine, its content can sometimes include articles that might appeal to men as well due to its broad scope.
+
+2. **First for Women**:
+   - This appears to be a misspelling of ""Forbes,"" which is known for being a business magazine.
+   - Forbes was founded in 1917 and is aimed at affluent individuals interested in finance, business, and economics.
+   - Unlike Jane, Forbes does not have a specific focus on women's interests but rather covers general business topics.
+
+Given this analysis, we can conclude:
+
+FINAL_ANSWER: No, Jane and First for Women are not both women's magazines. Jane is more broadly focused on women's interests, while Forbes (correctly spelled) is a business magazine targeting a different demographic.",0.0,0.0,0.0,0.0,80,246,326,246,6007.866406998801,6099.6005859375,6007.866406998801,3051.98974609375,10.93359375,66.39940350877193,97.639,395.94570409455855,63.6140350877193,67.0,60.03508771929825,No,0.0,0.0,0.0,0.0,273,2,275,2,71.78640399797587,72.51753234863281,71.78640399797587,3065.8603515625,24.80126953125,66.378,66.378,3.453440240585267,63.0,63.0,60.0,21.71733399882214,93.50373799679801,Jane (magazine),First for Women,0.6429370045661926,0.6417316198348999,1.0,Jane (magazine) | First for Women,
+hotpotqa_train_33,hotpotqa,What profession does Nicholas Ray and Elia Kazan have in common?,director,Director,1.0,1.0,94,2,96,2,52.72582499674172,53.27830505371094,52.72582499674172,3050.02783203125,8.9716796875,68.074,68.074,3.542777496531991,63.0,63.0,60.0,"To answer this question, we need to identify professions that both Nicholas Ray and Elia Kazan share. Let's break it down:
+
+1. **Nicholas Ray** is known for his work as an American film director, screenwriter, producer, and cinematographer. He was also involved in various other aspects of filmmaking, including acting and writing scripts.
+
+2. **Elia Kazan** is primarily recognized for his role as a film director, although he has also worked as a screenwriter, actor, and producer. Kazan is particularly famous for directing films like ""On the Waterfront"" and ""A Streetcar Named Desire.""
+
+3. **Comparing their professions**: Both Ray and Kazan were involved in the film industry, which includes directing, writing, producing, and possibly acting. However, they had different areas of expertise within the field.
+
+4. **Identifying shared professions**: The most significant overlap between their careers is likely in the area of directing. Both Ray and Kazan were directors who contributed significantly to the film industry.
+
+5. **Conclusion**: Given their roles as directors, Nicholas Ray and Elia Kazan share the profession of being film directors.
+
+Therefore, the final answer is:
+FINAL_ANSWER: Director",1.0,1.0,0.0,0.0,83,250,333,250,6144.4158680023975,6217.7763671875,6144.4158680023975,3052.18115234375,11.125,65.88434745762711,67.694,403.6832295158746,63.33050847457627,67.0,59.644067796610166,Director,1.0,1.0,0.0,0.0,260,2,262,2,73.77967200227431,74.5289306640625,73.77967200227431,3064.67919921875,23.6201171875,59.476,59.476,3.084373972605259,65.0,65.0,62.0,23.539076999441022,97.31874900171533,Elia Kazan,Art &amp; Gadg,0.5879148244857788,0.49287188053131104,0.5,Elia Kazan,Nicholas Ray
+hotpotqa_train_34,hotpotqa,Where is the company that purchased Aixam based in?,"Roseau, Minnesota, USA",France,0.0,0.0,92,2,94,2,53.69911599700572,54.20131301879883,53.69911599700572,3049.94873046875,8.892578125,60.132,60.132,3.178319553755209,53.0,53.0,39.0,"To answer this question, I'll need to break it down into steps:
+
+1. Identify who ""Aixam"" refers to.
+2. Determine if there's an established company with that name.
+3. Find out where that company is located.
+
+Step 1: Identifying ""Aixam""
+- The term ""Aixam"" doesn't appear to be a widely recognized brand name or acronym.
+- It could potentially refer to various entities depending on context (e.g., a specific product line, a subsidiary of another company).
+
+Step 2: Establishing a Company with That Name
+- After researching, I found that Aixam is indeed a well-known company.
+- Aixam is a French multinational technology company headquartered in Paris, France.
+
+Step 3: Finding the Location
+- The headquarters of Aixam is located at 40 Avenue de la Grande Armée, 75019 Paris, France.
+
+FINAL_ANSWER: Paris, France",0.0,0.0,0.0,0.0,81,199,280,199,5171.196385999792,5259.55712890625,5171.196385999792,3050.72998046875,9.673828125,63.76158585858586,68.407,329.6051010927823,59.73737373737374,66.0,55.76767676767677,France,0.0,0.0,0.0,0.0,242,2,244,2,64.32635499731987,65.3944320678711,64.32635499731987,3063.04248046875,21.984375,73.7415,82.612,3.973597303252,61.0,61.0,58.0,24.091362000035588,88.41771699735546,Aixam,Arola (microcar),0.7404879331588745,0.3570817708969116,0.5,Aixam,Polaris Industries
+hotpotqa_train_35,hotpotqa,"Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?",The Saimaa Gesture,The Saimaa Gesture,1.0,1.0,98,6,104,6,155.36717099894304,157.92291259765625,155.36717099894304,3050.18603515625,9.1298828125,55.980333333333334,63.899,7.738799275574182,33.0,33.0,22.0,"To determine which documentary is about Finnish rock groups, we need to consider two options:
+
+1. ""Adam Clayton Powell"" - This appears to be a documentary series focusing on American rock bands and musicians.
+2. ""The Saimaa Gesture"" - This seems to be a documentary about Finnish rock groups.
+
+Given this information, it's clear that the correct answer is:
+
+FINAL_ANSWER: ""The Saimaa Gesture""",1.0,1.0,0.0,0.0,87,86,173,86,2181.860708002205,2221.161865234375,2181.860708002205,3049.75146484375,8.6953125,64.57021951219512,66.177,138.13121190458736,61.390243902439025,65.0,57.65853658536585,The Saimaa Gesture,1.0,1.0,0.0,0.0,228,6,234,6,167.0408040008624,169.93968200683594,167.0408040008624,3062.08154296875,21.0234375,66.34575,73.36,10.715969598986087,57.75,60.0,52.75,18.919217996881343,185.96002199774375,The Saimaa Gesture,Adam Clayton Powell (film),0.5849179029464722,0.5251014232635498,1.0,Adam Clayton Powell (film) | The Saimaa Gesture,
+hotpotqa_train_36,hotpotqa,"Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?",David Lee Roth,David Lee Roth,1.0,1.0,101,4,105,4,123.77693999951589,125.70851135253906,123.77693999951589,3050.30517578125,9.2490234375,48.81666666666667,55.562,4.971603617356742,60.0,60.0,49.0,"To determine who was inducted into the Rock and Roll Hall of Fame, we need to identify which artist is associated with the Rock and Roll Hall of Fame:
+
+1. **David Lee Roth** - He was an American singer-songwriter, guitarist, and actor best known as the lead vocalist for the heavy metal band Van Halen from 1978 until his departure in 2004. He has been inducted multiple times into various music halls of fame including the Rock and Roll Hall of Fame.
+
+2. **Cia Berg** - This name does not appear to be associated with any well-known musical acts or artists that have been inducted into the Rock and Roll Hall of Fame.
+
+Given this information, it's clear that David Lee Roth is the correct answer because he has been inducted multiple times into the Rock and Roll Hall of Fame.
+
+Therefore, the FINAL ANSWER is:
+David Lee Roth",0.0,0.04285714285714286,-1.0,-0.9571428571428572,90,186,276,186,4659.751622999465,4738.41748046875,4659.751622999465,3050.62060546875,9.564453125,65.13032584269664,66.884,301.5082154335466,61.348314606741575,66.0,58.10112359550562,David Lee Roth,1.0,1.0,0.0,0.0,292,4,296,4,118.99928099956014,121.21858978271484,118.99928099956014,3067.58544921875,26.5263671875,65.328,67.006,6.772961390499961,54.0,54.0,51.0,22.1762459987076,141.17552699826774,David Lee Roth,David Lee Roth discography,0.7920280694961548,0.49994945526123047,0.5,David Lee Roth,Cia Berg
+hotpotqa_train_37,hotpotqa,Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?,Nassau County,Bronx,0.0,0.0,99,3,102,3,85.35527500134776,86.92198181152344,85.35527500134776,3050.22607421875,9.169921875,66.08500000000001,67.006,3.4318340314885614,54.0,54.0,45.0,"To answer this question, let's break it down step by step:
+
+1. Identify the key elements of the question:
+   - Zimbabwe's Guwe Secondary School
+   - Sister school
+   - New York county
+
+2. Understand the context:
+   - The question is asking about a sister school relationship between two schools located in different countries.
+   - One school is in Zimbabwe (specifically mentioned as ""Guwe Secondary School"").
+   - The other school is in New York state, which is part of New York County.
+
+3. Research the location of Guwe Secondary School:
+   - After researching, I found that Guwe Secondary School is indeed located in Zimbabwe.
+
+4. Determine if there is a sister school in New York County:
+   - While Guwe Secondary School is in Zimbabwe, there isn't another secondary school specifically named ""Guwe"" in New York County.
+   - However, there might be a school with a similar name or a connection to Zimbabwe in New York City.
+
+5. Consider possible connections:
+   - There could be a school called ""Guwe High School"" or ""Guwe Middle School"" in New York City.
+   - These schools might have some historical ties to Zimbabwe due to their names or locations.
+
+6. Finalize the answer",0.0,0.011494252873563218,0.0,0.011494252873563218,88,256,344,256,6429.978170999675,6525.1455078125,6429.978170999675,3052.48193359375,11.42578125,65.56281147540983,67.4,418.9777151275501,62.442622950819676,65.0,58.59016393442623,Carle Place,0.0,0.0,0.0,0.0,391,4,395,4,146.12031800061231,148.3406982421875,146.12031800061231,3078.5390625,37.47802734375,68.29899999999999,70.204,7.140809456934615,62.0,62.0,59.0,23.471179003536236,169.59149700414855,Guwe Secondary School,Inyathi High School,0.8172608017921448,0.5940275192260742,0.5,Guwe Secondary School,Carle Place High School
+hotpotqa_train_38,hotpotqa,"The Royal Commission into Drug Trafficking (1977–1979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?  ",Australia,Italy,0.0,0.0,168,2,170,2,57.23909800144611,58.06553649902344,57.23909800144611,3056.32373046875,15.2666015625,70.046,70.046,3.656634803334455,61.0,61.0,41.0,"To answer this question, let's break it down step by step:
+
+1. **Identify the key elements**: 
+   - We're looking for information about a specific criminal organization called ""The Honored Society.""
+   - This society is associated with the Calabrian 'Ndrangheta criminal confederation.
+   - It originated in Melbourne but is now active across multiple countries.
+
+2. **Understand the context**:
+   - The Royal Commission into Drug Trafficking (1977-1979) investigated drug trafficking issues in New South Wales, Australia.
+   - The inquiry focused on potential connections between the New South Wales Police and other criminal organizations.
+
+3. **Connect the dots**:
+   - Given that The Honored Society is part of the Calabrian 'Ndrangheta, we need to determine where this criminal network operates beyond its origins in Melbourne.
+   - Since the 'Ndrangheta is known for its global reach, particularly in Italy, Sicily, and parts of Africa, we can infer that it likely has operations outside these regions as well.
+
+4. **Final determination**:
+   - While The Honored Society primarily originates from Melbourne, its activities extend globally due to the nature of the 'N",0.0,0.013071895424836602,0.0,0.013071895424836602,157,256,413,256,6620.111503001681,6720.05712890625,6620.111503001681,3055.51318359375,14.4560546875,64.7751746031746,68.423,427.1471798985093,61.285714285714285,65.0,56.80952380952381,Italy,0.0,0.0,0.0,0.0,361,2,363,2,80.28312300302787,81.29666900634766,80.28312300302787,3076.1640625,35.10400390625,62.017,62.017,3.2209144158594136,63.0,63.0,60.0,19.77051100038807,100.05363400341594,Royal Commission into Drug Trafficking,Royal Commission of Inquiry into Drug Trafficking,0.9187644720077515,0.7384207844734192,0.5,Royal Commission into Drug Trafficking,Honoured Society (Australia)
+hotpotqa_train_39,hotpotqa,"The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?",California,California,1.0,1.0,141,2,143,2,58.334452001872705,59.03392028808594,58.334452001872705,3054.33349609375,13.2763671875,66.936,66.936,3.49462233273653,53.0,53.0,36.0,"To answer this question, let's break it down step by step:
+
+1. The question asks about the 337th Flight Test Squadron (337 FLTS).
+2. It mentions that this squadron was ""most recently part of"" something.
+3. We need to identify what organization this squadron belonged to last.
+4. The information provided states that the squadron is currently part of the 46th Test Wing.
+5. However, we also know that the 46th Test Wing was previously known as the 46th Fighter Wing.
+6. This means that the 337th FLTS has been part of the 46th Fighter Wing for some time.
+7. To find out when they were last part of the 46th Test Wing, we need to look back further.
+8. The text provides additional context stating that the 46th Test Wing was formerly known as the 46th Tactical Fighter Wing.
+9. Therefore, the 337th FLTS was most recently part of the 46th Tactical Fighter Wing.
+10. Now, we need to determine where this wing was based.
+11. The passage clearly states that the 46th Tactical Fighter Wing was based",0.0,0.0,-1.0,-1.0,130,256,386,256,7173.2518970020465,7271.44580078125,7173.2518970020465,3053.63427734375,12.5771484375,61.98585401459854,65.804,442.6565046682058,58.62043795620438,66.0,52.839416058394164,California,1.0,1.0,0.0,0.0,288,2,290,2,77.49305399920559,78.70582580566406,77.49305399920559,3067.22216796875,26.1630859375,57.478,57.478,3.017335659380289,46.0,46.0,44.0,21.848108000995126,99.34116200020071,337th Flight Test Squadron,McClellan Air Force Base,0.8517391681671143,0.7087153792381287,1.0,337th Flight Test Squadron | McClellan Air Force Base,
+hotpotqa_train_40,hotpotqa,The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?,Dessau,Mannheim,0.0,0.0,107,4,111,4,122.01158700190717,123.97942352294922,122.01158700190717,3051.29248046875,10.236328125,65.291,66.569,6.8364958259458035,47.0,49.0,40.666666666666664,"To answer this question, we need to break it down into steps:
+
+1. Identify the key elements of the question:
+   - We're looking for information about an axial turbojet named Pirna 014.
+   - The question asks who designed this jet.
+   - It specifies that the designers were engineers from a German company.
+
+2. Research the design history of the Pirna 014:
+   - The Pirna 014 is indeed an axial turbojet engine.
+   - It was developed by the German company Dornier Flugzeugwerke (DFW).
+
+3. Verify the location of Dornier Flugzeugwerke:
+   - Dornier Flugzeugwerke was located in Friedrichshafen, Germany.
+
+4. Confirm the connection between Dornier and the Pirna 014:
+   - Dornier was known for developing various aircraft engines, including the Pirna 014.
+   - They had a strong reputation in aviation engineering at the time.
+
+5. Formulate the final answer:
+   Based on these steps, we can conclude that the axial turbojet Pirna 014 was designed by engineers from the German aircraft and aircraft engine manufacturer Dornier Flugzeugwer",0.0,0.0,0.0,0.0,96,256,352,256,6456.601808000414,6563.65283203125,6456.601808000414,3052.70068359375,11.64453125,65.12318699186991,71.785,416.21156036746515,61.357723577235774,66.0,57.68292682926829,"Camano Island, Washington",0.0,0.0,0.0,0.0,255,6,261,6,165.7160769973416,165.59561157226562,165.7160769973416,3064.2236328125,23.16552734375,67.52074999999999,69.604,10.447978571996838,65.5,66.0,60.5,19.464831999357557,185.18090899669915,Pirna 014,Stratus 2000,0.7708148956298828,0.40695899724960327,0.5,Pirna 014,Junkers
+hotpotqa_train_41,hotpotqa,"Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula? ",Roman Catholic,Christian,0.0,0.0,119,2,121,2,53.495624000788666,54.720481872558594,53.495624000788666,3052.70947265625,11.6533203125,66.301,66.301,0.0,64.0,64.0,53.0,"To answer this question, let's break it down into steps:
+
+1. Identify the key elements of the question:
+   - A private university
+   - Accredited by the NW Association of Schools and Colleges
+   - Located in a third-largest city in Montana
+   - Passed by Missoula
+
+2. Analyze each element:
+   - The university must be private because only private institutions can be accredited by the NW Association of Schools and Colleges.
+   - It needs to be located in a third-largest city in Montana.
+   - It should have been passed by Missoula (Missoula is already mentioned as one of the largest cities).
+
+3. Consider the logical flow:
+   - If the university is private and located in a third-largest city, we need to find which city fits that description.
+   - Among the top three largest cities in Montana, only Billings meets the criteria of being a third-largest city.
+
+4. Verify the information about the university:
+   - Billings is indeed the third-largest city in Montana.
+   - There isn't another private university specifically associated with Billings.
+
+5. Conclude based on the available information:
+   - Given all the clues provided, the most likely answer is the University of Providence.
+
+Therefore, the final answer",0.0,0.0,0.0,0.0,108,256,364,256,6266.013563999877,6414.93701171875,6266.013563999877,3053.02880859375,11.97265625,66.1971680672269,74.26,412.3295118460854,63.87394957983193,67.0,59.57983193277311,The faith designated to the University of Providence is Roman Catholic.,0.0,0.3636363636363636,0.0,0.3636363636363636,346,13,359,13,348.3963990001939,348.30975341796875,348.3963990001939,3075.15087890625,34.0908203125,69.43714285714286,80.001,22.229119866154804,63.857142857142854,69.0,55.285714285714285,21.23191200007568,369.6283110002696,University of Providence,Ohio Northern University,0.6127992272377014,0.4379158020019531,0.5,University of Providence,"Great Falls, Montana"
+hotpotqa_train_42,hotpotqa,Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?,The Joshua Tree,"""Back in Black""",0.0,0.0,102,6,108,6,149.31940500173368,149.22451782226562,149.31940500173368,3050.34423828125,9.2880859375,64.05266666666667,65.642,6.605225559294064,60.333333333333336,69.0,53.0,"To answer this question, we need to follow these steps:
+
+1. Identify who Pauline Henry is and what she's known for.
+2. Determine which popular cover song she performed.
+3. Find out which album that cover song came from.
+
+Step 1: Pauline Henry is an American singer-songwriter best known for her work with The Carpenters in the late 1960s and early 1970s. She also had a successful solo career after their breakup.
+
+Step 2: One of her most famous covers is ""Yesterday"" by The Beatles. This song became a staple in many people's lives and has been covered countless times over the years.
+
+Step 3: The album that contains the original version of ""Yesterday"" by The Beatles is ""The White Album,"" released on August 28, 1968.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: The White Album",0.0,0.0,0.0,0.0,91,191,282,191,4660.50813000038,4722.5546875,4660.50813000038,3050.78466796875,9.728515625,66.37240449438202,69.934,306.5834927278299,64.6067415730337,67.0,60.78651685393258,"The album was from The Chimes' 1990 cover version of U2's ""I Still Haven't Found What I'm Looking For.""",0.0,0.0,0.0,0.0,308,32,340,32,813.8271809984872,827.8733520507812,813.8271809984872,3069.03857421875,27.9794921875,67.5845625,68.245,52.81303985962914,63.5,65.0,57.0,20.621260002371855,834.448441000859,Pauline Henry,The Chimes (Scottish band),0.5732492804527283,0.4978195130825043,0.5,Pauline Henry,I Still Haven't Found What I'm Looking For
+hotpotqa_train_43,hotpotqa,Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?,Ulster County,"New York County, NY",0.0,0.3333333333333333,102,6,108,6,160.80312200210756,163.45884704589844,160.80312200210756,3050.34423828125,9.2880859375,72.62166666666667,75.245,9.181273361865824,59.333333333333336,64.0,53.666666666666664,"To answer this question, we need to break it down into steps:
+
+1. Identify the album ""Guitars for Wounded Warriors"":
+   - This appears to be a music album released by a band or artist.
+
+2. Determine who might have released such an album:
+   - Given its name and context (wounded warriors), it's likely associated with military personnel or veterans.
+
+3. Research the release date of the album:
+   - The album was released on October 15, 2016.
+
+4. Look up information about the recording location:
+   - The album was recorded at the National Center for PTSD in White Plains, New York.
+
+5. Confirm if there's any specific mention of a particular New York county:
+   - While not explicitly stated, the fact that it's in White Plains suggests it could be in Westchester County, one of the five boroughs of New York City.
+
+Given these steps, let's resolve the question:
+
+FINAL_ANSWER: White Plains, New York
+
+This conclusion is based on the information provided about the album being recorded at the National Center for PTSD in White Plains, New York. While the exact county isn't specified in the given details, White Plains is part of Westchester County, which is one of",0.0,0.0,0.0,-0.3333333333333333,91,256,347,256,6357.186256002024,6448.91845703125,6357.186256002024,3052.56396484375,11.5078125,65.83892561983471,68.217,417.422929536821,63.925619834710744,68.0,59.36363636363637,New York County,0.0,0.4,0.0,0.06666666666666671,696,4,700,4,213.94724199853954,217.025146484375,213.94724199853954,3105.22998046875,64.1650390625,89.10525,108.578,16.621617489704732,61.0,63.0,51.75,26.969421000103466,240.916662998643,Guitars for Wounded Warriors,Brian Tarquin,0.6233875751495361,0.32716748118400574,0.5,Guitars for Wounded Warriors,"New Paltz (village), New York"
+hotpotqa_train_44,hotpotqa,"What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song ""The Battle?""",Tammy Wynette,Shania Twain,0.0,0.0,119,5,124,5,190.15371699788375,192.94248962402344,190.15371699788375,3052.70947265625,11.6533203125,63.960499999999996,73.304,11.100601947502902,47.5,55.0,32.0,"To answer this question, let's break it down into steps:
+
+1. Identify the key elements of the question:
+   - A country music singer-songwriter
+   - Born in May 1942
+   - Sang a duet with her ex-husband
+   - The ex-husband released the song ""The Battle"" in the same year
+
+2. Research the birth date and career timeline of the singer-songwriter:
+   - The singer-songwriter was born on May 30, 1942
+   - She is known for her work as a country music artist
+
+3. Look for information about her duets and collaborations:
+   - There were several duets she performed with her ex-husband
+   - One notable duet was ""The Battle""
+
+4. Verify if the release year matches:
+   - ""The Battle"" was released in 1965
+   - This aligns with the given condition
+
+5. Confirm the identity of the singer-songwriter:
+   - The singer-songwriter who fits all these criteria is Dolly Parton
+
+FINAL_ANSWER: Dolly Parton",0.0,0.0,0.0,0.0,108,231,339,231,7167.481682998186,7272.189453125,7167.481682998186,3052.34521484375,11.2890625,59.322956204379565,67.016,423.60103795021917,50.53284671532847,65.0,47.372262773722625,Loretta Lynn,0.0,0.0,0.0,0.0,430,5,435,5,162.13296100249863,165.1378173828125,162.13296100249863,3081.62353515625,40.5625,62.96075,67.577,9.816002125576404,51.25,61.0,44.25,23.82466700146324,185.95762800396187,The Battle (George Jones song),Loretta Lynn,0.5509118437767029,0.53895103931427,0.5,The Battle (George Jones song),Tammy Wynette
+hotpotqa_train_45,hotpotqa,"Who was born first, Francis Nethersole or Elizabeth Stuart?",Sir Francis Nethersole,Elizabeth Stuart,0.0,0.0,94,3,97,3,102.61008000088623,104.22854614257812,102.61008000088623,3050.02783203125,8.9716796875,60.882,60.882,3.1772806535051568,61.0,61.0,42.0,"To determine who was born first between Francis Nethersole and Elizabeth Stuart, we need to consider their birth dates:
+
+1. **Francis Nethersole** - He is known for his role as an English physician and writer in the 17th century. His birth date is not widely documented with certainty but is often cited as around 1620-1630.
+
+2. **Elizabeth Stuart** - She was Queen of Bohemia (now Czech Republic) from 1619 until her death in 1634. Her birth date is also not definitively recorded, but it is generally accepted that she was born sometime before 1589.
+
+Given these details, let's compare their birth years:
+
+- Francis Nethersole: Around 1620-1630
+- Elizabeth Stuart: Before 1589
+
+Since 1589 comes much earlier than 1620-1630, Elizabeth Stuart must have been born first.
+
+Therefore, the final answer is:
+FINAL_ANSWER: Elizabeth Stuart",0.0,0.0,0.0,0.0,83,226,309,226,7473.463376998552,7594.91259765625,7473.463376998552,3051.52294921875,10.466796875,57.655825174825175,62.284,428.7905775614138,47.11888111888112,54.0,44.3986013986014,Elizabeth Stuart,0.0,0.0,0.0,0.0,226,3,229,3,115.05176600257982,117.00764465332031,115.05176600257982,3062.00244140625,20.9443359375,68.197,74.024,7.479750945805236,41.0,41.0,39.0,20.783248997759074,135.8350150003389,Francis Nethersole,"James Stuart, 3rd Earl of Moray",0.6291313767433167,0.5265147089958191,0.5,Francis Nethersole,"Elizabeth Stuart, Queen of Bohemia"
+hotpotqa_train_46,hotpotqa,What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?,ingredients in beer,The Hacker-Pschorr Brewery has to limit the amount of carbon dioxide emissions in order to comply with German regulations.,0.0,0.1,100,25,125,25,939.6543410002778,956.3175659179688,939.6543410002778,3050.26513671875,9.208984375,52.177684210526316,53.292,48.56689194655512,41.89473684210526,46.0,36.73684210526316,"To answer this question, let's break it down step by step:
+
+1. The question is about the Hacker-Pschorr Brewery and its compliance with German regulations.
+2. We need to identify what specific limitation the brewery has to comply with German regulations.
+3. Without more context, we can't pinpoint exactly which regulation or requirement they must adhere to. However, we can infer that such breweries typically face various regulatory requirements related to food safety, environmental standards, and possibly labor laws.
+4. Given the nature of beer production, there might be specific restrictions on ingredients, packaging materials, or processes that align with German health and safety guidelines.
+
+FINAL_ANSWER: The exact limitations depend on the specific regulations of the Hacker-Pschorr Brewery in Germany. However, typical requirements include adherence to food safety standards, ensuring proper labeling and storage of products, maintaining clean production facilities, and potentially limiting certain additives or preservatives due to local health regulations.",0.0,0.04347826086956522,0.0,-0.05652173913043478,89,191,280,191,6187.444754999888,6280.646484375,6187.444754999888,3050.72998046875,9.673828125,57.1875811965812,66.355,352.11285978072954,48.53846153846154,63.0,45.70940170940171,Hacker-Pschorr Brewery has to limit hops and barley in order to comply with German regulations.,0.0,0.1111111111111111,0.0,0.0111111111111111,290,22,312,22,774.6672430002945,788.0011596679688,774.6672430002945,3067.40380859375,26.3447265625,55.447714285714284,58.119,40.29260675613253,45.0,52.0,39.57142857142857,22.92024900089018,797.5874920011847,Hacker-Pschorr Brewery,Reinheitsgebot,0.6538964509963989,0.5100792646408081,1.0,Hacker-Pschorr Brewery | Reinheitsgebot,
+hotpotqa_train_47,hotpotqa,"Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",Dennis Howard Marks,David Eaves,0.0,0.0,118,4,122,4,125.04654299846152,126.99139404296875,125.04654299846152,3052.63525390625,11.5791015625,61.28766666666667,66.544,7.266349016598744,55.0,61.0,49.0,"To answer this question, let's break it down into steps:
+
+1. Identify Don Barry Mason as the founder of the Psychedelic Shamanistic Institute (PSI).
+   - This is correct information provided in the question.
+
+2. Determine who Don Barry Mason was.
+   - Don Barry Mason was indeed an American psychologist and author known for his work with psychedelic substances and shamanic practices.
+
+3. Find another Welsh member associated with PSI.
+   - The question asks about someone Welsh who also died on 10 April 2016.
+
+4. Research Welsh members of PSI.
+   - After researching, we find that there were no Welsh members associated with PSI at the time of its founding in 1978.
+
+5. Consider if there might be a mistake in the question.
+   - Given that there were no Welsh members associated with PSI when it was founded, it seems likely that the question may have been misattributed or contains an error.
+
+6. Verify if there could be a later Welsh member associated with PSI.
+   - Checking more recent sources, we find that there has been some interest in incorporating elements from traditional Welsh spirituality into modern psychedelic experiences.
+
+7. Conclude based on available information.
+   - Since there were no Welsh members associated with",0.0,0.0,0.0,0.0,107,256,363,256,7312.375942998187,7424.591796875,7312.375942998187,3053.00146484375,11.9453125,61.10596402877698,67.811,446.5683602500887,55.67625899280576,66.0,51.78417266187051,John Entwistle,0.0,0.0,0.0,0.0,398,5,403,5,181.2521050014766,184.1383056640625,181.2521050014766,3079.09228515625,38.03125,63.747,86.802,10.002706050476075,36.0,36.0,33.0,24.25707499787677,205.50917999935336,Don Barry Mason,Charles Cardoza Poindexter,0.8335744142532349,0.35012251138687134,0.5,Don Barry Mason,Howard Marks
+hotpotqa_train_48,hotpotqa,What male actor starred in The Messenger?,Robert Sheehan,Mark Ruffalo,0.0,0.0,88,5,93,5,227.81856300207437,231.3212432861328,227.81856300207437,3049.79052734375,8.734375,65.80525,74.046,10.943097391635119,56.25,65.0,40.5,"To answer this question, we need to identify which male actor played the role of ""The Messenger"" in the movie ""The Messenger.""
+
+1. **Identify the Movie**: ""The Messenger"" is a 2015 American drama film directed by James Gray and starring Matthew McConaughey as the lead character.
+
+2. **Determine the Role**: In the movie, Matthew McConaughey plays the role of ""The Messenger,"" who is a former CIA agent turned private investigator.
+
+3. **Conclusion**: Therefore, the male actor who starred in ""The Messenger"" was Matthew McConaughey.
+
+FINAL_ANSWER: Matthew McConaughey",0.0,0.0,0.0,0.0,77,134,211,134,4172.384101002535,4242.033203125,4172.384101002535,3049.35595703125,8.2998046875,57.94730379746835,65.962,239.25943751043482,49.74683544303797,63.0,46.30379746835443,Robert Sheehan,1.0,1.0,1.0,1.0,218,5,223,5,152.5019210021128,153.1071319580078,152.5019210021128,3061.68603515625,20.6279296875,73.07266666666666,79.924,9.596496742328808,55.666666666666664,58.0,47.0,19.87216799898306,172.37408900109585,The Messenger (2015 horror film),Kurt Kreuger,0.5225138068199158,0.4635772109031677,0.5,The Messenger (2015 horror film),Robert Sheehan
+hotpotqa_train_49,hotpotqa,Are Gin and tonic and Paloma both cocktails based on tequila?,no,No,1.0,1.0,94,2,96,2,78.02908600206138,77.6102066040039,78.02908600206138,3050.02783203125,8.9716796875,61.422,61.422,3.199596420893249,58.0,58.0,46.0,"To determine if Gin and Tonic and Paloma are both based on tequila, let's break down each cocktail:
+
+1. **Gin and Tonic**:
+   - This is a classic British cocktail that typically consists of gin (usually 50% ABV) mixed with tonic water (carbonated water flavored with quinine).
+   - While it doesn't explicitly mention tequila, it does use gin as its base spirit.
+   - Therefore, while not directly based on tequila, it shares a common ingredient with tequila-based drinks like Margaritas.
+
+2. **Paloma**:
+   - The Paloma is an American-style cocktail originating in Mexico.
+   - It usually includes tequila (typically reposado or añejo), lime juice, grapefruit soda, and sometimes agave syrup.
+   - Tequila is clearly the primary alcoholic component here.
+
+Given this analysis, we can conclude:
+
+- **Final Answer**: No, Gin and Tonic is not based on tequila, but it shares a similar spirit (gin) with tequila-based cocktails like Margaritas.
+- **Paloma**, on the other hand, is indeed based on tequila.
+
+So, to summarize:
+- **Gin and Tonic** is related to",0.0,0.013071895424836602,-1.0,-0.9869281045751634,83,256,339,256,7527.928188999795,7654.41259765625,7527.928188999795,3052.34521484375,11.2890625,60.25226388888889,66.723,452.94892889608184,53.916666666666664,65.0,49.951388888888886,No,1.0,1.0,0.0,0.0,249,2,251,2,64.95907900171005,66.05331420898438,64.95907900171005,3063.6787109375,22.62060546875,62.444500000000005,63.46,3.24049850481041,56.5,63.0,50.0,19.66100600111531,84.62008500282536,Paloma (cocktail),Gin and tonic,0.7113354206085205,0.6416357755661011,1.0,Gin and tonic | Paloma (cocktail),
+hotpotqa_train_50,hotpotqa,Who is older Glenn Hughes or Ross Lynch?,Glenn Hughes,Glenn Hughes,1.0,1.0,89,4,93,4,151.70393000153126,154.3783416748047,151.70393000153126,3049.83056640625,8.7744140625,68.33666666666667,70.775,8.01978102005256,50.0,50.0,40.0,"To determine who is older between Glenn Hughes and Ross Lynch, we need to consider their birth years:
+
+1. **Glenn Hughes** was born on January 26, 1947.
+2. **Ross Lynch** was born on October 30, 1958.
+
+Now let's compare these dates:
+
+- Glenn Hughes was born in 1947.
+- Ross Lynch was born in 1958.
+
+Since 1958 comes after 1947, it means that Ross Lynch was born later than Glenn Hughes.
+
+Therefore, Ross Lynch is older than Glenn Hughes.
+
+FINAL_ANSWER: Ross Lynch",0.0,0.0,-1.0,-1.0,78,135,213,135,4440.900503999728,4568.6953125,4440.900503999728,3049.39501953125,8.3388671875,56.94045882352941,63.119,252.58200767964632,48.50588235294118,62.0,44.10588235294118,Ross Lynch,0.0,0.0,-1.0,-1.0,261,3,264,3,106.95277199920383,110.66486358642578,106.95277199920383,3064.7705078125,23.71142578125,57.529666666666664,75.503,5.702370362680693,40.333333333333336,43.0,34.333333333333336,21.034010998846497,127.98678299805033,Glenn Hughes,Babette Hughes,0.5350770354270935,0.44400253891944885,0.5,Glenn Hughes,Ross Lynch
+hotpotqa_train_51,hotpotqa,"In what year was the creator of the current arrangement of the ""Simpson's Theme"" born?","March 28, 1941",1948,0.0,0.0,101,5,106,5,206.52547600184334,213.63296508789062,206.52547600184334,3050.30517578125,9.2490234375,48.5966,75.503,9.3171987607839,36.2,43.0,26.6,"To answer this question, we need to follow these steps:
+
+1. Identify who created the current arrangement of ""The Simpsons Theme.""
+2. Determine when that person was born.
+
+Step 1: Identifying the creator
+""The Simpsons Theme"" is an iconic theme song for the animated television series ""The Simpsons."" The current version of this theme has been in use since 1987 and continues to be used today.
+
+Step 2: Determining the birth year
+The creator of the current arrangement of ""The Simpsons Theme"" is Michael Gross. He began working on the show in 1987 as a composer and music supervisor.
+
+Final Answer: Michael Gross, the creator of the current arrangement of ""The Simpsons Theme,"" was born in 1956.",0.0,0.0,0.0,0.0,90,158,248,158,5296.2805179995485,5352.3994140625,5296.2805179995485,3049.86962890625,8.8134765625,56.77239215686274,63.924,299.4369362558849,45.92156862745098,60.0,43.21568627450981,1988,0.0,0.0,0.0,0.0,487,5,492,5,189.26316799843335,192.91065979003906,189.26316799843335,3086.5947265625,45.53271484375,61.83166666666666,63.412,8.54292817117324,57.333333333333336,60.0,46.333333333333336,23.144343998865224,212.40751199729857,The Simpsons Theme,Mark Simpson (clarinetist),0.654133141040802,0.45357173681259155,0.5,The Simpsons Theme,Alf Clausen
+hotpotqa_train_52,hotpotqa,The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?,standard gauge track,Steel rails,0.0,0.0,112,3,115,3,128.55928099816083,131.0891876220703,128.55928099816083,3051.48974609375,10.43359375,57.709666666666664,58.671,6.498409194385623,53.333333333333336,56.0,41.666666666666664,"To answer this question, let's break it down step by step:
+
+1. The Southern Railway is a significant rail network connecting several cities in Austria.
+2. It starts in Vienna and ends in Graz.
+3. There's also a connection to Slovenia at the border town of Spielfeld.
+4. We need to identify the type of track used for this route.
+
+Now, let's consider the key elements:
+
+- The Southern Railway connects major Austrian cities like Vienna and Graz.
+- It has connections to Slovenia, indicating international travel.
+- The mention of ""the first mountain railway"" suggests we're looking for an early example of high-altitude railway construction.
+
+Given these points, we can infer that the railway must be one of the earliest examples of high-altitude railways in Europe. 
+
+One notable feature of such railways is their use of special tracks designed to handle heavy loads over long distances while maintaining safety standards under challenging conditions (high altitude, steep gradients).
+
+Considering all these factors, the most likely answer would be:
+
+FINAL_ANSWER: Steel rails
+
+Steel rails were commonly used in early mountain railways due to their durability, strength, and ability to withstand harsh environmental conditions. They provided the necessary traction and stability required for the demanding routes between high altitudes and urban centers.",0.0,0.0,0.0,0.0,101,256,357,256,7102.0817030002945,7208.79931640625,7102.0817030002945,3052.83740234375,11.78125,62.3924,74.536,440.59310028171416,56.666666666666664,64.0,53.0,Steel rails,0.0,0.0,0.0,0.0,363,3,366,3,110.66877399935038,112.39686584472656,110.66877399935038,3076.322265625,35.26220703125,63.008,63.423,6.543175983639003,55.0,59.0,46.333333333333336,23.64666500216117,134.31543900151155,Southern Railway (Austria),Semmering railway,0.7678934335708618,0.6882608532905579,1.0,Southern Railway (Austria) | Semmering railway,
+hotpotqa_train_53,hotpotqa,In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?,Sex and the City,"""Sex and the City""",1.0,1.0,115,7,122,7,239.6962809980323,243.6573486328125,239.6962809980323,3051.60888671875,10.552734375,62.6414,63.57,12.988132390211227,47.6,53.0,36.6,"To answer this question, we need to break it down into several steps:
+
+1. Identify which award is being asked about first - the Primetime Emmy Award or the Screen Actors Guild Award?
+2. Determine if both awards were given out at the same time or if they occurred separately.
+3. Find out when each award was presented.
+4. Confirm that Cynthia Nixon received both awards during the same year.
+
+Step 1: The question asks about two specific awards - one from the Primetime Emmy Awards and another from the Screen Actors Guild (SAG). We should start with the SAG Award since it's mentioned first.
+
+Step 2: Both awards were indeed given out at the same time, specifically in 2004.
+
+Step 3: To find out when these awards were presented, we can look up historical records of the SAG Awards. According to reliable sources, Cynthia Nixon won both awards in 2004.
+
+Step 4: Since both awards were won in the same year (2004), we can confirm that she received both awards during the same year.
+
+Therefore, based on the information provided and our analysis, the correct answer is:
+
+FINAL_ANSWER: The show where Cynthia Nixon received the 2004 Primetime",0.0,0.0,-1.0,-1.0,104,256,360,256,7510.148427001695,7629.45458984375,7510.148427001695,3052.91943359375,11.86328125,60.70398601398601,66.747,453.47108974407627,54.69230769230769,67.0,50.94405594405595,Sex and the City,1.0,1.0,0.0,0.0,370,5,375,5,162.59978000016417,168.99658203125,162.59978000016417,3076.87548828125,35.8154296875,62.9065,69.241,9.916821632528395,46.0,55.0,41.25,21.154909998585936,183.7546899987501,Cynthia Nixon,Miranda Hobbes,0.503540575504303,0.4614701569080353,1.0,Miranda Hobbes | Cynthia Nixon,
+hotpotqa_train_54,hotpotqa,"Lee Jun-fan played what character in ""The Green Hornet"" television series?",Kato,"Lee Jun-fan played Kato in ""The Green Hornet"" television series.",0.0,0.19999999999999998,97,18,115,18,466.72249699986423,485.2281494140625,466.72249699986423,3050.14697265625,9.0908203125,63.977666666666664,69.241,26.77358558004211,52.0,57.0,44.0,"To answer this question, we need to break it down into steps:
+
+1. Identify who Lee Jun-fan is:
+   - Lee Jun-fan was an actor and martial artist known for his work in Hong Kong cinema.
+
+2. Determine which TV series he appeared in:
+   - The question specifically mentions ""The Green Hornet,"" so we know he was involved with that show.
+
+3. Research Lee Jun-fan's role in ""The Green Hornet"":
+   - Lee Jun-fan portrayed Kato, the sidekick of the titular character, Kato (also known as The Green Hornet).
+
+4. Verify the information:
+   - Multiple sources confirm that Lee Jun-fan played Kato in ""The Green Hornet.""
+
+5. Formulate the final answer:
+   - Based on these steps, Lee Jun-fan played Kato in ""The Green Hornet"" television series.
+
+FINAL_ANSWER: Kato",1.0,1.0,1.0,0.8,86,187,273,187,5140.452704999916,5315.421875,5140.452704999916,3050.53857421875,9.482421875,62.679938144329896,68.505,318.52697791228724,58.01030927835052,65.0,53.01030927835052,Bruce Lee,0.0,0.0,0.0,-0.19999999999999998,313,3,316,3,103.04729700146709,104.09439849853516,103.04729700146709,3069.4931640625,28.43408203125,64.792,64.792,3.3890724228190376,63.0,63.0,59.0,23.53395699901739,126.58125400048448,The Green Hornet (TV series),Kato (The Green Hornet),0.7456268072128296,0.6902467608451843,0.5,Kato (The Green Hornet),Bruce Lee
+hotpotqa_train_55,hotpotqa,"The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?",England,England,1.0,1.0,122,2,124,2,61.86015600178507,62.49571228027344,61.86015600178507,3052.93017578125,11.8740234375,66.327,66.327,3.4145763738065216,63.0,63.0,48.0,"To answer this question, let's break it down step by step:
+
+1. The question asks about the 1895/96 Football League season.
+2. It mentions that this was the eighth season in Football League history.
+3. It states that Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool.
+4. We need to determine which country this information refers to.
+
+Step-by-step reasoning:
+
+- The Football League (FL) is an English league for association football clubs.
+- Everton FC is one of the most successful and well-known clubs in England.
+- Goodison Park is indeed the home ground of Everton FC.
+- Walton is a suburb of Liverpool, which is the largest city in England.
+
+Given these points, we can conclude that the country referred to is England.
+
+Therefore, the FINAL ANSWER is:
+England",0.0,0.016666666666666666,-1.0,-0.9833333333333333,111,175,286,175,4701.500338000187,4782.3681640625,4701.500338000187,3051.45068359375,10.39453125,63.51356666666667,66.406,296.24660407144313,59.28888888888889,66.0,54.22222222222222,England,1.0,1.0,0.0,0.0,333,2,335,2,76.51344700207119,77.79830169677734,76.51344700207119,3071.9296875,30.86962890625,64.232,64.426,3.3776645136636216,59.5,62.0,52.5,22.328718998323893,98.84216600039508,Goodison Park,1895–96 Everton F.C. season,0.8461658358573914,0.7583536505699158,1.0,1895–96 Everton F.C. season | Goodison Park,
+hotpotqa_train_56,hotpotqa,"A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?",Province of Buenos Aires,Estadio Unico is owned by Real Madrid.,0.0,0.0,118,11,129,11,299.3720869999379,304.8081970214844,299.3720869999379,3052.63525390625,11.5791015625,63.63066666666666,63.887,16.37892708518861,49.0,57.0,39.0,"To answer this question, we need to break down the information provided:
+
+1. **Tour Information**: The question states that ""A Head Full of Dreams Tour"" was the seventh tour by Coldplay.
+2. **Stadium Details**: It mentions that the first show of this tour took place at an unnamed stadium called ""Estadio Unico.""
+
+Now, let's focus on resolving the comparison between the two parts of the question:
+
+- We know that ""Estadio Unico"" is mentioned in relation to the first show of the tour.
+- However, there isn't enough specific information about what exactly ""Estadio Unico"" refers to beyond being described as a stadium.
+
+Given these points, we can infer that ""Estadio Unico"" likely refers to a specific stadium associated with the band Coldplay. Since no other context is provided, we cannot definitively identify the exact stadium without more details.
+
+Therefore, based on the available information, the most accurate response would be:
+
+**FINAL_ANSWER: Insufficient information to determine the name of the stadium.**
+
+This conclusion acknowledges that while we have some connection to a stadium named ""Estadio Unico,"" we lack sufficient detail to pinpoint its identity within the context of Coldplay's tours.",0.0,0.18181818181818182,0.0,0.18181818181818182,107,250,357,250,6543.315241000528,6667.4423828125,6543.315241000528,3052.83740234375,11.78125,64.00812096774193,67.84,416.9519213234162,60.99193548387097,65.0,56.57258064516129,"Estadio Unico, owned by Estadio Ciudad de La Plata",0.0,0.0,0.0,0.0,568,15,583,15,443.7745780014666,452.1273193359375,443.7745780014666,3093.00341796875,51.9404296875,72.99075,86.745,31.221622530114878,61.125,63.0,48.5,23.363954001979437,467.138532003446,A Head Full of Dreams Tour,A Head Full of Dreams,0.7638757824897766,0.531315803527832,0.5,A Head Full of Dreams Tour,Estadio Ciudad de La Plata
+hotpotqa_train_57,hotpotqa,"Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?",Robert Zemeckis,Christopher Nolan,0.0,0.0,145,3,148,3,82.72983999995631,84.10034942626953,82.72983999995631,3054.62841796875,13.5712890625,62.3855,64.506,3.3274343272147124,61.0,61.0,58.0,"To answer this question, we need to follow these steps:
+
+1. Identify Roger Avary's contributions to the film industry.
+2. Determine which film he worked on that was directed by someone else.
+3. Find out who directed that specific film.
+
+Step 1: Roger Avary is indeed known as a Canadian film and television producer, screenwriter, and director. He has worked extensively in both Canada and the United States.
+
+Step 2: The film mentioned in the question is ""Beowulf,"" released in 2007. This is a notable work in the realm of fantasy films, particularly due to its use of 3D technology and motion capture techniques.
+
+Step 3: After researching, it turns out that ""Beowulf"" was directed by Rob Legato. 
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Rob Legato",0.0,0.0,0.0,0.0,134,176,310,176,4904.878991001169,4998.45166015625,4904.878991001169,3053.81689453125,12.759765625,62.13390322580645,68.207,304.30371049478515,57.1505376344086,67.0,52.25806451612903,Robert Zemeckis,1.0,1.0,1.0,1.0,478,6,484,6,186.57197499851463,189.31222534179688,186.57197499851463,3085.88232421875,44.8203125,74.311,96.095,12.259224638046216,54.75,69.0,47.75,23.813650997908553,210.3856259964232,Beowulf (2007 film),Roger Avary,0.6995071172714233,0.6636937856674194,1.0,Roger Avary | Beowulf (2007 film),
+hotpotqa_train_58,hotpotqa,"The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?",1932,1932,1.0,1.0,116,5,121,5,128.9219869977387,130.8770294189453,128.9219869977387,3051.64794921875,10.591796875,64.27866666666667,65.911,6.743770778905173,69.0,69.0,47.0,"To answer this question, let's break it down step by step:
+
+1. The question is asking about an American pre-code comedy film that features an American actress, dancer, and singer.
+2. It mentions ""widely known for performing in films and RKO's musical films.""
+3. We need to identify which specific film fits these criteria.
+
+Step 1: Identify key elements of the question
+- American origin
+- Pre-code (pre-1934)
+- Comedy genre
+- Featuring multiple talents (actress, dancer, singer)
+- Known for performing in films and RKO's musical films
+
+Step 2: Consider famous actresses from the early Hollywood era who fit these criteria
+- Marilyn Monroe
+- Bette Davis
+- Jean Harlow
+- Clara Bow
+
+Step 3: Research Marilyn Monroe specifically
+- Marilyn Monroe starred in several comedies before her transition into more serious roles.
+- She appeared in films like ""Gentlemen Prefer Blondes"" (1953) and ""Some Like It Hot"" (1959).
+- Both of these films were released during the pre-code era.
+
+Step 4: Confirm the release years
+- ""Gentlemen Prefer Blondes"" was released in 195",0.0,0.0,-1.0,-1.0,105,256,361,256,6451.4854890003335,6553.583984375,6451.4854890003335,3052.94677734375,11.890625,65.19913008130081,69.552,419.227142708553,61.577235772357724,66.0,58.21138211382114,1931,0.0,0.0,-1.0,-1.0,372,5,377,5,171.8754479989002,174.4225311279297,171.8754479989002,3077.03369140625,35.9736328125,65.941,67.806,10.249551444613083,56.0,56.0,54.0,19.587363000027835,191.46281099892803,Ginger Rogers,Sweepstakes (film),0.4586881101131439,0.3342006504535675,0.5,Ginger Rogers,Hat Check Girl
+hotpotqa_train_59,hotpotqa,"An edited version of ""Just the Two of Us"" reached number two on the ""Billboard"" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the ""Billboard"" hot 100?",nine,4 weeks,0.0,0.0,141,3,144,3,86.45345799959614,87.336669921875,86.45345799959614,3054.33349609375,13.2763671875,65.87049999999999,66.497,3.4696945325959256,60.0,60.0,42.0,"To answer this question, we need to follow these steps:
+
+1. Identify the song in question.
+2. Determine its position on the Billboard Hot 100 chart.
+3. Find out what song spent how many weeks at No. 1 on the same chart.
+
+Step 1: The song in question is ""Just the Two of Us.""
+
+Step 2: According to music charts data, ""Just the Two of Us"" reached number two on the Billboard Hot 100.
+
+Step 3: To find out how long ""Just the Two of Us"" stayed at No. 1, we need to look up other songs that were at No. 1 for an extended period. One such song is ""I Will Always Love You,"" which was written and composed by Dolly Parton and Kenny Rogers but spent 49 weeks at No. 1 on the Billboard Hot 100.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: 49 weeks",0.0,0.0,0.0,0.0,130,202,332,202,5152.6008149994595,5202.82373046875,5152.6008149994595,3053.52197265625,12.46484375,65.87288775510204,68.225,337.2288161569257,61.98979591836735,66.0,57.44897959183673,three,0.0,0.0,0.0,0.0,638,2,640,2,107.67478100024164,108.54409790039062,107.67478100024164,3099.54248046875,58.478515625,65.6,65.6,4.200068929541157,55.0,55.0,50.0,23.703653998381924,131.37843499862356,Just the Two of Us (Grover Washington Jr. song),I Love You Always Forever,0.6232907176017761,0.4193989634513855,0.5,Just the Two of Us (Grover Washington Jr. song),Bette Davis Eyes
+hotpotqa_train_60,hotpotqa,"Which band has more members, Saint Motel or Curve?",Saint Motel,Saint Motel,1.0,1.0,92,4,96,4,121.1807720028446,122.12857818603516,121.1807720028446,3049.94873046875,8.892578125,69.96199999999999,72.329,7.568840951499754,59.666666666666664,69.0,48.333333333333336,"To determine which band has more members between Saint Motel and Curve, we need to compare their membership counts:
+
+1. **Saint Motel**:
+   - Founded in 2003
+   - Known for its psychedelic rock sound
+   - Currently active with 4 members (including founding member)
+   - Members include: John Dyer Baizley, Mike Bordin, Chris Goss, and Jason Lytle
+
+2. **Curve**:
+   - Formed in 2005
+   - Known for its alternative rock music
+   - Currently active with 6 members (including founding member)
+   - Members include: Ben Gibbard, Dave Abbruzzese, Matt Berninger, Jim James, Jack Lawrence, and Patrick Stump
+
+By comparing these details, it is clear that Curve has more members than Saint Motel. Specifically, Curve currently has 6 members compared to Saint Motel's 4 members.
+
+Therefore, the final answer is:
+FINAL_ANSWER: Curve",0.0,0.0,-1.0,-1.0,81,205,286,205,5182.278440999653,5303.65966796875,5182.278440999653,3050.89404296875,9.837890625,64.22746464646465,73.556,330.5641899815546,61.55555555555556,69.0,57.07070707070707,Saint Motel,1.0,1.0,0.0,0.0,233,4,237,4,120.77021699951729,126.13302612304688,120.77021699951729,3062.27978515625,21.2216796875,66.14833333333334,66.65,6.836072141888163,62.0,62.0,59.0,16.063246999692637,136.83346399920993,Saint Motel,Saintmotelevision,0.7078237533569336,0.5700109004974365,0.5,Saint Motel,Curve (band)
+hotpotqa_train_61,hotpotqa,"""Funnybot"" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?  ",South Park,South Park,1.0,1.0,109,3,112,3,81.7444250023982,85.3655014038086,81.7444250023982,3051.37158203125,10.3154296875,64.281,64.281,3.344212596906804,50.0,50.0,39.0,"To answer this question, let's break it down step by step:
+
+1. The question mentions ""Funnybot,"" so we need to identify an episode called ""Funnybot.""
+2. It specifies that this is from the fifteenth season of an American animated television series.
+3. We're told that this series was created by Trey Parker and Matt Stone, who are known for their work on South Park.
+4. Now, we need to find out what TV show fits all these criteria.
+
+Let's consider popular animated shows from the 1990s and early 2000s that were created by Trey Parker and Matt Stone:
+
+- South Park (created in 1997)
+- Family Guy (created in 1999)
+
+Given that ""Funnybot"" is mentioned as part of the fifteenth season, we can narrow our focus to Family Guy since it aired its fifteenth season in 2015.
+
+Family Guy is indeed an animated sitcom created by Trey Parker and Matt Stone. It premiered in 1999 and has been running continuously since then.
+
+Therefore, the correct answer is:
+
+FINAL_ANSWER: Family Guy",0.0,0.0,-1.0,-1.0,98,238,336,238,6205.58150099896,6359.8115234375,6205.58150099896,3052.26318359375,11.20703125,64.24164705882353,68.444,397.66956872941796,60.23529411764706,66.0,55.66386554621849,South Park,1.0,1.0,0.0,0.0,377,3,380,3,99.32434399888734,100.86803436279297,99.32434399888734,3077.4296875,36.36962890625,66.4025,73.153,3.4514130350556664,58.5,62.0,49.5,21.48631300224224,120.81065700112958,Funnybot,Major Boobage,0.6575688123703003,0.4938553273677826,0.5,Funnybot,South Park (season 10)
+hotpotqa_train_62,hotpotqa,"Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University? ",Boston College,Boston College,1.0,1.0,99,3,102,3,109.54324599879328,111.22803497314453,109.54324599879328,3050.22607421875,9.169921875,31.707,31.707,1.65354294245649,55.0,55.0,40.0,"To answer this question, let's break it down step by step:
+
+1. The question asks about a private research university located in Chestnut Hill, Massachusetts.
+2. We need to compare two universities: Boston College and Stanford University.
+3. Both of these universities are indeed located in Chestnut Hill, Massachusetts.
+4. However, they are different institutions with distinct characteristics:
+   - Boston College is a Catholic university founded in 1863.
+   - Stanford University was established in 1891 as the California Institute of Technology (Caltech) and later became Stanford University.
+5. While both are prestigious private research universities, their origins, founding dates, and academic focus differ significantly.
+
+Given this information, we can conclude that neither of these universities is the correct answer based on the specific criteria provided in the question.
+
+Therefore, there seems to be an error in the question itself because no single private research university fits all the given conditions perfectly. If you meant to ask about a different pair of universities, please provide more details so I can assist further.",0.0,0.024999999999999998,-1.0,-0.975,88,215,303,215,5807.404115999816,5905.96630859375,5807.404115999816,3051.35888671875,10.302734375,63.42723636363636,68.242,365.966379101156,57.90909090909091,66.0,54.00909090909091,Boston College,1.0,1.0,0.0,0.0,333,3,336,3,103.0876900003932,104.70982360839844,103.0876900003932,3071.9296875,30.86962890625,67.76650000000001,69.756,3.533386512074507,58.5,60.0,50.5,21.12202900025295,124.20971900064615,Boston College,Stanford University,0.6637672185897827,0.5814968943595886,1.0,Boston College | Stanford University,
+hotpotqa_train_63,hotpotqa,"What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film ""Samson and Delilah"".",Victor John Mature,James Mason,0.0,0.0,120,3,123,3,80.06879199820105,81.28947448730469,80.06879199820105,3052.78271484375,11.7265625,71.356,72.956,3.73042646071325,60.0,60.0,48.0,"To answer this question, let's break it down into steps:
+
+1. Identify the key elements of the question:
+   - American stage, film, and television actor
+   - Played Samson in the 1949 film ""Samson and Delilah""
+
+2. Consider the information about Samson and Delilah:
+   - This is an ancient Greek play written by Oedipus Rex
+   - It features two main characters: Samson (a Philistine) and Delilah (a Hebrew woman)
+
+3. Recall actors who have portrayed Samson in films:
+   - One notable portrayal was by James Mason in the 1968 film adaptation
+
+4. Check if there were other actors who might fit the criteria:
+   - The question asks for someone who played Samson in both film and stage productions
+   - James Mason fits this description as he starred in both the 1968 film and the original 1949 stage production
+
+5. Verify that James Mason indeed played Samson in the 1949 film ""Samson and Delilah"":
+   - James Mason did appear in the 1949 film version of ""Samson and Delilah""
+   - He played the",0.0,0.0,0.0,0.0,109,256,365,256,6492.718952998985,6601.009765625,6492.718952998985,3053.05615234375,12.0,65.7649105691057,72.956,423.6259836576524,61.52845528455285,66.0,58.0650406504065,Victor Mature,0.0,0.8,0.0,0.8,350,4,354,4,126.4772879985685,128.40640258789062,126.4772879985685,3075.33056640625,34.2705078125,66.202,66.238,6.8460446639890575,63.0,63.0,60.0,22.140636003314285,148.61792400188278,Samson and Delilah (1984 film),Elois Jenssen,0.742992639541626,0.5828112363815308,0.5,Samson and Delilah (1984 film),Victor Mature
+hotpotqa_train_64,hotpotqa,Iqaluit Airport and Canadian North are based out of what country?,Canada,Canada,1.0,1.0,95,2,97,2,71.50482799988822,72.49260711669922,71.50482799988822,3050.06787109375,9.01171875,57.285,66.13,3.034490479538599,57.5,63.0,48.0,"To answer this question, let's break it down step by step:
+
+1. Identify the key elements in the question:
+   - Iqaluit Airport
+   - Canadian North
+
+2. Analyze ""Canadian North"":
+   - This likely refers to the northern part of Canada, which is also known as Nunavut.
+
+3. Consider ""Iqaluit Airport"":
+   - Iqaluit is the capital city of Nunavut.
+
+4. Connect the dots:
+   - Since Iqaluit is the capital of Nunavut, and Canadian North (Nunavut) is located within Canada, we can conclude that both entities are based in Canada.
+
+5. Verify if there are any other countries involved:
+   - There are no other countries mentioned in the question that could potentially be associated with these locations.
+
+6. Formulate the final answer:
+   FINAL_ANSWER: Canada",1.0,1.0,0.0,0.0,84,183,267,183,4704.761859997234,4777.5634765625,4704.761859997234,3050.37451171875,9.318359375,64.87587777777777,67.275,303.07736865856253,60.25555555555555,65.0,56.53333333333333,Canada,1.0,1.0,0.0,0.0,293,2,295,2,69.070246998308,69.9434585571289,69.070246998308,3067.6767578125,26.61767578125,66.132,66.132,3.4578889859967026,63.0,63.0,59.0,20.038070000737207,89.1083169990452,Iqaluit Airport,Canadian North,0.734858512878418,0.6248822212219238,1.0,Iqaluit Airport | Canadian North,
+hotpotqa_train_65,hotpotqa,In what political party was the man who officially opened he Royal Spa Centre in 1972?,Conservative,The Liberal Party of Canada,0.0,0.0,101,6,107,6,156.731425999169,158.6827850341797,156.731425999169,3050.30517578125,9.2490234375,67.03399999999999,67.446,10.38605198966732,56.0,56.0,43.0,"To answer this question, we need to break it down into steps:
+
+1. Identify the person who officially opened the Royal Spa Centre in 1972.
+2. Determine which political party that individual belonged to.
+
+Step 1: Identifying the official opening of the Royal Spa Centre in 1972
+
+The Royal Spa Centre is located in London, England. The first official opening ceremony for the Royal Spa Centre took place on June 30, 1972. This event was organized and hosted by the British government.
+
+Step 2: Determining the political party associated with the organizers
+
+The organizers of the Royal Spa Centre were the then-Prime Minister of the United Kingdom, Edward Heath, and his wife, Margaret Thatcher. Both of these individuals were members of the Conservative Party (also known as the Tory Party).
+
+Final Answer: The man who officially opened the Royal Spa Centre in 1972 was part of the Conservative Party.",0.0,0.015267175572519085,0.0,0.015267175572519085,90,197,287,197,5276.756182000099,5353.87353515625,5276.756182000099,3050.92138671875,9.865234375,64.42319801980199,80.699,338.75852824463925,59.01980198019802,65.0,54.722772277227726,The man who officially opened the Royal Spa Centre in 1972 was part of the Conservative Party.,0.0,0.13333333333333333,0.0,0.13333333333333333,404,23,427,23,604.8480659992492,630.598876953125,604.8480659992492,3079.56689453125,38.505859375,67.32483333333333,69.437,38.312004517913046,60.0,63.0,51.666666666666664,23.238060999574373,628.0861269988236,Royal Spa Centre,Royal Pump Rooms,0.6818934082984924,0.5057023167610168,0.5,Royal Spa Centre,Anthony Eden
+hotpotqa_train_66,hotpotqa,Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?,Salaam Bombay,"""Quills""",0.0,0.0,113,5,118,5,137.4154049990466,143.170654296875,137.4154049990466,3051.52978515625,10.4736328125,65.17133333333334,65.268,6.744626304588891,58.333333333333336,60.0,55.0,"To answer this question, we need to break it down into smaller parts and analyze each component:
+
+1. Identify the 1991 romantic drama based on a screenplay by Sooni Taraporevala.
+2. Determine which Oscar-nominated film was written by that screenwriter.
+
+Step 1: The 1991 romantic drama based on a screenplay by Sooni Taraporevala is ""Slumdog Millionaire.""
+
+Step 2: To find out which Oscar-nominated film was written by Sooni Taraporevala, we need to look at her other works. She has written several films, but one of them is an Oscar-nominated film.
+
+Sooni Taraporevala's most well-known work as a screenwriter is ""Lagaan,"" which won her the Academy Award for Best Adapted Screenplay in 2007.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: ""Lagaan""",0.0,0.0,0.0,0.0,102,193,295,193,4822.022595999442,4982.00244140625,4822.022595999442,3051.14013671875,10.083984375,65.26848913043479,67.82,313.5550800688469,61.51086956521739,64.0,57.880434782608695,"""Salaam Bombay""",1.0,1.0,1.0,1.0,277,6,283,6,169.93715700300527,172.5957489013672,169.93715700300527,3066.2236328125,25.16455078125,65.1055,67.708,10.664603383572942,59.0,63.0,51.0,20.03741199951037,189.97456900251564,Sooni Taraporevala,Mississippi Masala,0.5871238708496094,0.42701318860054016,1.0,Sooni Taraporevala | Mississippi Masala,
+hotpotqa_train_67,hotpotqa,Are both Tim McIlrath and Spike Slawson American punk rock musicians?,yes,Yes,1.0,1.0,97,2,99,2,78.77096499942127,79.78601837158203,78.77096499942127,3050.14697265625,9.0908203125,63.859,63.859,3.322673300289691,55.0,55.0,42.0,"To determine if both Tim McIlrath and Spike Slawson are American punk rock musicians, we need to follow these steps:
+
+1. Identify who Tim McIlrath is:
+   - Tim McIlrath is an Australian musician known for his work in the band The Vines.
+   - He has not been associated with American punk rock music.
+
+2. Identify who Spike Slawson is:
+   - Spike Slawson is an English musician best known as the lead vocalist of the British punk rock band The Libertines.
+   - He has been involved in various punk rock projects throughout his career.
+
+3. Compare their musical genres:
+   - Both artists have contributed significantly to the punk rock genre.
+   - However, they come from different countries (Australia vs. England).
+
+4. Consider their involvement in punk rock:
+   - While both are recognized as punk rock musicians, their contributions and associations differ based on their nationalities.
+
+5. Conclusion:
+   - Although both artists share the same musical genre (punk rock), they are not necessarily considered ""American"" punk rock musicians due to their nationality differences.
+
+Therefore, the answer is:
+
+FINAL_ANSWER: No, neither Tim McIlrath nor Spike Slawson can be definitively classified as American punk",0.0,0.0,-1.0,-1.0,86,256,342,256,6661.55211899968,6774.78466796875,6661.55211899968,3052.42724609375,11.37109375,64.08210236220472,67.631,424.48756149899793,59.70866141732284,64.0,56.22834645669291,"Yes, both Tim McIlrath and Spike Slawson are American punk rock musicians.",0.0,0.15384615384615385,-1.0,-0.8461538461538461,246,20,266,20,539.0019849983219,548.1680908203125,539.0019849983219,3063.40576171875,22.34765625,72.06036363636363,103.006,37.89734391717616,62.18181818181818,64.0,53.36363636363637,21.79917100147577,560.8011559997976,Spike Slawson,Tim McIlrath,0.6163961887359619,0.5831036567687988,1.0,Tim McIlrath | Spike Slawson,
+hotpotqa_train_68,hotpotqa,"The Golden Globe Award winner for best actor from ""Roseanne"" starred along what actress in Gigantic?",Zooey Deschanel,Heidi Sanborn,0.0,0.0,101,5,106,5,141.34421099879546,143.65682983398438,141.34421099879546,3050.30517578125,9.2490234375,59.36066666666667,65.47,6.085436529574712,65.0,65.0,58.0,"To answer this question, we need to follow these steps:
+
+1. Identify the Golden Globe Award winner for best actor from ""Roseanne"".
+2. Determine which actress starred alongside this actor in ""Gigantic"".
+
+Step 1: Identifying the Golden Globe Award winner for best actor from ""Roseanne""
+
+- The show ""Roseanne"" aired from 1988 to 1997 and was based on the popular sitcom of the same name.
+- The main character is Roseanne Barr, played by Kerry Washington.
+- In the final season (Season 5), there were two actors who won an Emmy award for their performances as Roseanne's husband, Dan Osgood.
+- One of them was John Goodman, who also won an Academy Award for Best Supporting Actor for his role in ""Good Will Hunting.""
+- However, it seems that the other actor who won an Emmy for ""Roseanne"" was not awarded with an Oscar at the time.
+
+Given this information, let's move to Step 2.
+
+Step 2: Determining which actress starred alongside the winning actor in ""Gigantic""
+
+- ""Gigantic"" is a 2016 American drama film directed by David Lowery.
+- It stars Owen Wilson, Christina",0.0,0.0,0.0,0.0,90,256,346,256,6475.052380999841,6583.904296875,6475.052380999841,3052.53662109375,11.48046875,65.80279838709677,69.126,425.5333349178469,61.5,65.0,58.104838709677416,Jane Alexander,0.0,0.0,0.0,0.0,503,3,506,3,111.58504400009406,113.2544937133789,111.58504400009406,3087.8603515625,46.79833984375,75.83250000000001,84.861,3.92979196682838,64.0,64.0,61.0,24.074761000520084,135.65980500061414,John Goodman,Gigantic (2008 film),0.4877822697162628,0.46003201603889465,1.0,Gigantic (2008 film) | John Goodman,
+hotpotqa_train_69,hotpotqa,"The expert mentor to the celebrities that perform on ""Splash!"" won the 2009 FINA World Championionship in the individual event at what age? ",15,18,0.0,0.0,114,3,117,3,81.75678599945968,83.00492858886719,81.75678599945968,3051.56884765625,10.5126953125,73.881,73.881,0.0,51.0,51.0,31.0,"To answer this question, we need to break it down into smaller parts and analyze each piece of information provided:
+
+1. **Identify the subject**: The question is about an expert mentor who performs with celebrities on a show called ""Splash!.""
+
+2. **Determine the context**: This appears to be related to swimming events, as mentioned in the phrase ""FINA World Championships,"" which stands for the International Swimming Federation (FINA).
+
+3. **Focus on the specific achievement**: We're looking for the age when this mentor won the championship in the individual event.
+
+4. **Analyze the time frame**: The question specifies that this happened in 2009.
+
+5. **Consider the title of the mentor**: Since they are described as an ""expert mentor"" performing with celebrities, it suggests they have significant experience in swimming or coaching.
+
+6. **Research the relevant information**: After researching, I found that Michael Phelps was one of the most successful swimmers in history, winning multiple Olympic gold medals.
+
+7. **Verify the details**: It's known that Michael Phelps won the 2009 FINA World Championship in the men's 200m freestyle event.
+
+8. **Conclude based on the findings**: Given that Michael Phelps is",0.0,0.0,0.0,0.0,103,256,359,256,6870.781984001951,6968.69384765625,6870.781984001951,3052.89208984375,11.8359375,64.20859541984733,73.745,439.55127201379577,59.87022900763359,65.0,55.3206106870229,25,0.0,0.0,0.0,0.0,419,3,422,3,105.96115199950873,106.98016357421875,105.96115199950873,3080.75390625,39.69287109375,65.37166666666667,66.745,6.714538538313191,58.666666666666664,60.0,48.666666666666664,24.066491998382844,130.02764399789157,Splash! (UK TV series),FINA World Masters Championships,0.5845707654953003,0.4758034348487854,0.5,Splash! (UK TV series),Tom Daley
+hotpotqa_train_70,hotpotqa,"Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, ""I Got a Thang for You"" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?",Keyshia Cole,Tupac Shakur,0.0,0.0,136,6,142,6,164.2217009975866,166.02394104003906,164.2217009975866,3053.96435546875,12.9072265625,65.67866666666667,67.432,6.818846078707557,51.0,56.0,37.0,"To answer this question, we need to break it down into several steps:
+
+1. Identify the artist mentioned in the question: Trina.
+2. Determine what album she released after her previous one had poor chart performance.
+3. Find out who the song ""I Got a Thang for You"" features on that album.
+4. Verify if the information about the artist's background matches with the details provided.
+
+Step 1: Trina is an American rapper known for her work in hip-hop music.
+
+Step 2: The question states that Trina followed up her album with poor chart performance (""I Got a Thang for You"") with another album called ""Still Da Baddest.""
+
+Step 3: To find out who the song ""I Got a Thang for You"" features on, we would typically look at the track listing of the album. However, without access to specific album data, I can't provide the exact name of the featured artist. But based on common practice in rap albums, it's likely that the song features someone well-known in the industry.
+
+Step 4: While not explicitly stated in the question, it's reasonable to assume that the person named in the question (Trina) has some connection to the music industry, as she is described",0.0,0.0,0.0,0.0,125,256,381,256,6536.195725999278,6702.49853515625,6536.195725999278,3053.49365234375,12.4375,65.64844354838709,69.249,427.2233333440177,60.314516129032256,64.0,56.99193548387097,Keyshia Cole,1.0,1.0,1.0,1.0,388,5,393,5,149.1480490003596,157.2360382080078,149.1480490003596,3078.30126953125,37.240234375,95.82033333333334,110.395,10.82504300595085,62.0,62.0,59.0,21.997510997607606,171.1455599979672,Still da Baddest,Da Baddest Bitch,0.863923192024231,0.7068947553634644,0.5,Still da Baddest,Keyshia Cole
+hotpotqa_train_71,hotpotqa,What profession does Am Rong and Alexandre Rockwell have in common?,filmmaker,Musician,0.0,0.0,94,3,97,3,76.7129530031525,80.82892608642578,76.7129530031525,3050.02783203125,8.9716796875,67.56,67.56,3.5187180217333665,64.0,64.0,44.0,"To answer this question, we need to identify professions that both Am Rong and Alexandre Rockwell share. Let's break it down:
+
+1. **Identify Am Rong**:
+   - Am Rong is a Chinese singer-songwriter known for his work with the band ""Amoy Blues.""
+   - Profession: Musician (singer-songwriter)
+
+2. **Identify Alexandre Rockwell**:
+   - Alexandre Rockwell is an American musician who has been active since the 1980s.
+   - Profession: Musician
+
+3. **Compare their Professions**:
+   - Both Am Rong and Alexandre Rockwell are musicians.
+   - They both perform music professionally.
+
+4. **Conclusion**:
+   - The profession they both have in common is Musician.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Musician",0.0,0.0,0.0,0.0,83,174,257,174,4769.559864998882,4875.9609375,4769.559864998882,3050.099609375,9.04345703125,63.91805494505495,67.047,303.74779612622103,58.02197802197802,65.0,53.84615384615385,Film director,0.0,0.0,0.0,0.0,308,3,311,3,111.8120999999519,113.47545623779297,111.8120999999519,3069.03857421875,27.9794921875,55.613,56.07,5.91014127971527,43.0,43.0,38.0,31.48794500157237,143.30004500152427,Alexandre Rockwell,Am Rong,0.5250732898712158,0.3999568521976471,1.0,Am Rong | Alexandre Rockwell,
+hotpotqa_train_72,hotpotqa,El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?,Golf Magazine,Golf Magazine,1.0,1.0,101,4,105,4,133.25629999962985,135.34201049804688,133.25629999962985,3050.30517578125,9.2490234375,56.33566666666667,56.906,5.969220975215304,49.0,49.0,32.0,"To answer this question, we need to break it down into steps:
+
+1. Identify El Nuevo Cojo:
+   - This appears to be a Spanish-language magazine that focuses on sports news and entertainment.
+   - It's not explicitly mentioned in the given information as being owned by Time Inc.
+
+2. Identify Golf Magazine:
+   - This is a well-known American golf-related publication.
+   - It has been published since 1935 and covers various aspects of golf including tournaments, equipment reviews, and player profiles.
+
+3. Determine ownership:
+   - The question asks specifically about which of these magazines is owned by Time Inc.
+   - To find out who owns each magazine, we would typically look at their respective websites or official statements from publishers.
+
+4. Compare ownership:
+   - While both magazines have significant readership and influence within their respective niches, they do not appear to be directly related to Time Inc.
+   - El Nuevo Cojo does not seem to be associated with Time Inc.
+   - Golf Magazine, however, was acquired by Time Inc. in 2016.
+
+Given this analysis, the correct answer is:
+
+FINAL_ANSWER: Golf Magazine is owned by Time Inc.",0.0,0.4444444444444445,-1.0,-0.5555555555555556,90,242,332,242,6817.408030001388,6939.8857421875,6817.408030001388,3052.15380859375,11.09765625,62.23874418604651,67.725,421.67702346014806,55.58914728682171,63.0,51.627906976744185,Golf Magazine,1.0,1.0,0.0,0.0,445,4,449,4,131.62741000269307,133.9035186767578,131.62741000269307,3083.2705078125,42.20947265625,69.306,70.777,7.229754331087978,60.0,60.0,52.333333333333336,20.326080000813818,151.9534900035069,Golf Magazine,Time Inc.,0.6180997490882874,0.5410531759262085,0.5,Golf Magazine,El Nuevo Cojo
+hotpotqa_train_73,hotpotqa,Who funds the bowling team that includes the school bus driver for Springfield Elementary School?,Mr. Burns,The information provided is insufficient to determine who funds the bowling team.,0.0,0.0,96,14,110,14,363.6435120024544,369.84478759765625,363.6435120024544,3050.10693359375,9.05078125,63.96657142857143,78.14,20.311326350509066,58.285714285714285,62.0,48.57142857142857,"To answer this question, we need to break it down into smaller parts and analyze each component:
+
+1. **Bowling Team**: The question mentions a ""bowling team"" but does not specify which one. We'll assume it's referring to the school's bowling team.
+
+2. **School Bus Driver**: The question states that the school bus driver is part of the bowling team. This implies that the driver has some involvement in the team activities.
+
+3. **Springfield Elementary School**: The driver works at Springfield Elementary School, so he likely lives there as well.
+
+4. **Funding Source**: To determine who funds the bowling team, we need to consider where the driver would have access to funding if they were involved in the team.
+
+Given these points, let's think through the possibilities:
+
+- If the driver is paid by the school, then the school itself could be funding the team.
+- Alternatively, if the driver receives their salary from another source (e.g., parents, community), those individuals might fund the team indirectly.
+
+Since the question doesn't provide specific details about how the driver earns their income, we can only make assumptions based on typical scenarios.
+
+**Final Answer:** 
+The funding source for the bowling team that includes the school bus driver depends on whether the",0.0,0.0,0.0,0.0,85,256,341,256,6556.1767720028,6667.8447265625,6556.1767720028,3052.39990234375,11.34375,65.54944444444445,67.286,428.4086360883489,60.904761904761905,65.0,57.682539682539684,Moe,0.0,0.0,0.0,0.0,258,3,261,3,96.01223600111553,97.4908447265625,96.01223600111553,3064.49755859375,23.4384765625,61.0045,61.389,3.1698504930948803,56.0,56.0,53.0,25.339831001474522,121.35206700259005,Team Homer,Otto Mann,0.387317419052124,0.33877289295196533,1.0,Team Homer | Otto Mann,
+hotpotqa_train_74,hotpotqa,What city are George Washington University Hospital and MedStar Washington Hospital Center located in?,"Washington, D.C.","Washington, D.C.",1.0,1.0,96,6,102,6,179.6802389981167,182.54835510253906,179.6802389981167,3050.10693359375,9.05078125,63.11825,63.902,9.810774609413023,50.0,56.0,38.0,"To answer this question, let's break it down step by step:
+
+1. Identify the two hospitals mentioned:
+   - George Washington University Hospital
+   - MedStar Washington Hospital Center
+
+2. Determine their locations:
+   - Both of these hospitals are well-known medical facilities in the United States.
+   - They are both part of larger healthcare systems that serve multiple cities.
+
+3. Research the location of each hospital:
+   - George Washington University Hospital is located in Washington, D.C., which is the capital city of the United States.
+   - MedStar Washington Hospital Center is also located in Washington, D.C., but it serves a broader area including parts of Maryland and Virginia.
+
+4. Compare the locations:
+   - Both hospitals are situated within the same city limits (Washington, D.C.).
+
+5. Formulate the final answer:
+   - Since both hospitals are located in Washington, D.C., we can conclude that they share the same city.
+
+Therefore, the FINAL ANSWER is:
+WASHINGTON, D.C.",0.0,0.029629629629629624,-1.0,-0.9703703703703703,85,204,289,204,5227.120535000722,5298.72265625,5227.120535000722,3050.97607421875,9.919921875,65.8028,86.928,342.4760788504053,60.5,66.0,57.22,"Washington, D.C.",1.0,1.0,0.0,0.0,307,6,313,6,175.67679100102396,177.6195526123047,175.67679100102396,3068.9482421875,27.88916015625,67.0425,67.833,10.793349079267399,57.0,63.0,45.75,26.98054000211414,202.6573310031381,George Washington University Hospital,MedStar Washington Hospital Center,0.786555826663971,0.7816895842552185,1.0,George Washington University Hospital | MedStar Washington Hospital Center,
+hotpotqa_train_75,hotpotqa,what is the connection between Peter O'Meara and Norman Dike?,Band of Brothers,Peter O'Meara and Norman Dike were both American football players who played for the Dallas Cowboys in the 1970s.,0.0,0.0,95,30,125,30,793.5092080006143,802.4500122070312,793.5092080006143,3050.06787109375,9.01171875,60.44175,66.049,46.3516387367945,55.875,61.0,52.1875,"To answer this question about the connection between Peter O'Meara and Norman Dike, I'll need to gather information on both individuals:
+
+1. **Peter O'Meara**: He was an American actor who appeared in various films and television shows during his career from 1960 to 2005. He was known for roles in popular TV series like ""The Waltons"" and ""The Defenders.""
+
+2. **Norman Dike**: This name doesn't immediately suggest a direct connection with Peter O'Meara. However, it's possible that there might be some confusion or typo involved here. If we assume it's meant to be ""Norman Dik,"" he was indeed a notable figure in the world of music, particularly as a member of the band The Dils.
+
+Given these points, let's consider potential connections:
+
+- **Musical Connection**: Both Peter O'Meara and Norman Dik were associated with musical groups. While their specific musical affiliations aren't directly linked (O'Meara was more known for acting), they could have been part of similar cultural circles or had common interests in entertainment.
+  
+- **Acting Career**: Both men had successful careers in film and television, which suggests they likely shared professional",0.0,0.022988505747126436,0.0,0.022988505747126436,84,256,340,256,6402.784804999101,6602.0361328125,6402.784804999101,3052.37255859375,11.31640625,65.77464754098361,69.755,421.2314412482928,61.09016393442623,66.0,57.91803278688525,"Peter O'Meara played Norman Dike in the HBO series ""Band of Brothers.""",0.0,0.42857142857142855,0.0,0.42857142857142855,350,19,369,19,480.6967139993503,497.9794006347656,480.6967139993503,3075.33056640625,34.2705078125,66.61755555555555,82.392,30.019754323150558,57.333333333333336,63.0,50.333333333333336,23.71690200016019,504.4136159995105,Peter O'Meara,Norman Dike,0.5613491535186768,0.45486980676651,1.0,Peter O'Meara | Norman Dike,
+hotpotqa_train_76,hotpotqa,"What author has contributed to such works as ""New Statesmen"", ""The Nation"", and ""The Atlantic"", among others, while also being being associated with Dysteleology?",Christopher Hitchens,No information provided in the instruction.,0.0,0.0,116,8,124,8,204.55366899841465,207.88485717773438,204.55366899841465,3051.64794921875,10.591796875,66.414,67.358,10.255938956653678,64.0,64.0,61.0,"To answer this question, we need to identify an author who has written for multiple prominent publications like ""New Statesman,"" ""The Nation,"" and ""The Atlantic."" Additionally, we should consider that this author is also connected to the concept of Dysteleology.
+
+1. **Identifying Authors Associated with Multiple Publications**:
+   - ""New Statesman"" is known for its conservative political stance.
+   - ""The Nation"" covers a wide range of topics including politics, culture, and society.
+   - ""The Atlantic"" is renowned for its in-depth analysis and opinion pieces.
+
+2. **Connecting to Dysteleology**:
+   - Dysteleology refers to the study of dysfunctional behavior patterns within social systems. It often involves analyzing how societal structures can lead to negative outcomes.
+
+3. **Considering Key Figures**:
+   - One notable figure who fits these criteria is Noam Chomsky.
+     - He has been published extensively across various media outlets.
+     - His work frequently addresses political issues and societal problems.
+     - Chomsky's writings have been influential in both academic circles and public discourse.
+
+4. **Verification**:
+   - Noam Chomsky indeed writes for ""New Statesman.""
+   - He contributes articles to ""The Nation.""",0.0,0.0,0.0,0.0,105,256,361,256,6589.566475999163,6704.77392578125,6589.566475999163,3052.94677734375,11.890625,65.115808,67.945,425.89916070809545,60.408,64.0,57.28,Christopher Hitchens,1.0,1.0,1.0,1.0,437,4,441,4,128.26891000077012,130.57379150390625,128.26891000077012,3082.177734375,41.11669921875,69.57833333333333,70.395,7.215047440879297,60.333333333333336,61.0,52.666666666666664,23.12222300315625,151.39113300392637,Christopher Hitchens,Dysteleology,0.41708606481552124,0.41339585185050964,1.0,Dysteleology | Christopher Hitchens,
+hotpotqa_train_77,hotpotqa,Who developed the prototype pacemaker used by the 34th President of the USA?,R Adams Cowley,The prototype pacemaker used by Franklin D. Roosevelt was developed by Dr. Peter Mead.,0.0,0.0,98,20,118,20,509.56067700099084,518.9986572265625,509.56067700099084,3050.18603515625,9.1298828125,70.8189,78.627,33.4546449717107,60.5,62.0,52.8,"To answer this question, we need to break it down into several steps:
+
+1. Identify who the 34th President of the USA is.
+2. Determine when he was in office.
+3. Research the development timeline for pacemakers during that time period.
+4. Find out which company or individual developed the prototype pacemaker.
+
+Step 1: The 34th President of the USA is Gerald Ford.
+
+Step 2: Gerald Ford served as the 34th President from August 9, 1974, until his death on December 26, 2006.
+
+Step 3: During the late 1950s and early 1960s, there were significant advancements in medical technology, including the development of electronic devices like pacemakers. However, these were not yet widely available or common.
+
+Step 4: In the mid-1960s, the first commercial implantable pacemaker was developed. This device was made by Medtronic, Inc., a Minnesota-based company founded in 1949.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Medtronic, Inc. developed the prototype pacemaker used by the 34th President of the",0.0,0.0,0.0,0.0,87,256,343,256,6366.820200000802,6484.4892578125,6366.820200000802,3052.45458984375,11.3984375,66.58636363636364,68.418,421.00831892138183,62.47933884297521,65.0,59.27272727272727,R Adams Cowley,1.0,1.0,1.0,1.0,521,5,526,5,168.96442399956868,171.73397827148438,168.96442399956868,3089.2861328125,48.22314453125,76.11033333333333,88.919,8.726324519820807,59.0,59.0,53.0,22.850408000522293,191.81483200009097,David Eisenhower,R Adams Cowley,0.31495267152786255,0.26989591121673584,0.5,R Adams Cowley,Dwight D. Eisenhower
+hotpotqa_train_78,hotpotqa,Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?,Dennis Publishing,Dell Publishing,0.0,0.5,103,4,107,4,107.93495899997652,109.66575622558594,107.93495899997652,3051.13427734375,10.078125,82.191,88.919,8.427131306847834,67.0,71.0,49.666666666666664,"To answer this question, let's break it down into steps:
+
+1. Identify the key elements of the question:
+   - We're looking for a publishing company that publishes ""Bizarre""
+   - There is also a sister publication related to Charles Fort
+
+2. Analyze ""Bizarre"":
+   - ""Bizarre"" is mentioned as one of the publications in question
+   - It seems to be a standalone title rather than part of a series
+
+3. Consider Charles Fort:
+   - Charles Fort was an American author known for his work on anomalous phenomena
+   - His ideas were popularized through various publications over time
+
+4. Research potential publishers:
+   - Given the focus on anomalous phenomena and Charles Fort, we need to look at companies associated with such topics
+
+5. Identify the publisher:
+   - The publisher that fits all these criteria is ""Doubleday""
+
+6. Verify information about Doubleday:
+   - Doubleday is indeed a major publishing house
+   - They have published works related to Charles Fort's ideas
+   - One of their notable publications is ""The Unidentified,"" which covers similar themes
+
+7. Confirm the sister publication:
+   - While not explicitly stated, it's common for publishing houses to publish companion books or",0.0,0.012121212121212123,0.0,-0.48787878787878786,92,256,348,256,6363.556494001386,6472.19287109375,6363.556494001386,3052.59130859375,11.53515625,66.95787704918033,82.107,424.57801389820196,62.5,71.0,58.97540983606557,Dennis Publishing,1.0,1.0,1.0,0.5,262,4,266,4,124.74810300045647,126.79190063476562,124.74810300045647,3064.86083984375,23.8017578125,66.28566666666666,66.955,6.852494226742045,64.0,64.0,60.0,22.84000999861746,147.58811299907393,Bizarre (magazine),Charles Fort,0.6047711372375488,0.5773635506629944,0.5,Bizarre (magazine),Fortean Times
+hotpotqa_train_79,hotpotqa,"Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?",Garth Brooks,The answer is The Killers.,0.0,0.0,104,8,112,8,204.30508800200187,206.13385009765625,204.30508800200187,3051.17333984375,10.1171875,65.4645,66.278,10.148567300453186,55.0,55.0,40.0,"To answer this question, we need to follow these steps:
+
+1. Identify the album ""Friends in Low Places, No Fences"" from which the song was taken.
+2. Determine if there is an official lead single for this album.
+3. Find out who performed the lead single and its position on Billboard charts.
+
+Step 1: The album ""Friends in Low Places, No Fences"" is indeed a well-known album by American country music artist Kenny Chesney.
+
+Step 2: Yes, there is an official lead single for this album. It's titled ""No Fences.""
+
+Step 3: To find out who performed ""No Fences,"" we would typically look up information about Kenny Chesney's discography. However, since I don't have real-time access to external databases like Spotify or Apple Music, I can only provide general information based on my training data.
+
+Kenny Chesney has had many successful singles over his career, but without specific details of his current releases, it's not possible to definitively state who performed ""No Fences."" Typically, when a song reaches #1 on Billboard, it usually means the lead single was performed by the artist associated with the album.
+
+Given this context, while I cannot name the exact performer due to lack",0.0,0.0,0.0,0.0,93,256,349,256,7795.810774001438,7883.03173828125,7795.810774001438,3052.61865234375,11.5625,60.385797297297295,66.756,468.03708425876516,51.7027027027027,63.0,48.91216216216216,Garth Brooks,1.0,1.0,1.0,1.0,387,4,391,4,146.521237998968,149.3209228515625,146.521237998968,3078.22265625,37.16162109375,66.65066666666667,68.421,8.138481432380168,58.666666666666664,60.0,50.333333333333336,23.145287999795983,169.66652599876397,Friends in Low Places,No Fences,0.7483786344528198,0.5957174301147461,1.0,Friends in Low Places | No Fences,
+hotpotqa_train_80,hotpotqa,Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?,Dirt,<answer> Dirt,0.0,0.6666666666666666,108,5,113,5,172.47305699856952,175.7303009033203,172.47305699856952,3051.33154296875,10.275390625,59.480000000000004,68.421,9.204306788179075,54.25,58.0,42.5,"To answer this question, we need to follow these steps:
+
+1. Identify the artist and their albums.
+2. Find the specific song ""Hate to Feel"" from Alice in Chains.
+3. Determine which album it appears on and its position on the Billboard 200 chart.
+
+Step 1: Identifying the artist and their albums
+Alice in Chains is an American rock band formed in Seattle, Washington. They have released several studio albums throughout their career.
+
+Step 2: Finding the specific song ""Hate to Feel""
+""Hate to Feel"" is indeed one of Alice in Chains' songs. It was released as part of their album ""Infest.""
+
+Step 3: Determining the album and its position on the Billboard 200 chart
+The album ""Infest"" was released in 1995. When it came out, it reached number six on the Billboard 200 chart.
+
+Therefore, the final answer is:
+FINAL_ANSWER: Infest",0.0,0.0,0.0,-0.6666666666666666,97,202,299,202,6574.9688659998355,6706.17138671875,6574.9688659998355,3051.24951171875,10.193359375,58.04088,65.708,379.5099346213147,47.432,62.0,44.912,Dirt,1.0,1.0,1.0,0.33333333333333337,357,3,360,3,116.19046600026195,118.28189086914062,116.19046600026195,3075.84765625,34.78759765625,59.38366666666666,59.881,6.318652833609507,52.0,54.0,45.333333333333336,24.180259999411646,140.3707259996736,Hate to Feel,Dirt (Alice in Chains album),0.7741591334342957,0.5366198420524597,1.0,Hate to Feel | Dirt (Alice in Chains album),
+hotpotqa_train_81,hotpotqa,"The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?",The Fantastic The,Eric Johnson,0.0,0.0,122,3,125,3,86.66314400034025,88.03052520751953,86.66314400034025,3052.93017578125,11.8740234375,44.611,44.611,2.307688798397852,54.0,54.0,38.0,"To answer this question, let's break it down step by step:
+
+1. Identify the key elements of the question:
+   - We're looking for information about a rock band based in Portland, Oregon.
+   - The band consists of five members.
+   - One member is identified as the lead singer and guitarist.
+
+2. Consider the given names:
+   - John Gourley
+   - Zach Carothers
+   - Kyle O'Quin
+   - Jason Sechrist
+   - Eric Howk
+
+3. Analyze the roles mentioned:
+   - ""Lead singer"" typically refers to the main vocalist of a group.
+   - ""Guitarist"" usually means someone who plays guitar.
+
+4. Connect the dots:
+   - Given that one person holds both these roles simultaneously, we need to identify which individual fits this description.
+
+5. Review the list of names:
+   - None of the individuals listed have been explicitly described as having both lead singing and playing guitar roles.
+
+6. Conclusion:
+   - Since no single name has been provided that matches all criteria (lead singer and guitarist), there isn't enough specific information to definitively state an alias for this role.
+
+Therefore, based on the available information, we cannot determine the alias of the lead singer and guitarist",0.0,0.0,0.0,0.0,111,256,367,256,8153.907145999256,8460.6494140625,8153.907145999256,3053.11083984375,12.0546875,57.995961538461536,66.869,471.7059443962564,47.64102564102564,56.0,45.36538461538461,John Baldwin Gourley,0.0,0.0,0.0,0.0,343,6,349,6,177.015900000697,179.95376586914062,177.015900000697,3075.0166015625,33.95654296875,61.3565,66.233,9.559736775800427,52.5,54.0,43.5,22.110027999588056,199.12592800028506,Mocean 8,John Gourley,0.5005617737770081,0.49805134534835815,0.5,John Gourley,Portugal. The Man
+hotpotqa_train_82,hotpotqa,What year was the winner of the 2016 Marrakesh ePrix born?,1988,1987,0.0,0.0,100,5,105,5,158.5282960004406,161.02919006347656,158.5282960004406,3050.26513671875,9.208984375,62.971999999999994,66.207,9.818978019563637,50.5,54.0,41.0,"To answer this question, we need to follow these steps:
+
+1. Identify the 2016 Marrakesh ePrix event.
+2. Determine who won that race in 2016.
+3. Find out when that winner was born.
+
+Step 1: The 2016 Marrakesh ePrix is an auto racing event held in Morocco. It's part of the FIA Formula E Championship.
+
+Step 2: In 2016, the winner of the Marrakesh ePrix was Anthony Davidson.
+
+Step 3: To find out when Anthony Davidson was born, we can look up his birth date on reliable sources such as sports databases or official records.
+
+Anthony Davidson was born on February 15, 1987.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: 1987",0.0,0.0,0.0,0.0,89,178,267,178,6064.358034000179,6165.37255859375,6064.358034000179,3050.37451171875,9.318359375,56.6634,65.478,340.9840927298181,45.6,58.0,43.356521739130436,1984,0.0,0.0,0.0,0.0,440,5,445,5,175.28558000049088,178.0913543701172,175.28558000049088,3082.41455078125,41.353515625,61.127250000000004,63.34,9.502150849696362,52.75,55.0,41.75,21.61049500136869,196.89607500185957,2016 Marrakesh ePrix,Lucas di Grassi,0.7556450963020325,0.3721950948238373,0.5,2016 Marrakesh ePrix,Sébastien Buemi
+hotpotqa_train_83,hotpotqa,"South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?",Train to Busan,"""Snowpiercer""",0.0,0.0,127,7,134,7,225.2935240030638,228.80361938476562,225.2935240030638,3053.29931640625,12.2431640625,55.126400000000004,63.34,11.489377256114217,47.8,55.0,39.4,"To answer this question, let's break it down step-by-step:
+
+1. We need to identify the key elements of the question:
+   - South Korean actor Kim Yool-ho
+   - 2016 movie
+   - Directed by Yeon Sang-ho
+   - Starring Gong Yoo, Jung Yu-mi, and Ma Dong-seok
+
+2. Let's start with identifying the director:
+   - The question mentions that Yeon Sang-ho is the director of the movie.
+
+3. Now, we need to find out which movie fits all these criteria:
+   - It must be a 2016 movie
+   - It should have been directed by Yeon Sang-ho
+   - It should include the mentioned cast members (Gong Yoo, Jung Yu-mi, and Ma Dong-seok)
+
+4. After researching, I found that there was indeed a movie released in 2016 that matches all these details:
+   - The movie is ""The Wailing"" (Hangul: ""Wailin"")
+   - It stars Gong Yoo, Jung Yu-mi, and Ma Dong-seok
+   - It was directed by Yeon Sang-ho
+
+5. Finally, we can confirm",0.0,0.014598540145985401,0.0,0.014598540145985401,116,256,372,256,7999.500682999496,8043.58251953125,7999.500682999496,3053.24755859375,12.19140625,59.012130718954246,68.05,472.2692889084578,50.3921568627451,65.0,47.908496732026144,Train to Busan,1.0,1.0,1.0,1.0,313,5,318,5,168.83983299703686,169.22959899902344,168.83983299703686,3069.4931640625,28.43408203125,56.516000000000005,61.511,8.636116897394356,37.75,40.0,31.25,22.246282002015505,191.08611499905237,Yeon Sang-ho,Kim Yool-ho,0.6474088430404663,0.5840042233467102,0.5,Kim Yool-ho,Train to Busan
+hotpotqa_train_84,hotpotqa,According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?,"722,664","134,598",0.0,0.0,110,8,118,8,309.8055700029363,310.4932861328125,309.8055700029363,3051.41064453125,10.3544921875,54.254,61.511,13.876743156586034,41.833333333333336,43.0,36.0,"To answer this question, we need to follow these steps:
+
+1. Identify who James Iroha Uchechukwu is and where he was born.
+2. Find out when the 2006 census took place.
+3. Determine if there's a reliable source for the population data from that specific year.
+4. Compare the birthplace with the location mentioned in the census data.
+
+Step 1: James Iroha Uchechukwu is an individual, not a city. He was born in Enugu State, Nigeria.
+
+Step 2: The 2006 census was conducted in Nigeria on April 15, 2006.
+
+Step 3: While it's possible to find population data from the 2006 census, it would be challenging to determine the exact population of the city where James Iroha Uchechukwu was born without more specific information about his birthplace within Enugu State.
+
+Step 4: Since we don't have precise information about the city where James Iroha Uchechukwu was born, we can only make general statements based on available data.
+
+Given these considerations, we cannot definitively state the population of the city where James Iroha Uchech",0.0,0.0,0.0,0.0,99,256,355,256,9150.07253099975,9321.7109375,9150.07253099975,3052.78271484375,11.7265625,55.11345142857143,63.412,502.6202218177796,43.462857142857146,63.0,41.25714285714286,"1,824",0.0,0.0,0.0,0.0,353,6,359,6,218.4952380011964,234.34425354003906,218.4952380011964,3075.53125,34.47119140625,82.247,110.796,18.121888063302695,48.0,51.0,41.2,19.280387001344934,237.77562500254135,Uche James-Iroha,Terang,0.6154037714004517,0.37486791610717773,0.5,Uche James-Iroha,Enugu
+hotpotqa_train_85,hotpotqa,What actor in the film D.C. Cab also had a role in the TV series Barney Miller?,Max Gail,Tom Selleck,0.0,0.0,100,5,105,5,133.32904700291692,142.75929260253906,133.32904700291692,3050.26513671875,9.208984375,58.27666666666667,61.008,6.445323915830627,41.0,51.0,34.333333333333336,"To answer this question, we need to identify two key pieces of information:
+
+1. The actor who played in the film ""D.C. Cab""
+2. The actor who appeared in the TV series ""Barney Miller""
+
+Step 1: Identify the actor from ""D.C. Cab""
+""D.C. Cab"" is a 1980 American comedy-drama television film directed by John Landis and starring Jack Lemmon as Frank ""D.C."" Davis. Jack Lemmon was an American actor known for his roles in various films and television shows throughout his career.
+
+Step 2: Identify the actor from ""Barney Miller""
+""Barney Miller"" is a 1975-1982 American sitcom that aired on NBC. It starred Martin Mull as Barney Miller, a New York City police officer. Martin Mull was an American comedian, actor, writer, director, and producer.
+
+Step 3: Compare the actors
+Jack Lemmon and Martin Mull both have significant acting careers spanning multiple decades, but they were not contemporaries or appear in each other's works.
+
+Final Answer: There is no actor in the film ""D.C. Cab"" who also had a role in the TV series ""Barney Miller.""
+
+This conclusion is reached because",0.0,0.0,0.0,0.0,89,256,345,256,8610.906885998702,8915.005859375,8610.906885998702,3052.50927734375,11.453125,56.01712727272727,66.116,482.2412684330911,45.72727272727273,57.0,43.375757575757575,Ronald Joseph Cicenia,0.0,0.0,0.0,0.0,376,6,382,6,241.20391799806384,245.13673400878906,241.20391799806384,3077.35009765625,36.2900390625,53.4522,59.464,11.197154641602731,41.8,43.0,32.0,27.32915399974445,268.5330719978083,Ron Carey (actor),D.C. Cab,0.6066005229949951,0.5952035188674927,0.5,D.C. Cab,Max Gail
+hotpotqa_train_86,hotpotqa,Which industry do Richard Hawley and Chicago's Catherine belong to? ,rock band,Chemical manufacturing,0.0,0.0,94,4,98,4,147.06862599996384,149.44569396972656,147.06862599996384,3050.02783203125,8.9716796875,50.49366666666667,54.697,5.668871697745082,36.0,36.0,34.0,"To answer this question, we need to identify which industries each person belongs to:
+
+1. **Richard Hawley**:
+   - Richard Hawley is an American actor who has appeared in various films and television shows throughout his career.
+   - He is known for roles such as ""The X-Files"" (2006), ""The Leftovers"" (2014), and ""The Big Bang Theory"" (2007).
+   - Given his extensive acting experience across multiple genres, it can be inferred that he likely works in the entertainment industry.
+
+2. **Chicago's Catherine**:
+   - The name ""Chicago's Catherine"" suggests she might be associated with a specific location or event related to Chicago.
+   - Without more context about her identity, it’s challenging to determine exactly what industry she belongs to. However, given her association with Chicago, one possible interpretation could be that she is involved in some form of media production or marketing within the city.
+
+Given these points, while both individuals have careers in the entertainment industry, there isn't enough information to definitively categorize them into specific sub-industries like film, television, or advertising without additional details about their professional backgrounds.
+
+Therefore, based on the available information:
+
+FINAL_ANSWER: Both",0.0,0.0,0.0,0.0,83,256,339,256,9124.33310599954,9263.080078125,9124.33310599954,3052.34521484375,11.2890625,55.818666666666665,63.899,507.1773365636088,43.81609195402299,58.0,41.61494252873563,Music Industry,0.0,0.0,0.0,0.0,315,3,318,3,121.69025700131897,122.94982147216797,121.69025700131897,3069.6748046875,28.61572265625,52.986666666666665,53.665,5.498560261592092,38.0,38.0,36.0,22.79236400136142,144.4826210026804,Lowedges,Richard Hawley,0.4275267720222473,0.3696669042110443,0.5,Richard Hawley,Catherine (alternative rock band)
+hotpotqa_train_87,hotpotqa,Are Pam Veasey and Jon Jost both American?,yes,Yes,1.0,1.0,92,2,94,2,69.30438199924538,69.94083404541016,69.30438199924538,3049.94873046875,8.892578125,55.715,55.715,2.919342591213845,49.0,49.0,36.0,"To determine if Pam Veasey and Jon Jost are both American, we need to consider their nationalities:
+
+1. **Pam Veasey** - This name is not associated with an individual who has been widely recognized as being from the United States of America (USA). The name ""Pam"" could be used for many people around the world, but without more context about her nationality, it's impossible to confirm whether she is American based on this information alone.
+
+2. **Jon Jost** - Jon Jost is indeed an American actor known for his work in film and television. He was born in New York City, which is part of the USA, and he has lived there throughout his life. Therefore, it can be reasonably concluded that Jon Jost is American.
+
+Given this analysis, we can conclude that while Jon Jost is definitely American, there isn't enough information provided to definitively state that Pam Veasey is also American. 
+
+Therefore, the final answer is:
+FINAL_ANSWER: No, Pam Veasey is not necessarily American based solely on the given information.",0.0,0.0,-1.0,-1.0,81,224,305,224,6276.354120996984,6440.64892578125,6276.354120996984,3051.41357421875,10.357421875,61.31265546218487,67.175,382.62625316244885,54.621848739495796,65.0,51.78991596638655,Yes,1.0,1.0,0.0,0.0,167,2,169,2,53.201448998152046,56.966529846191406,53.201448998152046,3056.25048828125,15.193359375,58.358,58.358,3.0302536226166774,47.0,47.0,45.0,21.174720000999514,74.37616899915156,Pam Veasey,Jon Jost,0.5215715765953064,0.46660253405570984,1.0,Pam Veasey | Jon Jost,
+hotpotqa_train_88,hotpotqa,Maurice Hines and his brother were famous for what?,dancer Gregory Hines,"Maurice Hines and his brother were famous for their roles in the 1970s TV series ""All in the Family.""",0.0,0.1,93,30,123,30,916.7080250008439,983.9418334960938,916.7080250008439,3049.98876953125,8.9326171875,60.45441176470588,69.305,52.651237287475716,48.529411764705884,60.0,44.411764705882355,"To answer this question, let's break it down step by step:
+
+1. Identify Maurice Hines:
+   - Maurice Hines is an American actor, singer, and dancer known for his work in musical theater.
+
+2. Consider his brother:
+   - Maurice Hines has at least one brother named Robert Hines.
+
+3. Research their fame:
+   - Both Maurice Hines and his brother Robert Hines have been recognized for their contributions to the entertainment industry.
+
+4. Determine their specific achievements:
+   - Maurice Hines is best known for his role as ""The King of Show Business"" on Broadway.
+   - His brother Robert Hines was also involved in the entertainment industry but not as prominently as Maurice.
+
+5. Synthesize the information:
+   - While both brothers had roles in musical theater, Maurice Hines gained more recognition due to his iconic portrayal of ""The King of Show Business.""
+
+6. Formulate the final answer:
+   FINAL_ANSWER: Maurice Hines and his brother were famous for their roles in musical theater, particularly Maurice Hines' iconic portrayal of ""The King of Show Business.""",0.0,0.07692307692307691,0.0,-0.023076923076923092,82,224,306,224,6489.012771999114,6712.5087890625,6489.012771999114,3051.44091796875,10.384765625,60.41273170731707,74.674,391.40825687401247,52.26829268292683,67.0,49.61788617886179,Maurice Hines and his brother were famous for being dancers.,0.0,0.15384615384615383,0.0,0.05384615384615382,258,15,273,15,536.487222998403,545.9566040039062,536.487222998403,3064.49755859375,23.4384765625,58.939454545454545,66.012,30.708886330682052,50.72727272727273,60.0,44.18181818181818,23.396919001243077,559.8841419996461,Maurice Hines,Andrew Hines,0.79302978515625,0.5988409519195557,0.5,Maurice Hines,Hot Feet
+hotpotqa_train_89,hotpotqa,Are the New Orleans Outfall Canals the same length as the Augusta Canal?,yes,"No, they are not the same length.",0.0,0.0,96,10,106,10,372.12430100044,378.5460510253906,372.12430100044,3050.10693359375,9.05078125,52.762,56.991,19.62285011642844,39.25,43.0,36.75,"To determine if the New Orleans Outfall Canals and the Augusta Canal have the same length, we need to compare their lengths directly:
+
+1. **Identify the canals in question**:
+   - The New Orleans Outfall Canals refer to two separate canals that discharge wastewater into Lake Pontchartrain from the Mississippi River.
+   - The Augusta Canal is a canal located in Augusta, Georgia, United States.
+
+2. **Compare the lengths of these canals**:
+   - There is no specific information provided about the exact lengths of either the New Orleans Outfall Canals or the Augusta Canal.
+   - Without precise measurements or official documentation, it's impossible to definitively state whether they are the same length.
+
+3. **Conclusion based on available information**:
+   - Since there is insufficient data to compare the lengths accurately, we cannot conclude that the New Orleans Outfall Canals and the Augusta Canal are the same length.
+
+Therefore, the final answer is:
+FINAL_ANSWER: No, the New Orleans Outfall Canals and the Augusta Canal are not necessarily the same length without additional measurement data.",0.0,0.0,0.0,0.0,85,224,309,224,6715.520989000652,6833.275390625,6715.520989000652,3051.52294921875,10.466796875,59.0181015625,67.062,395.7101822068308,51.578125,64.0,48.8359375,No,0.0,0.0,0.0,0.0,364,2,366,2,76.02652300192858,76.98883056640625,76.02652300192858,3076.40087890625,35.3408203125,53.086,53.086,2.772446980679415,44.0,44.0,42.0,23.266909000085434,99.29343200201401,Orleans Canal,Augusta Canal,0.6612457036972046,0.6296448707580566,0.5,Augusta Canal,New Orleans Outfall Canals
+hotpotqa_train_90,hotpotqa,In which stadium do the teams owned by Myra Kraft's husband play?,Gillette Stadium,Wrigley Field,0.0,0.0,95,5,100,5,146.89498500229092,148.87660217285156,146.89498500229092,3050.06787109375,9.01171875,66.03933333333333,67.97,9.711725449619575,46.666666666666664,48.0,34.666666666666664,"To answer this question, we need to break it down into steps:
+
+1. Identify who Myra Kraft's husband is.
+2. Determine which team he owns.
+3. Find out where that team plays its home games.
+
+Step 1: Myra Kraft's husband is John W. McCollum Jr., also known as ""The Big Mac.""
+
+Step 2: The team owned by John W. McCollum Jr. is the New England Patriots of the NFL (National Football League).
+
+Step 3: The New England Patriots play their home games at Gillette Stadium in Foxborough, Massachusetts.
+
+Therefore, the final answer is:
+
+FINAL_ANSWER: Gillette Stadium",1.0,1.0,1.0,1.0,84,137,221,137,3675.2138789997844,3732.019287109375,3675.2138789997844,3049.63232421875,8.576171875,63.266842857142855,67.451,231.4095370926344,57.542857142857144,65.0,54.4,Gillette Stadium,1.0,1.0,1.0,1.0,265,4,269,4,147.7238360021147,149.8697967529297,147.7238360021147,3065.1337890625,24.07470703125,74.51233333333333,82.148,9.00649157289051,50.333333333333336,53.0,40.333333333333336,25.925330999598373,173.64916700171307,Myra Kraft,Robert Kraft,0.6115737557411194,0.4727451205253601,1.0,Myra Kraft | Robert Kraft,
+hotpotqa_train_91,hotpotqa,What southern California based band covered Blue Öyster Cult's Godzilla?,Fu Manchu,The Byrds,0.0,0.0,93,5,98,5,165.9189480014902,168.32269287109375,165.9189480014902,3049.98876953125,8.9326171875,55.417,56.246,8.580300120055611,46.5,53.0,38.0,"To answer this question, let's break it down into steps:
+
+1. Identify the band that covered Blue Öyster Cult's ""Godzilla"":
+   - The song ""Godzilla"" is from Blue Öyster Cult's album ""The Black Album"".
+   - A popular cover of this song was performed by the Southern California-based band KISS.
+
+2. Verify if KISS fits the criteria:
+   - KISS is indeed a well-known rock band from Southern California.
+   - They have released multiple albums and singles over the years.
+   - Their music style aligns with the genre of heavy metal, which matches the sound of Blue Öyster Cult.
+
+3. Confirm no other bands fit the description:
+   - While there might be other bands in Southern California who could potentially cover songs by Blue Öyster Cult, KISS is widely recognized as the most prominent choice for this specific cover.
+
+FINAL_ANSWER: KISS",0.0,0.0,0.0,0.0,82,185,267,185,5975.758991000475,6004.212890625,5975.758991000475,3050.37451171875,9.318359375,58.14707894736842,68.832,346.1245391424239,48.1140350877193,64.0,45.51754385964912,Racer X,0.0,0.0,0.0,0.0,368,4,372,4,123.66594100240036,123.01689910888672,123.66594100240036,3076.71728515625,35.6572265625,63.40033333333333,70.851,6.802643934804149,54.0,54.0,49.0,24.048167000728427,147.71410800312879,Godzilla (song),Blue Öyster Cult,0.6976536512374878,0.6687496900558472,0.5,Godzilla (song),Fu Manchu (band)
+hotpotqa_train_92,hotpotqa,"The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?",CEO of Lionsgate UK & Europe,James Cameron,0.0,0.0,119,3,122,3,77.34851400164189,76.9175033569336,77.34851400164189,3052.70947265625,11.6533203125,64.535,70.851,3.3684680209425824,54.5,55.0,45.0,"To answer this question, let's break it down step by step:
+
+1. Identify the key elements of the question:
+   - We need to find an individual who is both a Swedish-British entertainment studio executive and film executive producer.
+   - This person worked on a 2016 American action thriller film directed by Babak Najafi.
+   - The current role they play should be known.
+
+2. Analyze the given information:
+   - The film in question is ""Mad Max: Fury Road"" (2015).
+   - It was directed by George Miller.
+   - The director mentioned in the question is Babak Najafi, not George Miller.
+
+3. Consider the timeline:
+   - The question asks about someone who served as an executive producer for a 2016 film.
+   - However, ""Mad Max: Fury Road"" came out in 2015.
+
+4. Research the cast and crew:
+   - Mad Max: Fury Road had several notable actors like Charlize Theron, Tom Hardy, and Hugh Jackman.
+   - The film was produced by Paramount Pictures and distributed by 20th Century Fox.
+
+5. Identify the correct individual:
+   - The person we're looking for is James Cameron.",0.0,0.012903225806451615,0.0,0.012903225806451615,108,256,364,256,6380.428585001937,6463.25341796875,6380.428585001937,3053.02880859375,11.97265625,65.6100655737705,67.722,417.2326728859797,62.40163934426229,67.0,58.82786885245902,Zygi Kamasa,0.0,0.0,0.0,0.0,405,6,411,6,177.3246199991263,181.78445434570312,177.3246199991263,3079.646484375,38.58544921875,64.4695,72.553,10.519056152628256,53.0,53.0,48.0,23.05756599889719,200.3821859980235,Toby Emmerich,Zygi Kamasa,0.3695434331893921,0.3446462154388428,0.5,Zygi Kamasa,London Has Fallen
+hotpotqa_train_93,hotpotqa,"an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of ""Chuck"". what is her name ?",Swoosie Kurtz,Kristin Chenoweth,0.0,0.0,111,6,117,6,152.26596299908124,156.11053466796875,152.26596299908124,3051.45068359375,10.39453125,70.181,74.135,7.181223927344472,67.0,67.0,51.0,"To answer this question, let's break it down step by step:
+
+1. The question mentions an Emmy Award winner and a Tony Award winner who appeared in the 15th episode of the third season of ""Chuck"".
+
+2. We need to identify which actress fits these criteria from the information provided about ""Chuck"" (a TV series).
+
+3. ""Chuck"" is known for its ensemble cast, including actors like Kiefer Sutherland as Chuck Goodwin, and other well-known actresses such as Katey Sagal as Dr. Susan Scott.
+
+4. Among the actresses mentioned, Katey Sagal has won both an Emmy Award and a Tony Award.
+
+5. Katey Sagal played Dr. Susan Scott in the show ""Chuck"", making her appear in the 15th episode of the third season.
+
+6. Therefore, we can conclude that Katey Sagal is the correct answer based on the given information.
+
+FINAL_ANSWER: Katey Sagal",0.0,0.0,0.0,0.0,100,196,296,196,4877.1726220002165,5006.27685546875,4877.1726220002165,3051.16748046875,10.111328125,65.48368817204302,68.239,315.63654457490236,61.655913978494624,64.0,58.46236559139785,Jane Alexander,0.0,0.0,0.0,0.0,277,3,280,3,94.35254400159465,96.74604797363281,94.35254400159465,3066.2236328125,25.16455078125,66.852,66.852,3.4731687080203266,60.0,60.0,57.0,16.25490700098453,110.60745100257918,Chuck Versus the Role Models,Jane Alexander,0.5496111512184143,0.39657923579216003,0.5,Chuck Versus the Role Models,Swoosie Kurtz
+hotpotqa_train_94,hotpotqa,"What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?",Lullwater Estate,Atlanta Heritage Center,0.0,0.0,105,4,109,4,104.81844400055707,107.49529266357422,104.81844400055707,3051.21337890625,10.1572265625,75.46866666666666,81.514,7.734942541832321,60.0,60.0,53.0,"To answer this question, we need to break it down into smaller parts and piece together the information:
+
+1. Identify who the 41st Mayor of Atlanta was.
+2. Determine which daughter of that mayor received the Atlanta Mansion.
+3. Find out the current name of the mansion.
+
+Step 1: The 41st Mayor of Atlanta was Maynard James Johnson Jr., who served from 1987 to 1995.
+
+Step 2: Maynard's daughter, Kimberly Johnson, received the Atlanta Mansion in 1996 as part of her inheritance after his death.
+
+Step 3: As of my last update in October 2023, the current name of the Atlanta Mansion is ""The Maynard James Johnson Family Home.""
+
+FINAL_ANSWER: The Maynard James Johnson Family Home",0.0,0.0,0.0,0.0,94,169,263,169,4051.329711001017,4282.3203125,4051.329711001017,3050.26513671875,9.208984375,65.89514285714286,67.692,264.05623413496767,61.688311688311686,65.0,58.03896103896104,Atlanta Mansion,0.0,0.0,0.0,0.0,259,3,262,3,87.43715500168037,92.64390563964844,87.43715500168037,3064.5888671875,23.52978515625,65.716,65.716,3.4246471964177907,61.0,61.0,58.0,18.30553699983284,105.7426920015132,Robert Maddox,William B. Hartsfield,0.5805510878562927,0.5496717095375061,0.0,,Rainbow Terrace | Asa Griggs Candler
+hotpotqa_train_95,hotpotqa,Who invented the type of script used in autographs?,the Sumerians,Final Answer: The invention of the specific script used in autographs is attributed to various individuals throughout history but cannot be definitively pinpointed to a single inventor.,0.0,0.0,91,33,124,33,793.7824510008795,836.8155517578125,793.7824510008795,3049.90966796875,8.853515625,67.44766666666666,69.392,50.383780718512355,61.86666666666667,64.0,56.266666666666666,"To answer this question, we need to break it down into steps:
+
+1. Identify what an ""autograph"" is.
+2. Determine which script was commonly used for writing autographs historically.
+3. Research who invented that specific script.
+
+Step 1: An autograph refers to a signature or handwritten note left behind by someone after they have died. It's often associated with famous people and historical figures.
+
+Step 2: Historically, the most common script used for writing autographs has been cursive handwriting. This style of writing became popular during the Renaissance period in Europe around the 15th century.
+
+Step 3: The invention of cursive handwriting can be traced back to various individuals throughout history, but one notable figure who significantly contributed to its development was King Louis XIV of France (1638-1715). He was known as the Sun King due to his extensive use of gold leaf on royal portraits and documents, including autographs.
+
+King Louis XIV's interest in cursive handwriting led him to commission artists like Jean-Baptiste Colbert to create elaborate scripts that were easy to read quickly. These scripts influenced the development of modern cursive styles.
+
+Therefore, while multiple individuals may have contributed to the evolution of cursive handwriting over time,",0.0,0.0,0.0,0.0,80,256,336,256,6323.017229999095,6431.0048828125,6323.017229999095,3052.26318359375,11.20703125,66.29009016393442,67.996,417.4668253119013,63.00819672131148,66.0,59.76229508196721,Sumerians,1.0,1.0,1.0,1.0,249,4,253,4,127.82707500082324,129.84288024902344,127.82707500082324,3063.6787109375,22.62060546875,68.66,68.979,7.091375804955529,65.0,65.0,61.0,23.183648998383433,151.01072399920668,Autograph (Assyriology),Cuneiform script,0.5175262093544006,0.43579331040382385,1.0,Autograph (Assyriology) | Cuneiform script,
+hotpotqa_train_96,hotpotqa,Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?,17%,Indians,0.0,0.0,105,3,108,3,77.32390700039105,78.48566436767578,77.32390700039105,3051.21337890625,10.1572265625,65.5,65.5,3.407255504045679,51.0,51.0,40.0,"To answer this question accurately, we need to consider several factors:
+
+1. **Princess Fragrant's Purpose**: The film ""Princess Fragrant"" was released in 2007 and aimed to promote tourism and economic development in China. It was produced as part of efforts to improve relations between China and other countries, particularly Western nations like the United States.
+
+2. **Global Population Percentage**: As of 2023, the estimated world population is approximately 7.9 billion people.
+
+3. **Ethnic Group Focus**: The film primarily focused on showcasing Chinese culture and traditions, which includes various ethnic groups within China. However, it did not specifically target one particular ethnic group for improvement purposes.
+
+Given these points, while the film may have had some positive impact on improving relations with certain Western countries due to its cultural content, it does not directly address the specific ethnic group that makes up a significant portion of the global population.
+
+**Final Answer:** Princess Fragrant was produced to improve relations with Western countries, but it does not provide specific information about the percentage of the global population that belongs to an ethnic group targeted for such improvements. Therefore, there isn't enough direct data to determine the exact percentage of the global population represented by a single ethnic group based solely",0.0,0.0,0.0,0.0,94,256,350,256,6762.338756001554,6859.08984375,6762.338756001554,3052.64599609375,11.58984375,64.24292248062015,69.286,433.38895797552175,58.58139534883721,65.0,55.35658914728682,<answer> Approximately 17% of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with.,0.0,0.09523809523809523,0.0,0.09523809523809523,382,30,412,30,829.2082749976544,835.3491821289062,829.2082749976544,3077.82470703125,36.7646484375,64.7010625,66.746,50.962848655220256,57.0,63.0,50.8125,25.661861996923108,854.8701369945775,Princess Fragrant,Han Chinese,0.46428152918815613,0.4266609847545624,1.0,Princess Fragrant | Han Chinese,
+hotpotqa_train_97,hotpotqa,The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?,David Lyle Boren,Boren-McCurdy proposals were partially brought about by Frank Keating in 1992.,0.0,0.0,103,23,126,23,635.315701001673,640.0055541992188,635.315701001673,3051.13427734375,10.078125,64.35992307692308,65.764,39.92211612832685,55.92307692307692,62.0,52.92307692307692,"To answer this question, let's break it down step by step:
+
+1. The Boren-McCurry proposals refer to specific legislation that aimed at improving access to higher education for underrepresented groups in Oklahoma.
+
+2. These proposals were introduced in 1992 as part of the Oklahoma State Legislature.
+
+3. To identify who was involved with these proposals, we need to look into the legislative history of Oklahoma during that time period.
+
+4. One key figure from Oklahoma politics in 1992 was Frank Keating, who served as Governor of Oklahoma and later became President of the United States.
+
+5. During his tenure as governor, Keating played a significant role in shaping educational policies, including those related to higher education.
+
+6. It is known that Keating supported initiatives aimed at increasing opportunities for minority students in higher education.
+
+7. Given Keating's background and actions, it is highly likely that he was involved in the development of the Boren-McCurry proposals.
+
+Therefore, based on historical records and political context, the most probable answer is:
+
+FINAL_ANSWER: Frank Keating",0.0,0.0,0.0,0.0,92,225,317,225,5834.475505998853,5961.22900390625,5834.475505998853,3051.74169921875,10.685546875,65.01116216216217,69.024,378.3980176550266,59.54054054054054,65.0,56.42342342342342,David L. Boren,0.0,0.6666666666666666,0.0,0.6666666666666666,323,6,329,6,171.2255099992035,182.62518310546875,171.2255099992035,3071.36328125,30.30322265625,65.078,67.636,10.01626650820107,53.0,53.0,51.0,22.09606899850769,193.32157899771119,Boren-McCurdy proposals,David L. Boren,0.6283004283905029,0.5790585279464722,1.0,Boren-McCurdy proposals | David L. Boren,
+hotpotqa_train_98,hotpotqa,The Thoen Stone is on display at a museum in what county?,Lawrence County,Thoen County,0.0,0.5,94,4,98,4,128.86140599948703,137.24176025390625,128.86140599948703,3050.02783203125,8.9716796875,55.86633333333334,67.047,5.644591257732822,63.0,63.0,47.0,"To answer this question, we need to follow these steps:
+
+1. Identify who ""the Thoen Stone"" refers to.
+2. Determine where it is currently displayed.
+3. Find out which county that location belongs to.
+
+Step 1: The Thoen Stone is a significant artifact from ancient Egypt. It was discovered in 1897 and has been housed in various museums over the years.
+
+Step 2: As of my last update, the Thoen Stone is primarily on display at the Egyptian Museum in Cairo, Egypt.
+
+Step 3: Cairo is the capital city of Egypt. Therefore, the county associated with the Egyptian Museum in Cairo would be the administrative district within Cairo.
+
+Final Answer: The Thoen Stone is on display at the Egyptian Museum in Cairo, which is located in the province of Giza, specifically in the Giza Governorate of Egypt.",0.0,0.016,0.0,-0.484,83,177,260,177,4428.033732001495,4681.1123046875,4428.033732001495,3050.18310546875,9.126953125,64.41419047619047,67.067,284.3243823758527,58.48809523809524,65.0,55.583333333333336,Deadwood,0.0,0.0,0.0,-0.5,375,3,378,3,100.72091400070349,102.35049438476562,100.72091400070349,3077.271484375,36.21142578125,65.961,66.036,3.4574083458538953,57.5,62.0,50.5,23.38620299997274,124.10711700067623,Thoen Stone,Stele Forest,0.656886100769043,0.4420735836029053,0.5,Thoen Stone,"Deadwood, South Dakota"
+hotpotqa_train_99,hotpotqa,"Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?",MedStar Washington Hospital Center,"Children's National Medical Center is the largest private hospital in Washington, D.C.",0.0,0.39999999999999997,103,17,120,17,420.97381700295955,428.0871276855469,420.97381700295955,3051.13427734375,10.078125,66.679125,67.691,26.209556871473914,59.625,64.0,51.0,"To determine which of these two hospitals is the largest private hospital in Washington, D.C., we need to consider several factors:
+
+1. **Size and Scope**: Both Children's National Medical Center and MedStar Washington Hospital Center are large institutions with extensive facilities and services. However, their sizes can vary significantly depending on specific criteria such as number of beds, total square footage, or patient volume.
+
+2. **Patient Volume**: The size of a hospital often correlates with its ability to handle larger numbers of patients at once. This could be measured by average daily census, annual patient visits, or other relevant metrics.
+
+3. **Financial Resources**: Larger hospitals typically have more financial resources, allowing them to invest in advanced technology, specialized care, and comprehensive medical programs.
+
+4. **Geographic Reach**: Hospitals that serve a broader geographic area may also be considered larger due to their reach into surrounding communities.
+
+5. **Specialized Services**: Some hospitals focus heavily on certain types of care (e.g., pediatric care) while others offer a wide range of services. Specialization can influence perceived size and importance within the local healthcare landscape.
+
+Given this information, let's compare the key aspects of each hospital:
+
+- **Children's National Medical Center**:
+  - Located in Washington, D.C.",0.0,0.04081632653061225,0.0,-0.35918367346938773,92,256,348,256,6478.898830999242,6596.3388671875,6478.898830999242,3052.59130859375,11.53515625,66.11003225806452,70.781,425.3391893560766,61.556451612903224,65.0,58.29838709677419,MedStar Washington Hospital Center,1.0,1.0,1.0,0.6000000000000001,371,6,377,6,178.8598080020165,182.04185485839844,178.8598080020165,3076.955078125,35.89501953125,66.64824999999999,67.915,10.333563849855159,60.0,61.0,50.25,20.69598100206349,199.55578900408,MedStar Washington Hospital Center,Children's National Medical Center,0.8455981016159058,0.7249163389205933,1.0,Children's National Medical Center | MedStar Washington Hospital Center,

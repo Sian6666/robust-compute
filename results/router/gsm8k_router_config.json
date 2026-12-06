@@ -1,0 +1,25 @@
+{
+  "lambda": 0.05,
+  "alpha": 10.0,
+  "cost_reference_ms": 8036.735968880005,
+  "features": [
+    "question_chars",
+    "question_words",
+    "question_numbers",
+    "question_operations",
+    "base_input_tokens",
+    "base_output_tokens",
+    "base_latency_ms",
+    "base_avg_power_w",
+    "base_energy_j",
+    "base_peak_memory_mb",
+    "base_mean_token_entropy",
+    "base_max_token_entropy",
+    "base_min_selected_token_probability",
+    "base_mean_log_probability",
+    "base_perplexity"
+  ],
+  "train_count": 350,
+  "validation_count": 75,
+  "test_count": 75
+}

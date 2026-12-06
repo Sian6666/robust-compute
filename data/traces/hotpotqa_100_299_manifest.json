@@ -1,0 +1,25 @@
+{
+  "dataset": "HotpotQA",
+  "dataset_split": "train",
+  "start_index": 100,
+  "end_index_exclusive": 300,
+  "num_tasks": 200,
+  "dataset_sha256": "e121e5fc76c6c3c777b1b66a9f61604b0ef4ebf702ffd7f5afde784e610b229e",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "base_max_new_tokens": 64,
+  "reason_max_new_tokens": 256,
+  "retrieve_max_new_tokens": 64,
+  "retrieve_top_k": 2,
+  "checkpoint_path": "data/traces/hotpotqa_100_299_checkpoint.csv",
+  "output_path": "data/traces/hotpotqa_100_299.csv",
+  "llm_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "retrieval_protocol": {
+    "corpus": "task_supplied_hotpotqa_context",
+    "passage_unit": "paragraph",
+    "embedding_normalization": true,
+    "index": "faiss.IndexFlatIP",
+    "top_k": 2
+  }
+}

@@ -1,0 +1,21 @@
+task_id,question,ground_truth,chosen_action,pred_delta_reason,pred_delta_retrieve,selected_f1
+hotpotqa_train_6,Which genus of moth in the world's seventh-largest country contains only one species?,Crambidae,RETRIEVE,-0.012276479266471192,0.37652953125700955,0.0
+hotpotqa_train_8,"The Dutch-Belgian television series that ""House of Anubis"" was based on first aired in what year?",2006,RETRIEVE,-0.06266604867030634,0.15670744448824117,1.0
+hotpotqa_train_11,"Gunmen from Laredo starred which narrator of ""Frontier""?",Walter Darwin Coy,RETRIEVE,-0.07222483845240707,0.16720557123525243,0.0
+hotpotqa_train_12,Where did the form of music played by Die Rhöner Säuwäntzt originate?,United States,RETRIEVE,0.07338965047402671,0.2595466783314029,0.0
+hotpotqa_train_13,In which American football game was Malcolm Smith named Most Valuable player?,Super Bowl XLVIII,RETRIEVE,-0.012729518226812557,0.27110947656753703,1.0
+hotpotqa_train_14,"What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",US 60,RETRIEVE,-0.0076718648863886504,0.2969486833010361,0.8
+hotpotqa_train_19,"American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?",Nevada,RETRIEVE,-0.08510508752908925,0.18617112621568305,0.0
+hotpotqa_train_22,"Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?",The Wolfhounds,RETRIEVE,0.053744230892987875,0.02208971445794017,1.0
+hotpotqa_train_35,"Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?",The Saimaa Gesture,STOP,0.018501870540723865,-0.08085622278001223,1.0
+hotpotqa_train_36,"Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?",David Lee Roth,STOP,-0.018729057829752135,-0.21480815648255672,1.0
+hotpotqa_train_41,"Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula? ",Roman Catholic,RETRIEVE,-0.07379506668687964,0.2458148522786112,0.3636363636363636
+hotpotqa_train_47,"Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",Dennis Howard Marks,RETRIEVE,-0.044111994433648896,0.29448182595658234,0.0
+hotpotqa_train_49,Are Gin and tonic and Paloma both cocktails based on tequila?,no,RETRIEVE,-0.12800284630289346,0.06321294407031383,1.0
+hotpotqa_train_53,In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?,Sex and the City,RETRIEVE,-0.056195510209026724,0.2435664928512713,1.0
+hotpotqa_train_64,Iqaluit Airport and Canadian North are based out of what country?,Canada,RETRIEVE,-0.11672135667085085,0.07617723826294247,1.0
+hotpotqa_train_65,In what political party was the man who officially opened he Royal Spa Centre in 1972?,Conservative,RETRIEVE,-0.09211204593936956,0.2059701947227276,0.1333333333333333
+hotpotqa_train_66,Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?,Salaam Bombay,RETRIEVE,-0.07716698824636553,0.2722896416823413,1.0
+hotpotqa_train_77,Who developed the prototype pacemaker used by the 34th President of the USA?,R Adams Cowley,RETRIEVE,-0.047097272923739816,0.38682178696991576,1.0
+hotpotqa_train_85,What actor in the film D.C. Cab also had a role in the TV series Barney Miller?,Max Gail,RETRIEVE,-0.06381716711046394,0.14927274081440933,0.0
+hotpotqa_train_90,In which stadium do the teams owned by Myra Kraft's husband play?,Gillette Stadium,RETRIEVE,-0.0937230759496083,0.18558697529041632,1.0

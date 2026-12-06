@@ -1,0 +1,8 @@
+# UI and replay dependencies; does not install a model runtime or download weights.
+streamlit>=1.56
+pandas>=2.0
+numpy
+scikit-learn>=1.3
+joblib>=1.3
+fastapi>=0.100
+uvicorn>=0.23
