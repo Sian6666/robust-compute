@@ -97,3 +97,7 @@ Application tests use temporary SQLite and fake adapters; they do not load Qwen.
 **Research teammate — ML and research implementation:** Qwen model integration and inference internals, adaptive routing algorithms, router training and evaluation, dataset processing, research experiments, trace generation, and research result artifacts.
 
 The application contribution does not claim ownership of or changes to the teammate's routing algorithms, model implementation, datasets, or findings. See [software contribution notes](docs/research-paper-contribution.md) for the boundary and [product audit](docs/product-audit.md) for the implementation status.
+
+## Interview preparation
+
+See the [RobustCompute Interview Preparation guide](docs/interview-preparation/README.md) for a source walkthrough, architecture and research explanations, 100 interview questions, debugging scenarios, learning plans, and the [complete printable PDF](docs/interview-preparation/RobustCompute_Complete_Interview_Mastery.pdf).
